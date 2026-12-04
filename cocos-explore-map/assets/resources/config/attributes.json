@@ -1,0 +1,9 @@
+{
+  "attributes": [
+    { "key": "steel", "name": "钢", "icon": "ui/types/steel.png", "color": "#B8C8D8", "vfxShape": "Rock" },
+    { "key": "ground", "name": "土", "icon": "ui/types/ground.png", "color": "#E0B860", "vfxShape": "Rock" },
+    { "key": "electric", "name": "雷", "icon": "ui/types/electric.png", "color": "#FFD82A", "vfxShape": "Bolt" },
+    { "key": "water", "name": "水", "icon": "ui/types/water.png", "color": "#3AA0FF", "vfxShape": "Drop" },
+    { "key": "normal", "name": "一般", "icon": "ui/types/normal.png", "color": "#C8C4A8", "vfxShape": "Star" }
+  ]
+}

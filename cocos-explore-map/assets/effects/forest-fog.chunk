@@ -1,0 +1,7 @@
+#include <builtin/uniforms/cc-global>
+#include <legacy/output-standard>
+
+vec4 forestOutput(vec3 linearColor, float alpha, float viewDepth) {
+  float fog = smoothstep(cc_fogBase.x, cc_fogBase.y, viewDepth);
+  return CCFragOutput(vec4(mix(linearColor, cc_fogColor.rgb, fog), alpha));
+}

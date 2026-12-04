@@ -1,0 +1,678 @@
+{
+  "version": 1,
+  "companions": {
+    "129": {
+      "no": 129,
+      "element": "钢",
+      "skillName": "金属利刃",
+      "archetype": "strike",
+      "variant": "edge-arc"
+    },
+    "130": {
+      "no": 130,
+      "element": "钢",
+      "skillName": "转转齿轮",
+      "archetype": "spin",
+      "variant": "gear-spin"
+    },
+    "132": {
+      "no": 132,
+      "element": "钢",
+      "skillName": "钢铁猛击",
+      "archetype": "nova",
+      "variant": "heavy-fall"
+    },
+    "133": {
+      "no": 133,
+      "element": "钢",
+      "skillName": "太阳之牙",
+      "archetype": "strike",
+      "variant": "fang-spark"
+    },
+    "136": {
+      "no": 136,
+      "element": "土",
+      "skillName": "岩石打磨",
+      "archetype": "bolt",
+      "variant": "stone-shard"
+    },
+    "137": {
+      "no": 137,
+      "element": "土",
+      "skillName": "挖掘攻击",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "138": {
+      "no": 138,
+      "element": "土",
+      "skillName": "刺拳",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "139": {
+      "no": 139,
+      "element": "土",
+      "skillName": "烟幕",
+      "archetype": "nova",
+      "variant": "dust-rings"
+    },
+    "141": {
+      "no": 141,
+      "element": "土",
+      "skillName": "落石",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "143": {
+      "no": 143,
+      "element": "土",
+      "skillName": "握拳拳",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "144": {
+      "no": 144,
+      "element": "土",
+      "skillName": "化石搜寻",
+      "archetype": "bolt",
+      "variant": "stone-shard"
+    },
+    "147": {
+      "no": 147,
+      "element": "土",
+      "skillName": "岩石撞击",
+      "archetype": "bolt",
+      "variant": "stone-shard"
+    },
+    "148": {
+      "no": 148,
+      "element": "土",
+      "skillName": "岩石坠落",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "150": {
+      "no": 150,
+      "element": "土",
+      "skillName": "重晶石牢笼",
+      "archetype": "smite",
+      "variant": "rising-spike"
+    },
+    "151": {
+      "no": 151,
+      "element": "土",
+      "skillName": "冲击重拳",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "152": {
+      "no": 152,
+      "element": "土",
+      "skillName": "尖刺射击",
+      "archetype": "bolt",
+      "variant": "stone-shard"
+    },
+    "153": {
+      "no": 153,
+      "element": "土",
+      "skillName": "岩盘震撼",
+      "archetype": "nova",
+      "variant": "fault-rings"
+    },
+    "154": {
+      "no": 154,
+      "element": "土",
+      "skillName": "三旋击",
+      "archetype": "nova",
+      "variant": "dust-rings"
+    },
+    "155": {
+      "no": 155,
+      "element": "土",
+      "skillName": "跳跃压制",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "156": {
+      "no": 156,
+      "element": "土",
+      "skillName": "岩盘压制",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "157": {
+      "no": 157,
+      "element": "土",
+      "skillName": "强力金勾臂",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "158": {
+      "no": 158,
+      "element": "土",
+      "skillName": "大地劈裂",
+      "archetype": "nova",
+      "variant": "fault-rings"
+    },
+    "159": {
+      "no": 159,
+      "element": "土",
+      "skillName": "化石坠落",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "160": {
+      "no": 160,
+      "element": "土",
+      "skillName": "大声咆哮",
+      "archetype": "nova",
+      "variant": "dust-rings"
+    },
+    "161": {
+      "no": 161,
+      "element": "土",
+      "skillName": "大地轰鸣",
+      "archetype": "nova",
+      "variant": "fault-rings"
+    },
+    "162": {
+      "no": 162,
+      "element": "土",
+      "skillName": "破坏者重拳",
+      "archetype": "smite",
+      "variant": "falling-stone"
+    },
+    "165": {
+      "no": 165,
+      "element": "土",
+      "skillName": "大地压制",
+      "archetype": "nova",
+      "variant": "fault-rings"
+    },
+    "166": {
+      "no": 166,
+      "element": "土",
+      "skillName": "大地神力",
+      "archetype": "smite",
+      "variant": "rising-spike"
+    },
+    "167": {
+      "no": 167,
+      "element": "土",
+      "skillName": "王者之刃",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "168": {
+      "no": 168,
+      "element": "土",
+      "skillName": "波导冲天",
+      "archetype": "smite",
+      "variant": "rising-spike"
+    },
+    "170": {
+      "no": 170,
+      "element": "雷",
+      "skillName": "回转充能",
+      "archetype": "nova",
+      "variant": "radial-arcs"
+    },
+    "171": {
+      "no": 171,
+      "element": "雷",
+      "skillName": "充电光束",
+      "archetype": "beam",
+      "variant": "charge-ray"
+    },
+    "172": {
+      "no": 172,
+      "element": "雷",
+      "skillName": "电火花攻击",
+      "archetype": "chain",
+      "variant": "fork-link"
+    },
+    "173": {
+      "no": 173,
+      "element": "雷",
+      "skillName": "电磁声呐",
+      "archetype": "nova",
+      "variant": "echo-arcs"
+    },
+    "174": {
+      "no": 174,
+      "element": "雷",
+      "skillName": "蹭蹭发电",
+      "archetype": "chain",
+      "variant": "fork-link"
+    },
+    "175": {
+      "no": 175,
+      "element": "雷",
+      "skillName": "雷电之尾",
+      "archetype": "chain",
+      "variant": "fork-link"
+    },
+    "176": {
+      "no": 176,
+      "element": "雷",
+      "skillName": "超频电光",
+      "archetype": "chain",
+      "variant": "fork-link"
+    },
+    "177": {
+      "no": 177,
+      "element": "雷",
+      "skillName": "落雷风暴",
+      "archetype": "chain",
+      "variant": "sky-link"
+    },
+    "178": {
+      "no": 178,
+      "element": "雷",
+      "skillName": "电磁岩石炮",
+      "archetype": "bolt",
+      "variant": "charged-orb"
+    },
+    "180": {
+      "no": 180,
+      "element": "雷",
+      "skillName": "极雷轰",
+      "archetype": "beam",
+      "variant": "charge-ray"
+    },
+    "181": {
+      "no": 181,
+      "element": "雷",
+      "skillName": "星耀雷鸣",
+      "archetype": "chain",
+      "variant": "sky-link"
+    },
+    "182": {
+      "no": 182,
+      "element": "雷",
+      "skillName": "雷霆喵啸",
+      "archetype": "chain",
+      "variant": "fork-link"
+    },
+    "183": {
+      "no": 183,
+      "element": "雷",
+      "skillName": "雷电风暴",
+      "archetype": "chain",
+      "variant": "sky-link"
+    },
+    "185": {
+      "no": 185,
+      "element": "水",
+      "skillName": "水流传递",
+      "archetype": "bolt",
+      "variant": "water-beads"
+    },
+    "186": {
+      "no": 186,
+      "element": "水",
+      "skillName": "泡沫投射",
+      "archetype": "bolt",
+      "variant": "foam-glob"
+    },
+    "187": {
+      "no": 187,
+      "element": "水",
+      "skillName": "水枪",
+      "archetype": "bolt",
+      "variant": "water-beads"
+    },
+    "188": {
+      "no": 188,
+      "element": "水",
+      "skillName": "蓄水",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "189": {
+      "no": 189,
+      "element": "水",
+      "skillName": "泡沫吸取",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "190": {
+      "no": 190,
+      "element": "水",
+      "skillName": "泡沫",
+      "archetype": "bolt",
+      "variant": "foam-glob"
+    },
+    "191": {
+      "no": 191,
+      "element": "水",
+      "skillName": "蟹钳锤",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "192": {
+      "no": 192,
+      "element": "水",
+      "skillName": "贝壳攻击",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "193": {
+      "no": 193,
+      "element": "水",
+      "skillName": "羽毛舞",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "194": {
+      "no": 194,
+      "element": "水",
+      "skillName": "打水漂",
+      "archetype": "bolt",
+      "variant": "skip-stone"
+    },
+    "196": {
+      "no": 196,
+      "element": "水",
+      "skillName": "冰砾",
+      "archetype": "bolt",
+      "variant": "ice-shard"
+    },
+    "197": {
+      "no": 197,
+      "element": "水",
+      "skillName": "汲水",
+      "archetype": "beam",
+      "variant": "pressure-stream"
+    },
+    "199": {
+      "no": 199,
+      "element": "水",
+      "skillName": "冲浪回转",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "200": {
+      "no": 200,
+      "element": "水",
+      "skillName": "冰霜子弹",
+      "archetype": "bolt",
+      "variant": "ice-shard"
+    },
+    "202": {
+      "no": 202,
+      "element": "水",
+      "skillName": "冰柱环",
+      "archetype": "vortex",
+      "variant": "frost-ring"
+    },
+    "203": {
+      "no": 203,
+      "element": "水",
+      "skillName": "冰块回转",
+      "archetype": "vortex",
+      "variant": "frost-ring"
+    },
+    "204": {
+      "no": 204,
+      "element": "水",
+      "skillName": "螺旋喷射",
+      "archetype": "beam",
+      "variant": "pressure-stream"
+    },
+    "205": {
+      "no": 205,
+      "element": "水",
+      "skillName": "水流环",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "208": {
+      "no": 208,
+      "element": "水",
+      "skillName": "潮旋",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "209": {
+      "no": 209,
+      "element": "水",
+      "skillName": "泡沫射击",
+      "archetype": "bolt",
+      "variant": "foam-glob"
+    },
+    "210": {
+      "no": 210,
+      "element": "水",
+      "skillName": "水流冲击",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "211": {
+      "no": 211,
+      "element": "水",
+      "skillName": "水之俯冲",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "212": {
+      "no": 212,
+      "element": "水",
+      "skillName": "泥巴射击",
+      "archetype": "bolt",
+      "variant": "mud-glob"
+    },
+    "214": {
+      "no": 214,
+      "element": "水",
+      "skillName": "冰雪劈裂",
+      "archetype": "beam",
+      "variant": "ice-ray"
+    },
+    "215": {
+      "no": 215,
+      "element": "水",
+      "skillName": "冰霜屏障",
+      "archetype": "wave",
+      "variant": "frost-front"
+    },
+    "218": {
+      "no": 218,
+      "element": "水",
+      "skillName": "原始冰冻",
+      "archetype": "wave",
+      "variant": "frost-front"
+    },
+    "219": {
+      "no": 219,
+      "element": "水",
+      "skillName": "冰霜重压",
+      "archetype": "wave",
+      "variant": "frost-front"
+    },
+    "220": {
+      "no": 220,
+      "element": "水",
+      "skillName": "奇幻浪涌",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "221": {
+      "no": 221,
+      "element": "水",
+      "skillName": "月面水爆",
+      "archetype": "wave",
+      "variant": "foam-crest"
+    },
+    "222": {
+      "no": 222,
+      "element": "水",
+      "skillName": "漩涡之尾",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "223": {
+      "no": 223,
+      "element": "水",
+      "skillName": "水流风暴",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "224": {
+      "no": 224,
+      "element": "水",
+      "skillName": "破坏潮漩",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "225": {
+      "no": 225,
+      "element": "水",
+      "skillName": "漩涡波浪",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "227": {
+      "no": 227,
+      "element": "水",
+      "skillName": "暴雪利刃",
+      "archetype": "beam",
+      "variant": "ice-ray"
+    },
+    "229": {
+      "no": 229,
+      "element": "水",
+      "skillName": "暴雪回旋曲",
+      "archetype": "vortex",
+      "variant": "frost-ring"
+    },
+    "230": {
+      "no": 230,
+      "element": "水",
+      "skillName": "深海漩涡",
+      "archetype": "vortex",
+      "variant": "tide-spiral"
+    },
+    "231": {
+      "no": 231,
+      "element": "水",
+      "skillName": "深渊光流",
+      "archetype": "beam",
+      "variant": "pressure-stream"
+    },
+    "233": {
+      "no": 233,
+      "element": "一般",
+      "skillName": "柔和音色",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "234": {
+      "no": 234,
+      "element": "一般",
+      "skillName": "回声",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "235": {
+      "no": 235,
+      "element": "一般",
+      "skillName": "鸟笛",
+      "archetype": "homing",
+      "variant": "guiding-stars"
+    },
+    "237": {
+      "no": 237,
+      "element": "一般",
+      "skillName": "睡眠波动",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "238": {
+      "no": 238,
+      "element": "一般",
+      "skillName": "分赠",
+      "archetype": "homing",
+      "variant": "guiding-stars"
+    },
+    "239": {
+      "no": 239,
+      "element": "一般",
+      "skillName": "锐利之羽",
+      "archetype": "strike",
+      "variant": "feather-arc"
+    },
+    "241": {
+      "no": 241,
+      "element": "一般",
+      "skillName": "吹飞",
+      "archetype": "dash",
+      "variant": "swift-streaks"
+    },
+    "242": {
+      "no": 242,
+      "element": "一般",
+      "skillName": "旋转折返",
+      "archetype": "dash",
+      "variant": "swift-streaks"
+    },
+    "243": {
+      "no": 243,
+      "element": "一般",
+      "skillName": "魔法回声",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "245": {
+      "no": 245,
+      "element": "一般",
+      "skillName": "滑翔",
+      "archetype": "dash",
+      "variant": "swift-streaks"
+    },
+    "246": {
+      "no": 246,
+      "element": "一般",
+      "skillName": "歌声",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "247": {
+      "no": 247,
+      "element": "一般",
+      "skillName": "利刃之风",
+      "archetype": "strike",
+      "variant": "feather-arc"
+    },
+    "248": {
+      "no": 248,
+      "element": "一般",
+      "skillName": "太阳之风",
+      "archetype": "dash",
+      "variant": "swift-streaks"
+    },
+    "249": {
+      "no": 249,
+      "element": "一般",
+      "skillName": "风暴俯冲",
+      "archetype": "dash",
+      "variant": "dust-charge"
+    },
+    "251": {
+      "no": 251,
+      "element": "一般",
+      "skillName": "旋律回声",
+      "archetype": "nova",
+      "variant": "resonant-rings"
+    },
+    "252": {
+      "no": 252,
+      "element": "一般",
+      "skillName": "尖锐飞羽",
+      "archetype": "strike",
+      "variant": "feather-arc"
+    }
+  },
+  "overrides": {}
+}

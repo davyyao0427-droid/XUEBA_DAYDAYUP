@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "skin": "medieval",
+  "frameSize": [
+    128,
+    128
+  ],
+  "directionOrder": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "anchorPx": [
+    64,
+    120
+  ],
+  "anchorOrigin": "top-left",
+  "unitsPerPixel": 0.03,
+  "durationUnit": "1/60 second",
+  "textureFilter": "nearest",
+  "alphaCutoff": 0.5,
+  "totalFrameCount": 384,
+  "lightLayers": {
+    "blend": "source-over",
+    "order": [
+      "body",
+      "light"
+    ],
+    "atlasIncludesLight": true,
+    "synchronizedWith": "anims",
+    "godotShader": "materials/armor_light.gdshader"
+  },
+  "characters": [
+    {
+      "id": "trainer_blue",
+      "label": "蓝色男孩",
+      "skinName": "霜晶银甲",
+      "effectName": "冰晶与霜痕",
+      "color": "#73dafa",
+      "atlas": "atlases/trainer_blue.png",
+      "portrait": "portraits/trainer_blue.png",
+      "layers": {
+        "body": "layers/trainer_blue_body.png",
+        "light": "layers/trainer_blue_light.png"
+      },
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "1bcbbdb3399cb135c54c93afbd330f3fba37cf4f432d43dc877e61e31b67963a",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_orange",
+      "label": "橙色女孩",
+      "skinName": "旭日铜甲",
+      "effectName": "流焰与余烬",
+      "color": "#ffae67",
+      "atlas": "atlases/trainer_orange.png",
+      "portrait": "portraits/trainer_orange.png",
+      "layers": {
+        "body": "layers/trainer_orange_body.png",
+        "light": "layers/trainer_orange_light.png"
+      },
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "0316e7df900bafd6c2efd4be499ff25c91d278fd68b09d31d7dd27f0e2a45c41",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_green",
+      "label": "绿色男孩",
+      "skinName": "翡翠叶甲",
+      "effectName": "叶片与萤光",
+      "color": "#8ae4b5",
+      "atlas": "atlases/trainer_green.png",
+      "portrait": "portraits/trainer_green.png",
+      "layers": {
+        "body": "layers/trainer_green_body.png",
+        "light": "layers/trainer_green_light.png"
+      },
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "9528190f656f5eac3678243fe1dee791a0552f6e8f5189f6387870fab05f68ef",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_purple",
+      "label": "紫色女孩",
+      "skinName": "弦月星甲",
+      "effectName": "星座与星芒",
+      "color": "#cfaff7",
+      "atlas": "atlases/trainer_purple.png",
+      "portrait": "portraits/trainer_purple.png",
+      "layers": {
+        "body": "layers/trainer_purple_body.png",
+        "light": "layers/trainer_purple_light.png"
+      },
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "57405de11bc18b0b390114acc346e07a4dc00e18527e910a0f84f413afb19a84",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    }
+  ]
+}

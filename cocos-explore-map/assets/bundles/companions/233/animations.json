@@ -1,0 +1,1622 @@
+{
+ "character": "YRT2",
+ "name": "云绒兔",
+ "source_number": 233,
+ "attribute": "一般",
+ "skill_name": "柔和音色",
+ "skill_description": "清润音色从轻启的口中流出，温柔旋律慢慢融进傍晚微风。",
+ "status": "visual_review_pending",
+ "frame_size": [
+  64,
+  64
+ ],
+ "direction_order": [
+  "S",
+  "SE",
+  "E",
+  "NE",
+  "N",
+  "NW",
+  "W",
+  "SW"
+ ],
+ "directions": {
+  "S": {
+   "name": "正面",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/S/idle/YRT2_S_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "69357f16e4c95ddd2ae494c4bbf320f2ec331eb1c7cd9a9420f48d63f6d69e25"
+      },
+      {
+       "file": "frames/S/idle/YRT2_S_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "d0f2e147c35c50f9f2fa052afaab0f80a72d47172a91dd100fec3c59d586e203"
+      },
+      {
+       "file": "frames/S/idle/YRT2_S_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "80a571b0e6ef6593d9176dde5c54e3ba9ca9e828ae5d6ec6ac348391826852f6"
+      },
+      {
+       "file": "frames/S/idle/YRT2_S_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "9f01a28952fc74b9558bd13f8336acdf6aa582a40e3ee8292c0c253c327db129"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/S/walk/YRT2_S_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "9fe6d67f394ae6f9ba037e16fa7aad8b064f0fe7ce9d56710bdccde0e220a411"
+      },
+      {
+       "file": "frames/S/walk/YRT2_S_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "41f841acd8d0e3c8df505edfa08747415a84d5cdc9d32e3c756bb1382bc0ae37"
+      },
+      {
+       "file": "frames/S/walk/YRT2_S_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "ffbb9587ed8f16a1a4daeb14ca1d7b91be81d1f649fd40aa82f3ce85cacf6617"
+      },
+      {
+       "file": "frames/S/walk/YRT2_S_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "485f1a41c0b7ce72de7f1142c5b9692b1bfdcfe8a570ffc31dbbcb22dd133137"
+      },
+      {
+       "file": "frames/S/walk/YRT2_S_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "63687b9fec6ceef67e667ce2ef5527c7dfa35fde8a8e0e21883935e332c07f91"
+      },
+      {
+       "file": "frames/S/walk/YRT2_S_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "03e1d65dad9a73f13ba2bd1829d5912fa4cb98468789263cfb0aa8b982460dbc"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/S/attack/YRT2_S_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "c6e9354ca5d953c06190172bd395cc80a9a9a78a1a08a8a1e9d9d2fd19192cc6"
+      },
+      {
+       "file": "frames/S/attack/YRT2_S_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "15d70b75abfc1c6b5a7267b16616172f8ec8ddd83211353053f6812a27ab91c1"
+      },
+      {
+       "file": "frames/S/attack/YRT2_S_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "3c2ad1490a83c5d09adcf302da76ea2cbb331338a4789f57bb994e219ad35e65"
+      },
+      {
+       "file": "frames/S/attack/YRT2_S_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "b2f6175c583da341b6a4dcdcfdca37e390dea899d57a6f79434907977d397635"
+      },
+      {
+       "file": "frames/S/attack/YRT2_S_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "35d237e90d0afa12dea2a0ab9f7150eb8d2f603c24007d655c2402eee0d6210c"
+      },
+      {
+       "file": "frames/S/attack/YRT2_S_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        0,
+        64,
+        64
+       ],
+       "sha256_rgba": "07a17478c38388e3626bac78677de127bb4aa93acd3e1bc55a232a74d4a6d23b"
+      }
+     ]
+    }
+   }
+  },
+  "SE": {
+   "name": "右前",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/SE/idle/YRT2_SE_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "36410aa8dfe111c3d9ef4eb7667692e817710110ed01041cced4c41c0fb2a42b"
+      },
+      {
+       "file": "frames/SE/idle/YRT2_SE_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "e8362ba76b98cd3dbda4254c247e7971346ce724e55c1651c5fc8f49e95eb292"
+      },
+      {
+       "file": "frames/SE/idle/YRT2_SE_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "4c491624de5688b4e10765a23f5df438590ddafc25be7eba80ae593219cb02d8"
+      },
+      {
+       "file": "frames/SE/idle/YRT2_SE_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "e21ad41ebc40ed8092e7c51db046d23d030e7465f7214fd48eeda34a02ed6adb"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "84758c7a299512935f4d058739079613e0928b6a90066e389f92ac142337d0ce"
+      },
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "04d7352a37120d547ba02c27e468493e3e9381a09b5ea4aac107e06834e3660f"
+      },
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "6608d9655b0150ee3d41dd70dc3eb08c4790465f4566c7b47e84b9362dcce413"
+      },
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "866862af62da44e10ec6d0879968e2758e1b94055677bdeb502b35ac41191c51"
+      },
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "e0440a6ef1bf78bd7ee1334b59738cb82c99a20105d3bb4ed52e6e1f14dce2ce"
+      },
+      {
+       "file": "frames/SE/walk/YRT2_SE_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "8b4893ab583e5f5e4ebd28a7c8c64da9fa00bff560dd57e14179ea4170f0b489"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "58393009ea47c97225b17e09b9c06740a96728d18d5f9f18022a1bf4bac9112c"
+      },
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "f46225d2494ba0773e696f4594d9a31032815c92b2daddd893da5771cad3170f"
+      },
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "ee766137222fdbbbac3c6ff6e146646310042bf7faf09a9bebee5c31a16e04db"
+      },
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "c28a2c430fa7d97dd1d0ccfba2570c66d3c64f8f89d20b2ebc267b9476a4bde1"
+      },
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "76ecded4a70de03a475f78a9c9b1473bc90cd7b07023ecc792c7ba5ea4c0dbd2"
+      },
+      {
+       "file": "frames/SE/attack/YRT2_SE_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        64,
+        64,
+        64
+       ],
+       "sha256_rgba": "4b00e379c8611c262ce68e3b6bd59d6fe39e3c364e35480305ad5637b02609f5"
+      }
+     ]
+    }
+   }
+  },
+  "E": {
+   "name": "右侧",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/E/idle/YRT2_E_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "d363a2bbd82eea265595b1ea10bc5e35f0e94b27a4d1690b49f904262ff0a0bb"
+      },
+      {
+       "file": "frames/E/idle/YRT2_E_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "b2a1a9292dac2e25d4490135819e1921cb4238e41c2a275ff72680d050f2709a"
+      },
+      {
+       "file": "frames/E/idle/YRT2_E_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "876f8dc9a24455ba8142ea8e65bc00d40d2b1e5688760ac2a2d3ffef00b3be6f"
+      },
+      {
+       "file": "frames/E/idle/YRT2_E_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "afe25a17b40a5b2b2857f94cac9b420b632bd6adc103f78701118507dccd8417"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/E/walk/YRT2_E_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "10144c2e758d5424c14810bdbcbeac937029ed0367412afc4e162244886ed06d"
+      },
+      {
+       "file": "frames/E/walk/YRT2_E_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "558e741e94bb7f74d654861785f77bebab951e23b99e16ea118001f7aeb67610"
+      },
+      {
+       "file": "frames/E/walk/YRT2_E_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "c25daa212bcf86584f5b00e75c433c7694edb2d6d14fc0153961c14da4c70b36"
+      },
+      {
+       "file": "frames/E/walk/YRT2_E_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "cfcdfb8739c01d5ec87a5e13dd6457ea5c294edd2d974e2abb76a3b7547d55a6"
+      },
+      {
+       "file": "frames/E/walk/YRT2_E_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "3a08b93df838d2423240d04e60c80fbb9080ee4d42868a222e6d6ada12dc69d7"
+      },
+      {
+       "file": "frames/E/walk/YRT2_E_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "2d62dbb20e5c025be9ac476c1c28c04b9621dfcf0bd2b45535f7038588685836"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/E/attack/YRT2_E_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "9325d4e3d1c55e72b79a7024a227416804665a9481cd9eedd8c126ac48f202d0"
+      },
+      {
+       "file": "frames/E/attack/YRT2_E_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "3459f42c39ad0afb367978886cc73f6f17161859610cdcde897a2aac33eee879"
+      },
+      {
+       "file": "frames/E/attack/YRT2_E_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "6133193af54f405ef43c3458b7489e3dccfbcf6ffb57589b6a9b65077aa14814"
+      },
+      {
+       "file": "frames/E/attack/YRT2_E_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "71bea7d2f1a098b03f6800da83da30e0896aa7b79ebb7e577d3294d7c31bc5cc"
+      },
+      {
+       "file": "frames/E/attack/YRT2_E_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "50853abdff0417d5525f45cbdb5093377ddea223a9a792118636f7ec466ad045"
+      },
+      {
+       "file": "frames/E/attack/YRT2_E_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        128,
+        64,
+        64
+       ],
+       "sha256_rgba": "d642f1996fb61c32a66144969cbe71408962e786a7aa2cf49be147b85fe13b03"
+      }
+     ]
+    }
+   }
+  },
+  "NE": {
+   "name": "右后",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/NE/idle/YRT2_NE_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "cb52799ddb8f19b7630fbf3b97de576bc05959a8ca9c9cdadef715b7ea39baa9"
+      },
+      {
+       "file": "frames/NE/idle/YRT2_NE_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "376df27076d206b7ffb979d6dbd4223ee42b59e550973852049b42abba997f20"
+      },
+      {
+       "file": "frames/NE/idle/YRT2_NE_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "4cb2bdf815fc0347e0139c3b65a774e594ba3f4809dee6b174c4e8478161f75b"
+      },
+      {
+       "file": "frames/NE/idle/YRT2_NE_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "c2676b913a89579e4056ee29df6c8a9dbf8c6115441cf33c16efd3141e683b85"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "1661686d97cb7eda66ce1256f1a1780f84ec905f013166cc67d7e97e9247a15f"
+      },
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "cadac67e2677b73c9a5e9157f60e6117526ce18c12e24f0b5243e4d97b357624"
+      },
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "6c4f4b69124babbe5fe109e91e132a54ed69416e602d345eecae9181614c499a"
+      },
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "7b0911ef749be1989344e0873f223e752ac326c411b3bfb853a2568a1ab59326"
+      },
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "faa42d4c7583b592a74fc299d5bb9026013f0c15a48907596919cd19e34b410a"
+      },
+      {
+       "file": "frames/NE/walk/YRT2_NE_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "d959c01bcac1252dc3b0399d6f34a44b0eaa6d747c42ea4cb041bf7148dcda12"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "9d0f757697c850134294355244b0f878ec72bff6b5188aa20b6908595d8a3dee"
+      },
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "c85a7b5d1f3225abf2ecc8b9528edf802b908c3983db723c373e46321fcc7902"
+      },
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "c298db726804c3c2279512fff178bd60bedf9d7611d5e76d240e75d927a79536"
+      },
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "874a7eaa3ec2674e95305e8113b4188168752a459ab84595a4129b2ddacabcfd"
+      },
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "f0e9e55759fef0e1870bcdbef3311378235e82a5d0f79020f612e5791117497b"
+      },
+      {
+       "file": "frames/NE/attack/YRT2_NE_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        192,
+        64,
+        64
+       ],
+       "sha256_rgba": "3404029870633553fd761b659e5c85980380fc08e1686d24c465a106e779fea7"
+      }
+     ]
+    }
+   }
+  },
+  "N": {
+   "name": "背面",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/N/idle/YRT2_N_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "dca576b0dd4193a0571731c145f73510360085e3824928be6409c3270bddec9a"
+      },
+      {
+       "file": "frames/N/idle/YRT2_N_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "9eff457cd1f3e659a0aad93e19799fd60231788a8a3dfca88a09ca41bf6ca33a"
+      },
+      {
+       "file": "frames/N/idle/YRT2_N_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "f7e371cd3fad485b66633f056d3349bb3be765d7cba5c874513260616c263161"
+      },
+      {
+       "file": "frames/N/idle/YRT2_N_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "9d2eb32232c3b1cabf9c1e482d6dae3652b5c883413759d8dd840cc47260eadc"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/N/walk/YRT2_N_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "ee58182bf3168123273e39df724c9416723d8cc0ebb597cea56881fb326fee00"
+      },
+      {
+       "file": "frames/N/walk/YRT2_N_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "259f3b90f23ce3c3147142f4abd0fd66a827ddcf0ba1052448185bac21f2853c"
+      },
+      {
+       "file": "frames/N/walk/YRT2_N_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "d8af30b833385c190e8d45f0975cadc92b095e674fe09ebd9ce64975e6f4ad0b"
+      },
+      {
+       "file": "frames/N/walk/YRT2_N_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "a982f6fff5dea6effb21da0147fb881f3993de8590c69abcf0b9ae0b53243752"
+      },
+      {
+       "file": "frames/N/walk/YRT2_N_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "21688a98318b50339d3e3a4c8eaa9d806fc91462502a71224baa1703fd8baebc"
+      },
+      {
+       "file": "frames/N/walk/YRT2_N_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "e33d1ec1be8dff205c5b8f527a239b31f1c1ce6faf57dfba1d5ef79de4afc0ef"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/N/attack/YRT2_N_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "92122bf9c243c36fae0606180e353ecacb533f8c4530758d30a6c060784fdc75"
+      },
+      {
+       "file": "frames/N/attack/YRT2_N_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "0bfcce3786aa4612cb3cbb2b177532e44d7a47f2791c41abaccc70b318f00ad3"
+      },
+      {
+       "file": "frames/N/attack/YRT2_N_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "85845e44fd759d6188539d15bd6a7750c778d8bbbe2a92c329e32f92abe9a2c0"
+      },
+      {
+       "file": "frames/N/attack/YRT2_N_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "5bfc0705342fdbbd640745f8c02e38a219305faea3ec90a6477596035fb26b55"
+      },
+      {
+       "file": "frames/N/attack/YRT2_N_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "87c2c9ea7460e104fd16a15f11d52cade09c608f51fe70df915187b302505bfc"
+      },
+      {
+       "file": "frames/N/attack/YRT2_N_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        256,
+        64,
+        64
+       ],
+       "sha256_rgba": "98f09ca19952af1f231c89fb7900e1d32301efb93b5894fecfdcc2efbbd10bad"
+      }
+     ]
+    }
+   }
+  },
+  "NW": {
+   "name": "左后",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/NW/idle/YRT2_NW_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "3aa1803b965607fd90bf58ade2bc70762bcdbd29a090b1486e6927e59f35a927"
+      },
+      {
+       "file": "frames/NW/idle/YRT2_NW_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "6f20f36bc794cd5519f0839f0024726aa9801d083c1c46a168cb842af3f76567"
+      },
+      {
+       "file": "frames/NW/idle/YRT2_NW_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "1000a779a18106764e6281f85c7f1f0ee55198570631e66274ebf766e9c36fa4"
+      },
+      {
+       "file": "frames/NW/idle/YRT2_NW_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "9f49852cd2bb8bb324aa867a0fdf4ec541b1959f53055c229c408c554e701b92"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "3cb4ff902a69e5b2bf60283bc3b44464b257b167bd94a87dacf0a83ef212a338"
+      },
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "ed077e7c1e86651dabfdb5fc59b29ae97fe65b1047d2aadfba1219d71a34f486"
+      },
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "3d341b3fcc673e0bf8397b3d366a4778287eb1d6edba030bdef9c41d0a356e9f"
+      },
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "92cc3b36685277dfacfc99afc759ab7e001a233864df7897b1fcef8440ad157b"
+      },
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "2ff95a69d8888c9725147c8f84b0b1012ac00faa9797d4898eaa9ff48e54d4b7"
+      },
+      {
+       "file": "frames/NW/walk/YRT2_NW_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "67d81fa1fa8794f8cc38bc3156dc4b65461d487bab919dbd991d5cd0a2ab979e"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "7c107495fdd224834ca80d91798974319340c3df2005e6a9474077ab396b2f35"
+      },
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "33039b2b20c4159c79ae27a90c029e6d224181d469f99964d4991cf098c41c20"
+      },
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "b7904c4a176432d5f74c5b9cb3e3987f93380b54ab4fa8fb710316f2db448749"
+      },
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "65015ce4ffead7bf38bf62c5494f9acc6e7eeb5065aca60fe48ccbfb061270d3"
+      },
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "eaece5fb029b2a7684f2d240f8f89d8893e7e0321ce25c3f1c331decfe20234b"
+      },
+      {
+       "file": "frames/NW/attack/YRT2_NW_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        320,
+        64,
+        64
+       ],
+       "sha256_rgba": "a46586706a5e741217932cf6f13f080488bd53bf14847456dd22e9dacfd61aad"
+      }
+     ]
+    }
+   }
+  },
+  "W": {
+   "name": "左侧",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/W/idle/YRT2_W_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "7fcfc6943a828aab45d5c6ff7a566521ddfdb77464ce0dd946025f038ea691fd"
+      },
+      {
+       "file": "frames/W/idle/YRT2_W_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "10822a863ae9825a3a5208836726a9723c0df13830d670bc2a7cbb2de9ece3ae"
+      },
+      {
+       "file": "frames/W/idle/YRT2_W_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "6660700ff1b4b1bd28c65f75c078c64e58806b0628861cca28b205e70ff84d14"
+      },
+      {
+       "file": "frames/W/idle/YRT2_W_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "276b4ac60941e6a92bab9874debae0a22d6f420ccc421f644cef2d7ab7bc8a7c"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/W/walk/YRT2_W_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "bbeb5e4a51d3f9db310819490adaa5191183664a4c8db8065128f3cb32a55e60"
+      },
+      {
+       "file": "frames/W/walk/YRT2_W_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "d78834fc645ec8efd9ec81ce6fe1601d65d490f6912cfe84ade72571f81a27c6"
+      },
+      {
+       "file": "frames/W/walk/YRT2_W_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "59a30980536bd6a7ed373542e02cfd7a00dfe3558c5b42db1883e144fd785977"
+      },
+      {
+       "file": "frames/W/walk/YRT2_W_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "e0f19c36680ab6a3c1e6ccd60792f372a9dcff9be4b944f225aa5547a60b95bd"
+      },
+      {
+       "file": "frames/W/walk/YRT2_W_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "9da0671186aee0044a2160de13d100360223726340f8e3b0b2f225591711aaf0"
+      },
+      {
+       "file": "frames/W/walk/YRT2_W_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "75daf2ae716f39b8021441531678594607da3fe28d85ee10b582c18f223347c7"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/W/attack/YRT2_W_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "ded06f70a714db07f1ab2fe18d1950aaddbf4b97c0af8084898a146b09248052"
+      },
+      {
+       "file": "frames/W/attack/YRT2_W_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "1e058beeba49f00a56b804480d97b739a5ce4a1f1d1df0ac54bdf8fe9c808e28"
+      },
+      {
+       "file": "frames/W/attack/YRT2_W_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "659e8c162994374c4e45975af4a4f02de082e48f454221344134ba62613aa236"
+      },
+      {
+       "file": "frames/W/attack/YRT2_W_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "0709845068df1276ece8c35a8465e259e8d3b114c488019c490305d49c89baeb"
+      },
+      {
+       "file": "frames/W/attack/YRT2_W_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "bcb249218568f53c58abb899b4cd1a4353f43c24b64f2935d8c46a1eade86e40"
+      },
+      {
+       "file": "frames/W/attack/YRT2_W_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        384,
+        64,
+        64
+       ],
+       "sha256_rgba": "287a7ae726780e245ad2b587776e1f0d489df0f69c4281639318c9f264b6c2a8"
+      }
+     ]
+    }
+   }
+  },
+  "SW": {
+   "name": "左前",
+   "clips": {
+    "idle": {
+     "name": "待机",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/SW/idle/YRT2_SW_idle_00.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        0,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "dcc4c1c9ff9461b3ad5259a0db45199b0c7e5b0278e5a7f18122d4c48c5ee4b1"
+      },
+      {
+       "file": "frames/SW/idle/YRT2_SW_idle_01.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        64,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "df481bf728e706a3fa57de34ec1a202e9afbd05e26c17e6eae01408c05f3ffe5"
+      },
+      {
+       "file": "frames/SW/idle/YRT2_SW_idle_02.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        128,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "dacf72b8cad8282ac5c5ece38e50e3d85d5806bb494bc11768efc7ec39125a77"
+      },
+      {
+       "file": "frames/SW/idle/YRT2_SW_idle_03.png",
+       "duration_ms": 180,
+       "atlas_rect": [
+        192,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "0ae5bae1a3333b77b21e7c6b6bec19725da67b77656d4623a68df3cd8d0d0dd9"
+      }
+     ]
+    },
+    "walk": {
+     "name": "移动",
+     "loop": true,
+     "frames": [
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_00.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        256,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "e59866211077a350439c4ea8a3b5065cee14b19a6d0fbfc9f5696aa05ba40479"
+      },
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_01.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        320,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "8af39b53be8336cdee786d14100750a07978a5e5d6e6e42ab180a2a25a52f2a8"
+      },
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_02.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        384,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "f4972ffdbf9bd58fb895b35511904fa0edea7d0abec4549a484fab70083f4edf"
+      },
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_03.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        448,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "f086a6e6090dd47207beabdb9f8c8d8b937be46277d7327879ed69e2ea9ff730"
+      },
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_04.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        512,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "a991c1f76bae723b4cfc3569f4eb1b0d91cad2034de22eadfe9f1a607dada0ab"
+      },
+      {
+       "file": "frames/SW/walk/YRT2_SW_walk_05.png",
+       "duration_ms": 100,
+       "atlas_rect": [
+        576,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "9263753be833abbe84575b8b0048621ea6498355384dd2665149655409cdde58"
+      }
+     ]
+    },
+    "attack": {
+     "name": "攻击",
+     "loop": false,
+     "frames": [
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_00.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        640,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "6a183de1fa46149ca238bbc49beb2b3925051844f921ea3fac3f6a4ed822ac4f"
+      },
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_01.png",
+       "duration_ms": 140,
+       "atlas_rect": [
+        704,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "ff6ab0d9d899817a6ca22f4eeb73d4f9f1108f317e84ef16a8b98e01e6c55807"
+      },
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_02.png",
+       "duration_ms": 80,
+       "atlas_rect": [
+        768,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "0b9a15d29ece7bcf3ab9dd79f1f34945bc09acdeab2a698ea59da74803feebb3"
+      },
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_03.png",
+       "duration_ms": 110,
+       "atlas_rect": [
+        832,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "112bbf60baf4f6b9c8db2a5990de8e6c4befda0b8df3431da59ff761fae373f3"
+      },
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_04.png",
+       "duration_ms": 120,
+       "atlas_rect": [
+        896,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "20697b70337ba9d8b4cac09e41e27131c04951255558be35658a1d2842000ad2"
+      },
+      {
+       "file": "frames/SW/attack/YRT2_SW_attack_05.png",
+       "duration_ms": 190,
+       "atlas_rect": [
+        960,
+        448,
+        64,
+        64
+       ],
+       "sha256_rgba": "2283545b0c1f33b38fd6d9a565f697dfebffe5be8d1ca6176152bb6c5f186b89"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "pivot_suggestion_normalized": [
+  0.5,
+  0.0625
+ ],
+ "pivot_note": "Unity左下原点。当前为公共画布建议锚点，需逐动作核对脚底或悬浮高度。"
+}

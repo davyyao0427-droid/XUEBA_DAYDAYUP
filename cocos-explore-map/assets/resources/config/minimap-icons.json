@@ -1,0 +1,10 @@
+{
+  "说明": "槽位可填写 resources 目录内的 PNG 资源路径（不含扩展名）。空值使用原创图形；木箱与场景共用 chests.json 配色，学习祭坛使用原创石刻。",
+  "slots": {
+    "chest": "", "freechest": "", "cursedchest": "", "altar": "",
+    "greed": "", "berry": "", "pickup": "",
+    "boss": "ui/icons/map-boss", "portal": "ui/icons/map-portal", "cursed": "ui/icons/map-cursed",
+    "challenge": "ui/icons/map-challenge", "cage": "ui/icons/map-cage", "rock": "ui/icons/map-rock",
+    "shroom": "ui/icons/map-shroom"
+  }
+}

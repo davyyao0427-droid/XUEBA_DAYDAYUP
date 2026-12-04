@@ -1,0 +1,238 @@
+{
+  "version": 1,
+  "created": "2026-11-19",
+  "frameSize": [
+    128,
+    128
+  ],
+  "directionOrder": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "anchorPx": [
+    64,
+    120
+  ],
+  "anchorOrigin": "top-left",
+  "unitsPerPixel": 0.03,
+  "durationUnit": "1/60 second",
+  "textureFilter": "nearest",
+  "alphaCutoff": 0.5,
+  "totalFrameCount": 384,
+  "characters": [
+    {
+      "id": "trainer_blue",
+      "label": "蓝色男孩",
+      "atlas": "atlases/trainer_blue.png",
+      "portrait": "portraits/trainer_blue.png",
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "c79e6b4f13f395ae5bfb44cf2806f99f61a3bfdd1c32118ffed4ff8fea227114",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_orange",
+      "label": "橙色女孩",
+      "atlas": "atlases/trainer_orange.png",
+      "portrait": "portraits/trainer_orange.png",
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "f324017d69300cb60b3a36b9e30e42510b9e116340d6eef4fcd09b65706ba10f",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_green",
+      "label": "绿色男孩",
+      "atlas": "atlases/trainer_green.png",
+      "portrait": "portraits/trainer_green.png",
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "3f20471956b34019c3c0d7cdbb4eb20d72200238305c5ad443e5520058f123a7",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    },
+    {
+      "id": "trainer_purple",
+      "label": "紫色女孩",
+      "atlas": "atlases/trainer_purple.png",
+      "portrait": "portraits/trainer_purple.png",
+      "w": 1536,
+      "h": 1024,
+      "anchorPx": [
+        64,
+        120
+      ],
+      "unitsPerPixel": 0.03,
+      "sha256": "22219c6bf0dfcda2985d3548edad175461d0898d7381e0eae031908c3980c568",
+      "anims": {
+        "idle": {
+          "x": 0,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 4,
+          "rows": 8,
+          "d": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "fps": 6,
+          "loop": true
+        },
+        "walk": {
+          "x": 512,
+          "y": 0,
+          "fw": 128,
+          "fh": 128,
+          "n": 8,
+          "rows": 8,
+          "d": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          "fps": 10,
+          "loop": true
+        }
+      }
+    }
+  ]
+}

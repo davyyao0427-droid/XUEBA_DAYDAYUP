@@ -1,0 +1,31 @@
+{
+  "iconSlot": "可替换槽位。resource 填写 resources 下的 SpriteFrame 路径，留空时绘制原创图形。",
+  "items": [
+    {"id": "hearth-seed", "name": "暖心籽", "rarity": 0, "description": "最大生命 +15", "icon": {"shape": "seed", "color": "#e47e71", "resource": ""}, "max": 10, "mods": [{"stat": "maxHp", "add": 15}]},
+    {"id": "wind-stitch", "name": "穿林线", "rarity": 0, "description": "移动速度 +7%", "icon": {"shape": "feather", "color": "#8ac4aa", "resource": ""}, "max": 10, "mods": [{"stat": "moveSpeed", "mul": 1.07}]},
+    {"id": "veil-leaf", "name": "影叶", "rarity": 0, "description": "闪避率 +4%", "icon": {"shape": "leaf", "color": "#85bca5", "resource": ""}, "max": 10, "mods": [{"stat": "evasion", "add": 0.04}]},
+    {"id": "mint-seal", "name": "铸纹印", "rarity": 0, "description": "金币收益 +20%", "icon": {"shape": "seal", "color": "#f0bb64", "resource": ""}, "max": 10, "mods": [{"stat": "gold", "mul": 1.2}]},
+    {"id": "keen-prism", "name": "棱光片", "rarity": 0, "description": "暴击率 +6%", "icon": {"shape": "shard", "color": "#82c5cf", "resource": ""}, "max": 10, "mods": [{"stat": "critChance", "add": 0.06}]},
+    {"id": "ring-stone", "name": "涟纹石", "rarity": 0, "description": "作用范围 +10%", "icon": {"shape": "coil", "color": "#86b9ef", "resource": ""}, "max": 10, "mods": [{"stat": "area", "mul": 1.1}]},
+    {"id": "dew-cup", "name": "晨露盏", "rarity": 0, "description": "每秒恢复 0.6 生命", "icon": {"shape": "drop", "color": "#84c8be", "resource": ""}, "max": 10, "mods": [{"stat": "regen", "add": 0.6}]},
+    {"id": "bark-tile", "name": "厚栎片", "rarity": 0, "description": "护甲 +5", "icon": {"shape": "ward", "color": "#c39575", "resource": ""}, "max": 10, "mods": [{"stat": "armor", "add": 5}]},
+    {"id": "ram-fibre", "name": "绷弦纤维", "rarity": 1, "description": "物理伤害 +15%", "icon": {"shape": "coil", "color": "#e8ac79", "resource": ""}, "max": 10, "mods": [{"stat": "physical", "mul": 1.15}]},
+    {"id": "echo-cone", "name": "回声果壳", "rarity": 1, "description": "特殊伤害 +15%", "icon": {"shape": "seed", "color": "#a398db", "resource": ""}, "max": 10, "mods": [{"stat": "special", "mul": 1.15}]},
+    {"id": "swift-plume", "name": "振羽结", "rarity": 1, "description": "攻击速度 +10%", "icon": {"shape": "feather", "color": "#82cdd5", "resource": ""}, "max": 10, "mods": [{"stat": "attackSpeed", "mul": 1.1}]},
+    {"id": "cut-glass", "name": "裂光镜片", "rarity": 1, "description": "暴击伤害 +30%", "icon": {"shape": "shard", "color": "#ce99cc", "resource": ""}, "max": 10, "mods": [{"stat": "critDamage", "add": 0.3}]},
+    {"id": "trail-folio", "name": "林间手札", "rarity": 1, "description": "经验收益 +15%", "icon": {"shape": "seal", "color": "#92c59a", "resource": ""}, "max": 10, "mods": [{"stat": "xpGain", "mul": 1.15}]},
+    {"id": "long-wick", "name": "长明芯", "rarity": 1, "description": "持续时间 +20%", "icon": {"shape": "drop", "color": "#efb467", "resource": ""}, "max": 10, "mods": [{"stat": "duration", "mul": 1.2}]},
+    {"id": "thorn-plate", "name": "刺纹片", "rarity": 1, "description": "反伤 +25", "icon": {"shape": "ward", "color": "#bc9478", "resource": ""}, "max": 10, "mods": [{"stat": "thorns", "add": 25}]},
+    {"id": "ember-vow", "name": "余烬契", "rarity": 2, "description": "总伤害 +30%，最大生命 −10%", "icon": {"shape": "leaf", "color": "#e48668", "resource": ""}, "max": 5, "mods": [{"stat": "damage", "mul": 1.3}, {"stat": "maxHp", "mul": 0.9}]},
+    {"id": "twin-thread", "name": "双股风绳", "rarity": 2, "description": "移动速度 +20%，攻击速度 +10%", "icon": {"shape": "coil", "color": "#7ec9b4", "resource": ""}, "max": 5, "mods": [{"stat": "moveSpeed", "mul": 1.2}, {"stat": "attackSpeed", "mul": 1.1}]},
+    {"id": "iron-bark", "name": "铁心树皮", "rarity": 2, "description": "护甲 +12，最大生命 +12%", "icon": {"shape": "ward", "color": "#969bad", "resource": ""}, "max": 10, "mods": [{"stat": "armor", "add": 12}, {"stat": "maxHp", "mul": 1.12}]},
+    {"id": "far-beacon", "name": "远灯印", "rarity": 2, "description": "经验收益 +25%，拾取距离 +2 米", "icon": {"shape": "seal", "color": "#f0be69", "resource": ""}, "max": 10, "mods": [{"stat": "xpGain", "mul": 1.25}, {"stat": "pickupRange", "add": 2}]},
+    {"id": "rain-knot", "name": "青雨结", "rarity": 2, "description": "每秒恢复 2 生命，状态伤害 +20%", "icon": {"shape": "drop", "color": "#8ecab4", "resource": ""}, "max": 10, "mods": [{"stat": "regen", "add": 2}, {"stat": "statusDamage", "mul": 1.2}]},
+    {"id": "fork-crystal", "name": "分棱晶", "rarity": 3, "description": "弹道数量 +1", "icon": {"shape": "shard", "color": "#c6a3ea", "resource": ""}, "max": 10, "mods": [{"stat": "projectiles", "add": 1}]},
+    {"id": "drum-seed", "name": "鼓节籽", "rarity": 3, "description": "攻击速度 +20%", "icon": {"shape": "seed", "color": "#dc936f", "resource": ""}, "max": 10, "mods": [{"stat": "attackSpeed", "mul": 1.2}]},
+    {"id": "aurora-leaf", "name": "极光叶", "rarity": 3, "description": "总伤害和作用范围各 +15%", "icon": {"shape": "leaf", "color": "#b5cd81", "resource": ""}, "max": 10, "mods": [{"stat": "damage", "mul": 1.15}, {"stat": "area", "mul": 1.15}]},
+    {"id": "night-weave", "name": "夜织纹", "rarity": 3, "description": "暴击伤害 +40%，暴击率 +8%", "icon": {"shape": "feather", "color": "#b59bdc", "resource": ""}, "max": 10, "mods": [{"stat": "critDamage", "add": 0.4}, {"stat": "critChance", "add": 0.08}]},
+    {"id": "branch-crown", "name": "分枝冠", "rarity": 4, "description": "弹道数量 +2，作用范围 +25%", "icon": {"shape": "ward", "color": "#ebc378", "resource": ""}, "max": 2, "mods": [{"stat": "projectiles", "add": 2}, {"stat": "area", "mul": 1.25}]},
+    {"id": "dawn-weave", "name": "朝霞织带", "rarity": 4, "description": "总伤害 +30%，攻击速度 +20%", "icon": {"shape": "coil", "color": "#eab764", "resource": ""}, "max": 2, "mods": [{"stat": "damage", "mul": 1.3}, {"stat": "attackSpeed", "mul": 1.2}]}
+  ]
+}

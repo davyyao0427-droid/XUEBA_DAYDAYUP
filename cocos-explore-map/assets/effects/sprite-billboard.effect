@@ -1,0 +1,77 @@
+CCEffect %{
+  techniques:
+  - name: sprite
+    passes:
+    - vert: actor-vs:vert
+      frag: actor-fs:frag
+      rasterizerState: { cullMode: none }
+      properties:
+        atlasMap: { value: white }
+        frameRect: { value: [0, 0, 1, 1] }
+        spriteParams: { value: [0.35, 0.25, 0.5, 0] }
+  - name: shadow
+    passes:
+    - vert: shadow-vs:vert
+      frag: shadow-fs:frag
+      rasterizerState: { cullMode: none }
+      depthStencilState: { depthTest: true, depthWrite: false }
+      blendState:
+        targets:
+        - { blend: true, blendSrc: src_alpha, blendDst: one_minus_src_alpha, blendDstAlpha: one_minus_src_alpha }
+}%
+
+CCProgram actor-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  out vec2 v_uv;
+  out float v_depth;
+  uniform Sprite { vec4 frameRect; vec4 spriteParams; };
+  vec4 vert() {
+    vec3 up = normalize(mix(vec3(0.0, 1.0, 0.0), cc_matViewInv[1].xyz, spriteParams.x));
+    vec3 world = cc_matWorld[3].xyz + cc_matViewInv[0].xyz * a_position.x + up * a_position.y;
+    vec4 view = cc_matView * vec4(world, 1.0);
+    view.z += spriteParams.y;
+    v_uv = frameRect.xy + a_texCoord * frameRect.zw;
+    v_depth = -view.z;
+    return cc_matProj * view;
+  }
+}%
+
+CCProgram actor-fs %{
+  precision highp float;
+  #include <forest-fog>
+  in vec2 v_uv;
+  in float v_depth;
+  uniform sampler2D atlasMap;
+  uniform Sprite { vec4 frameRect; vec4 spriteParams; };
+  vec4 frag() {
+    vec4 texel = texture(atlasMap, v_uv);
+    if (texel.a < spriteParams.z) discard;
+    return forestOutput(mix(SRGBToLinear(texel.rgb), vec3(1.0), spriteParams.w), 1.0, v_depth);
+  }
+}%
+
+CCProgram shadow-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  #include <builtin/uniforms/cc-local>
+  in vec3 a_position;
+  in vec2 a_texCoord;
+  out vec2 v_uv;
+  vec4 vert() {
+    v_uv = a_texCoord * 2.0 - 1.0;
+    return cc_matProj * cc_matView * cc_matWorld * vec4(a_position, 1.0);
+  }
+}%
+
+CCProgram shadow-fs %{
+  precision highp float;
+  in vec2 v_uv;
+  vec4 frag() {
+    float fade = 1.0 - smoothstep(0.25, 1.0, dot(v_uv, v_uv));
+    return vec4(0.055, 0.07, 0.06, fade * 0.36);
+  }
+}%

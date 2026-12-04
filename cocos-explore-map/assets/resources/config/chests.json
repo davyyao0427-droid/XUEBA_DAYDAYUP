@@ -1,0 +1,6 @@
+{
+  "slot": "可替换槽位。prefab 填写 resources 下的原创模型 Prefab 路径，留空时按下列配色生成木箱。lid 是以后沿为转轴的箱盖节点。",
+  "chest":       { "prefab": "", "lid": "Lid", "colors": ["#66432f", "#ad7040", "#ecc879"] },
+  "freechest":   { "prefab": "", "lid": "Lid", "colors": ["#365b80", "#5892ad", "#b5e7ee"] },
+  "cursedchest": { "prefab": "", "lid": "Lid", "colors": ["#412f58", "#834e94", "#ca9bde"] }
+}

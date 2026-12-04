@@ -1,0 +1,49 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: enemy-vs:vert
+      frag: enemy-fs:frag
+      rasterizerState: { cullMode: none }
+      properties:
+        atlasMap: { value: white }
+        spriteParams: { value: [0.35, 0.25, 0.5, 0] }
+}%
+
+CCProgram enemy-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  in vec3 a_position;
+  in vec3 a_normal;
+  in vec2 a_texCoord;
+  in vec4 a_color;
+  out vec2 v_uv;
+  out vec4 v_tint;
+  out vec2 v_flashDepth;
+  uniform Sprite { vec4 spriteParams; };
+  vec4 vert() {
+    vec3 up = normalize(mix(vec3(0.0, 1.0, 0.0), cc_matViewInv[1].xyz, spriteParams.x));
+    vec3 world = a_position + cc_matViewInv[0].xyz * a_normal.x + up * a_normal.y;
+    vec4 view = cc_matView * vec4(world, 1.0);
+    view.z += spriteParams.y;
+    v_uv = a_texCoord;
+    v_tint = a_color;
+    v_flashDepth = vec2(a_normal.z, -view.z);
+    return cc_matProj * view;
+  }
+}%
+CCProgram enemy-fs %{
+  precision highp float;
+  #include <../../effects/forest-fog>
+  in vec2 v_uv;
+  in vec4 v_tint;
+  in vec2 v_flashDepth;
+  uniform sampler2D atlasMap;
+  uniform Sprite { vec4 spriteParams; };
+  vec4 frag() {
+    vec4 texel = texture(atlasMap, v_uv);
+    if (texel.a < spriteParams.z) discard;
+    float brightness = dot(texel.rgb, vec3(0.299, 0.587, 0.114));
+    vec3 tinted = mix(texel.rgb, v_tint.rgb * (0.3 + brightness * 0.9), v_tint.a);
+    return forestOutput(mix(SRGBToLinear(tinted), vec3(1.0), v_flashDepth.x), 1.0, v_flashDepth.y);
+  }
+}%
