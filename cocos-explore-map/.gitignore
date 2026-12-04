@@ -1,0 +1,15 @@
+library/
+temp/
+local/
+build/
+profiles/
+native/
+node_modules/
+tools/map-export/out/
+tools/asset-import/cache/
+tools/vfx-bake/out/
+*.log
+.DS_Store
+
+!docs/reports/**/*.log
+!reports/**/*.log
