@@ -1,0 +1,274 @@
+{
+  "bookId": "example-walk-and-lunch",
+  "name": "示例教材",
+  "grade": 4,
+  "semester": "上学期",
+  "coverPath": "example/cover.png",
+  "open": true,
+  "units": [
+    {
+      "unitId": "park",
+      "name": "沿着公园小路",
+      "onboardingWords": {
+        "1": ["park-tree", "park-house", "park-bike"],
+        "2": ["park-road", "park-boat", "park-gate"],
+        "4": ["park-bridge", "park-bench", "park-hill"]
+      },
+      "words": [
+        {
+          "wordId": "park-boat", "english": "boat", "chinese": "小船", "phonetic": "/bəʊt/",
+          "imagePath": "example/park/words/boat.png", "audioPath": "example/park/words/boat.mp3", "phrase": "a paper boat", "phraseChinese": "一只纸船"
+        },
+        {
+          "wordId": "park-bridge", "english": "bridge", "chinese": "桥", "phonetic": "/brɪdʒ/",
+          "imagePath": "example/park/words/bridge.png", "audioPath": "example/park/words/bridge.mp3", "phrase": "a stone bridge", "phraseChinese": "一座石桥"
+        },
+        {
+          "wordId": "park-bench", "english": "bench", "chinese": "长椅", "phonetic": "/bentʃ/",
+          "imagePath": "example/park/words/bench.png", "audioPath": "example/park/words/bench.mp3", "phrase": "a green bench", "phraseChinese": "一把绿色的长椅"
+        },
+        {
+          "wordId": "park-pond", "english": "pond", "chinese": "池塘", "phonetic": "/pɒnd/",
+          "imagePath": "example/park/words/pond.png", "audioPath": "example/park/words/pond.mp3", "phrase": "a round pond", "phraseChinese": "一个圆形的池塘"
+        },
+        {
+          "wordId": "park-road", "english": "road", "chinese": "道路", "phonetic": "/rəʊd/",
+          "imagePath": "example/park/words/road.png", "audioPath": "example/park/words/road.mp3", "phrase": "a quiet road", "phraseChinese": "一条安静的路"
+        },
+        {
+          "wordId": "park-hill", "english": "hill", "chinese": "小山", "phonetic": "/hɪl/",
+          "imagePath": "example/park/words/hill.png", "audioPath": "example/park/words/hill.mp3", "phrase": "a grassy hill", "phraseChinese": "一座长满草的小山"
+        },
+        {
+          "wordId": "park-bike", "english": "bike", "chinese": "自行车", "phonetic": "/baɪk/",
+          "imagePath": "example/park/words/bike.png", "audioPath": "example/park/words/bike.mp3", "phrase": "a blue bike", "phraseChinese": "一辆蓝色的自行车"
+        },
+        {
+          "wordId": "park-gate", "english": "gate", "chinese": "大门", "phonetic": "/ɡeɪt/",
+          "imagePath": "example/park/words/gate.png", "audioPath": "example/park/words/gate.mp3", "phrase": "a wooden gate", "phraseChinese": "一扇木制大门"
+        },
+        {
+          "wordId": "park-tree", "english": "tree", "chinese": "树", "phonetic": "/triː/",
+          "imagePath": "example/park/words/tree.png", "audioPath": "example/park/words/tree.mp3", "phrase": "a tall tree", "phraseChinese": "一棵高大的树"
+        },
+        {
+          "wordId": "park-house", "english": "house", "chinese": "房子", "phonetic": "/haʊs/",
+          "imagePath": "example/park/words/house.png", "audioPath": "example/park/words/house.mp3", "phrase": "a little house", "phraseChinese": "一座小房子"
+        }
+      ],
+      "sentences": [
+        {
+          "sentenceId": "park-paper-boat", "english": "My paper boat floats under the bridge.", "chinese": "我的纸船从桥下漂过。",
+          "audioPath": "example/park/sentences/paper-boat.mp3", "chunks": ["My paper boat", "floats", "under the bridge."]
+        },
+        {
+          "sentenceId": "park-green-bench", "english": "A green bench faces the pond.", "chinese": "一把绿色长椅朝着池塘。",
+          "audioPath": "example/park/sentences/green-bench.mp3", "chunks": ["A green bench", "faces", "the pond."]
+        },
+        {
+          "sentenceId": "park-winding-road", "english": "The road winds up the hill.", "chinese": "这条路蜿蜒着通往山上。",
+          "audioPath": "example/park/sentences/winding-road.mp3", "chunks": ["The road", "winds up", "the hill."]
+        },
+        {
+          "sentenceId": "park-blue-bike", "english": "My blue bike stands by the gate.", "chinese": "我的蓝色自行车停在大门旁。",
+          "audioPath": "example/park/sentences/blue-bike.mp3", "chunks": ["My blue bike", "stands", "by the gate."]
+        },
+        {
+          "sentenceId": "park-tree-shade", "english": "A tall tree shades the little house.", "chinese": "一棵高高的树给小房子遮阴。",
+          "audioPath": "example/park/sentences/tree-shade.mp3", "chunks": ["A tall tree", "shades", "the little house."]
+        }
+      ],
+      "planDays": [
+        {
+          "coreWordIds": ["park-boat", "park-bridge", "park-bench", "park-pond", "park-road"],
+          "coreSentenceIds": ["park-paper-boat", "park-green-bench"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["park-road", "park-hill", "park-boat", "park-bridge", "park-pond"],
+          "coreSentenceIds": ["park-winding-road", "park-paper-boat"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["park-bike", "park-gate", "park-road", "park-hill", "park-bench"],
+          "coreSentenceIds": ["park-blue-bike", "park-winding-road"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["park-tree", "park-house", "park-bike", "park-gate", "park-boat"],
+          "coreSentenceIds": ["park-tree-shade", "park-blue-bike"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["park-bench", "park-pond", "park-tree", "park-house", "park-bridge"],
+          "coreSentenceIds": ["park-green-bench", "park-tree-shade"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        }
+      ],
+      "vocabLevels": [
+        {"mix": {"PK-T2": 14, "PK-T4": 10, "PK-T5": 6}},
+        {"mix": {"PK-T2": 12, "PK-T4": 10, "PK-T5": 8}},
+        {"mix": {"PK-T2": 10, "PK-T4": 10, "PK-T5": 10}},
+        {"mix": {"PK-T2": 8, "PK-T4": 12, "PK-T5": 10}},
+        {"mix": {"PK-T2": 8, "PK-T4": 10, "PK-T5": 12}}
+      ]
+    },
+    {
+      "unitId": "kitchen",
+      "name": "厨房里的水果午餐",
+      "onboardingWords": {
+        "3": ["kitchen-pear", "kitchen-cup", "kitchen-peach"],
+        "5": ["kitchen-bowl", "kitchen-spoon", "kitchen-plate"],
+        "6": ["kitchen-plum", "kitchen-tray", "kitchen-jar"]
+      },
+      "words": [
+        {
+          "wordId": "kitchen-plum", "english": "plum", "chinese": "李子", "phonetic": "/plʌm/",
+          "imagePath": "example/kitchen/words/plum.png", "audioPath": "example/kitchen/words/plum.mp3", "phrase": "a purple plum", "phraseChinese": "一个紫色的李子"
+        },
+        {
+          "wordId": "kitchen-tray", "english": "tray", "chinese": "托盘", "phonetic": "/treɪ/",
+          "imagePath": "example/kitchen/words/tray.png", "audioPath": "example/kitchen/words/tray.mp3", "phrase": "a wooden tray", "phraseChinese": "一个木托盘"
+        },
+        {
+          "wordId": "kitchen-spoon", "english": "spoon", "chinese": "勺子", "phonetic": "/spuːn/",
+          "imagePath": "example/kitchen/words/spoon.png", "audioPath": "example/kitchen/words/spoon.mp3", "phrase": "a small spoon", "phraseChinese": "一把小勺子"
+        },
+        {
+          "wordId": "kitchen-bowl", "english": "bowl", "chinese": "碗", "phonetic": "/bəʊl/",
+          "imagePath": "example/kitchen/words/bowl.png", "audioPath": "example/kitchen/words/bowl.mp3", "phrase": "an empty bowl", "phraseChinese": "一只空碗"
+        },
+        {
+          "wordId": "kitchen-lemon", "english": "lemon", "chinese": "柠檬", "phonetic": "/ˈlemən/",
+          "imagePath": "example/kitchen/words/lemon.png", "audioPath": "example/kitchen/words/lemon.mp3", "phrase": "a yellow lemon", "phraseChinese": "一个黄色的柠檬"
+        },
+        {
+          "wordId": "kitchen-plate", "english": "plate", "chinese": "盘子", "phonetic": "/pleɪt/",
+          "imagePath": "example/kitchen/words/plate.png", "audioPath": "example/kitchen/words/plate.mp3", "phrase": "a blue plate", "phraseChinese": "一个蓝色的盘子"
+        },
+        {
+          "wordId": "kitchen-peach", "english": "peach", "chinese": "桃子", "phonetic": "/piːtʃ/",
+          "imagePath": "example/kitchen/words/peach.png", "audioPath": "example/kitchen/words/peach.mp3", "phrase": "peach jam", "phraseChinese": "桃子酱"
+        },
+        {
+          "wordId": "kitchen-jar", "english": "jar", "chinese": "罐子", "phonetic": "/dʒɑː/",
+          "imagePath": "example/kitchen/words/jar.png", "audioPath": "example/kitchen/words/jar.mp3", "phrase": "a glass jar", "phraseChinese": "一个玻璃罐"
+        },
+        {
+          "wordId": "kitchen-pear", "english": "pear", "chinese": "梨", "phonetic": "/peə/",
+          "imagePath": "example/kitchen/words/pear.png", "audioPath": "example/kitchen/words/pear.mp3", "phrase": "pear juice", "phraseChinese": "梨汁"
+        },
+        {
+          "wordId": "kitchen-cup", "english": "cup", "chinese": "杯子", "phonetic": "/kʌp/",
+          "imagePath": "example/kitchen/words/cup.png", "audioPath": "example/kitchen/words/cup.mp3", "phrase": "a white cup", "phraseChinese": "一只白色的杯子"
+        }
+      ],
+      "sentences": [
+        {
+          "sentenceId": "kitchen-rolling-plum", "english": "A plum rolls across my tray.", "chinese": "一个李子从我的托盘这一边滚到另一边。",
+          "audioPath": "example/kitchen/sentences/rolling-plum.mp3", "chunks": ["A plum", "rolls across", "my tray."]
+        },
+        {
+          "sentenceId": "kitchen-empty-bowl", "english": "A spoon rests in my empty bowl.", "chinese": "我的空碗里放着一把勺子。",
+          "audioPath": "example/kitchen/sentences/empty-bowl.mp3", "chunks": ["A spoon", "rests in", "my empty bowl."]
+        },
+        {
+          "sentenceId": "kitchen-lemon-plate", "english": "I put a lemon on the blue plate.", "chinese": "我把一个柠檬放在蓝盘子上。",
+          "audioPath": "example/kitchen/sentences/lemon-plate.mp3", "chunks": ["I put", "a lemon", "on the blue plate."]
+        },
+        {
+          "sentenceId": "kitchen-peach-jam", "english": "My peach jam fills a little jar.", "chinese": "我的桃子酱装满了一个小罐子。",
+          "audioPath": "example/kitchen/sentences/peach-jam.mp3", "chunks": ["My peach jam", "fills", "a little jar."]
+        },
+        {
+          "sentenceId": "kitchen-pear-juice", "english": "I pour pear juice into the cup.", "chinese": "我把梨汁倒进杯子里。",
+          "audioPath": "example/kitchen/sentences/pear-juice.mp3", "chunks": ["I pour", "pear juice", "into the cup."]
+        }
+      ],
+      "planDays": [
+        {
+          "coreWordIds": ["kitchen-plum", "kitchen-tray", "kitchen-spoon", "kitchen-bowl", "kitchen-lemon"],
+          "coreSentenceIds": ["kitchen-rolling-plum", "kitchen-empty-bowl"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["kitchen-lemon", "kitchen-plate", "kitchen-plum", "kitchen-tray", "kitchen-bowl"],
+          "coreSentenceIds": ["kitchen-lemon-plate", "kitchen-rolling-plum"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["kitchen-peach", "kitchen-jar", "kitchen-spoon", "kitchen-bowl", "kitchen-plate"],
+          "coreSentenceIds": ["kitchen-peach-jam", "kitchen-empty-bowl"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["kitchen-pear", "kitchen-cup", "kitchen-lemon", "kitchen-plate", "kitchen-jar"],
+          "coreSentenceIds": ["kitchen-pear-juice", "kitchen-lemon-plate"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        },
+        {
+          "coreWordIds": ["kitchen-peach", "kitchen-jar", "kitchen-pear", "kitchen-cup", "kitchen-tray"],
+          "coreSentenceIds": ["kitchen-peach-jam", "kitchen-pear-juice"],
+          "template": [
+            "PK-T1", "PK-T1", "PK-T1", "PK-T1", "PK-T1",
+            "PK-T2", "PK-T4", "PK-T2", "PK-T4", "PK-T3", "PK-T5",
+            "PK-T2", "PK-T4", "PK-T3", "PK-T5", "PK-T4",
+            "PK-T6", "PK-T7", "PK-T6", "PK-T7"
+          ]
+        }
+      ],
+      "vocabLevels": [
+        {"mix": {"PK-T2": 14, "PK-T4": 10, "PK-T5": 6}},
+        {"mix": {"PK-T2": 12, "PK-T4": 10, "PK-T5": 8}},
+        {"mix": {"PK-T2": 10, "PK-T4": 10, "PK-T5": 10}},
+        {"mix": {"PK-T2": 8, "PK-T4": 12, "PK-T5": 10}},
+        {"mix": {"PK-T2": 8, "PK-T4": 10, "PK-T5": 12}}
+      ]
+    }
+  ]
+}
