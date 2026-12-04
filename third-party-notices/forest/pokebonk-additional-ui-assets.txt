@@ -1,0 +1,40 @@
+Additional PokéBonk UI and environment assets
+
+The files listed in assets/additional-image-sources.json were downloaded unchanged
+from their exact original paths on https://pokebonk.com/. The version query string,
+where recorded, is the directory version used by the original game's asset loader.
+They were added only where the local offline copy was missing the corresponding
+image. No existing game image or world texture was replaced.
+
+The files listed in assets/additional-equivalent-image-sources.json have explicit
+per-file provenance:
+
+* Antidote and Paralyze Heal are the exact same named item sprites from the
+  PokeAPI/sprites repository at commit
+  1dd55c0436d2a5b6e324c0b780e1b1b416fbfb64. The original game's corresponding
+  asset URLs returned HTTP 404. The existing repository notice is preserved in
+  licenses/PokeAPI-sprites-LICENCE.txt. This repository notice does not relicense
+  Pokémon character or item artwork owned by its original rightsholders.
+* assets/items/bomb.png is an unchanged byte-for-byte copy of the already bundled
+  official Electrode (#101) artwork. The native game effect requesting this icon
+  is specifically labelled an Electrode explosion. This is corresponding artwork,
+  not an unrelated placeholder. The original bomb.png URL returned HTTP 404.
+* The tower and volcano atlas JSON descriptors are unchanged original game files
+  and retain the exact coordinates and dimensions paired with their PNG atlases.
+* The coast and glacier atlas JSON descriptors are repaired coordinate metadata.
+  The upstream PNGs are 2048 x 512 while the upstream JSON still describes the
+  obsolete 2048 x 128 layout. Exact alpha-pixel measurement and the independently
+  verified four-pixel packing separation rebuild all 18 frames in their original
+  named order. Every nontransparent source pixel is retained exactly once. The
+  original PNGs are unchanged, and the obsolete JSON is backed up in the project.
+  Each frame also records displayScale = old height / measured new height to
+  preserve its original world height without distorting the new artwork ratio.
+
+All image copyrights, character names, designs and trademarks remain with their
+respective original rightsholders, including The Pokémon Company, Nintendo,
+Creatures Inc., GAME FREAK, and the original asset creators where applicable.
+No new image license, ownership, endorsement or affiliation is claimed here.
+Original game and project third-party notices remain applicable.
+
+The two manifests record download URLs (or a local unchanged source), dates,
+dimensions, byte sizes and SHA-256 checksums to make the additions auditable.
