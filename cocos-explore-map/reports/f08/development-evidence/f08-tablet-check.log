@@ -1,0 +1,27 @@
+ERROR: null root node returned by UiTestAutomationBridge.
+F04 1600×1200 P09-STRICT_DAY
+ERROR: null root node returned by UiTestAutomationBridge.
+F04 1600×1200 P09-OUT_OF_WINDOW
+F04 1600×1200 P09-parent
+F04 1600×1200 P09-FUN_TIME_USED_UP
+ERROR: null root node returned by UiTestAutomationBridge.
+F04 1600×1200 P09-STUDY_FIRST
+F04 1600×1200 P27
+F04 1600×1200 P27-switched
+F04 1600×1200 P27-offline
+PASS native four lock reasons + parent challenge + changing active sprite + confirmed preparatory offline notice
+ERROR: null root node returned by UiTestAutomationBridge.
+ERROR: null root node returned by UiTestAutomationBridge.
+F04 1600×1200 P27-fake
+ERROR: null root node returned by UiTestAutomationBridge.
+ERROR: could not get idle state.
+Traceback (most recent call last):
+  File "/tmp/f08-tablet-check.py", line 140, in <module>
+    if args.mode != 'native': fake(d,args.serial,args.output)
+  File "/tmp/f08-tablet-check.py", line 104, in fake
+    view(d, '正在加载…')
+  File "$WORKSPACE/xueba-android/tools/f04_device.py", line 24, in view
+    return device.wait(lambda n: label(n, name), name)[0]
+  File "$WORKSPACE/xueba-android/tools/f03_practice_check.py", line 63, in wait
+    raise AssertionError(f"F03 missing {expected}; foreground {resumed}; app nodes: {visible}")
+AssertionError: F03 missing 正在加载…; foreground topResumedActivity=ActivityRecord{1b49922 u0 com.example.xuebattl/cn.xueba.client.game.ForestActivity t19}; app nodes: [('', '', ''), ('', '', ''), ('android:id/content', '', ''), ('', '', ''), ('', '', '')]

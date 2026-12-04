@@ -1,0 +1,9 @@
+{
+  "role": "phone",
+  "coldStartActivityMs": 2357,
+  "preparationTapToForestFrameMs": 7986,
+  "todayQuestions": 54,
+  "completedPlanDays": 1,
+  "studyMs": 270722,
+  "funMs": 41088
+}

@@ -1,0 +1,16 @@
+ERROR: null root node returned by UiTestAutomationBridge.
+F04 1600×1200 P09
+F04 1600×1200 P27
+F04 1600×1200 P28
+F08 tutorial (1600, 1200)
+F08 P30-a (1600, 1200)
+F08 P30-b (1600, 1200)
+F08 P30-retry (1600, 1200)
+F08 P31-hit (1600, 1200)
+F08 P31-miss (1600, 1200)
+F08 P31-pity (1600, 1200)
+F08 P32-win (1600, 1200)
+F04 1600×1200 P23-captured
+F08 P32-loss (1600, 1200)
+F04 1600×1200 P07-study
+F08 OK tablet | same-slot receipt replay | hit/miss/pity | album & study | won=true,false,null

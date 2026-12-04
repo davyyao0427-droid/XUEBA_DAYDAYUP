@@ -1,0 +1,1419 @@
+
+> cocos-explore-map@0.1.0 test
+> node --import ./tests/_loader.mjs --test tests/*.test.ts
+
+TAP version 13
+# (node:85196) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F06ForestBridge.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F06 decodes the complete Android startup payload
+ok 1 - F06 decodes the complete Android startup payload
+  ---
+  duration_ms: 1.045625
+  type: 'test'
+  ...
+# Subtest: F06 encodes all five native calls and decodes their responses
+ok 2 - F06 encodes all five native calls and decodes their responses
+  ---
+  duration_ms: 0.318375
+  type: 'test'
+  ...
+# Subtest: F06 rejects malformed or failed bridge replies without leaking credentials
+ok 3 - F06 rejects malformed or failed bridge replies without leaking credentials
+  ---
+  duration_ms: 0.164542
+  type: 'test'
+  ...
+# Subtest: F07 reads Android display density and accepts earlier launches without it
+ok 4 - F07 reads Android display density and accepts earlier launches without it
+  ---
+  duration_ms: 0.134084
+  type: 'test'
+  ...
+# (node:85197) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F07ForestQuality.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F07 low applies C35 resolution, contact shadows and live particle limit
+ok 5 - F07 low applies C35 resolution, contact shadows and live particle limit
+  ---
+  duration_ms: 0.537125
+  type: 'test'
+  ...
+# Subtest: F07 medium applies C35 resolution, contact shadows and live particle limit
+ok 6 - F07 medium applies C35 resolution, contact shadows and live particle limit
+  ---
+  duration_ms: 0.064167
+  type: 'test'
+  ...
+# Subtest: F07 high applies C35 resolution, contact shadows and live particle limit
+ok 7 - F07 high applies C35 resolution, contact shadows and live particle limit
+  ---
+  duration_ms: 0.098625
+  type: 'test'
+  ...
+# (node:85198) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F07ForestViewport.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F07 Android safe-area edges map from physical pixels to centred canvas dp
+ok 8 - F07 Android safe-area edges map from physical pixels to centred canvas dp
+  ---
+  duration_ms: 0.773417
+  type: 'test'
+  ...
+# Subtest: F07 quiz options and footer fit the safe area and retain 44dp touch targets
+ok 9 - F07 quiz options and footer fit the safe area and retain 44dp touch targets
+  ---
+  duration_ms: 0.417708
+  type: 'test'
+  ...
+# Subtest: F07 settings, pause, inventory, settlement and reward panels stay inside side and vertical insets
+ok 10 - F07 settings, pause, inventory, settlement and reward panels stay inside side and vertical insets
+  ---
+  duration_ms: 0.088875
+  type: 'test'
+  ...
+# (node:85199) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F07TouchGestures.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F07 joystick follows the rotated camera, clamps the thumb and clears on cancellation
+ok 11 - F07 joystick follows the rotated camera, clamps the thumb and clears on cancellation
+  ---
+  duration_ms: 1.444
+  type: 'test'
+  ...
+# Subtest: F07 two camera fingers pinch and resume dragging without a jump; held stick and run stay independent
+ok 12 - F07 two camera fingers pinch and resume dragging without a jump; held stick and run stay independent
+  ---
+  duration_ms: 0.192334
+  type: 'test'
+  ...
+# Subtest: F07 actions activate only on release inside the same button and never on duplicate or cancelled touches
+ok 13 - F07 actions activate only on release inside the same button and never on duplicate or cancelled touches
+  ---
+  duration_ms: 0.150667
+  type: 'test'
+  ...
+# Subtest: F07 compact and roomy touch targets fit their safe areas, do not overlap and are at least 44 dp
+ok 14 - F07 compact and roomy touch targets fit their safe areas, do not overlap and are at least 44 dp
+  ---
+  duration_ms: 0.306958
+  type: 'test'
+  ...
+# (node:85200) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F08FunForest.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:85200) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# Subtest: F08 game binds both cage models by slot, queues an early guardian and teaches the guaranteed first encounter
+ok 15 - F08 game binds both cage models by slot, queues an early guardian and teaches the guaranteed first encounter
+  ---
+  duration_ms: 1.559208
+  type: 'test'
+  ...
+# Subtest: F08 game presents waiting until receipt, normal success, miss and pity, and only offers each earned opportunity once
+ok 16 - F08 game presents waiting until receipt, normal success, miss and pity, and only offers each earned opportunity once
+  ---
+  duration_ms: 0.653166
+  type: 'test'
+  ...
+# Subtest: F08 game reports real win, loss and voluntary exit, and passes the study navigation reason after defeat
+ok 17 - F08 game reports real win, loss and voluntary exit, and passes the study navigation reason after defeat
+  ---
+  duration_ms: 0.779791
+  type: 'test'
+  ...
+# Subtest: F08 game blocks denied starts, permits offline exploration and settles offline without invented captures
+ok 18 - F08 game blocks denied starts, permits offline exploration and settles offline without invented captures
+  ---
+  duration_ms: 0.5215
+  type: 'test'
+  ...
+# Subtest: F08 a portal tap exactly at 30 seconds offers the queued guard before accepting victory
+ok 19 - F08 a portal tap exactly at 30 seconds offers the queued guard before accepting victory
+  ---
+  duration_ms: 0.201625
+  type: 'test'
+  ...
+# Subtest: F08 rejected capture and finish can return home after revoked credentials, account ban or a missing run
+ok 20 - F08 rejected capture and finish can return home after revoked credentials, account ban or a missing run
+  ---
+  duration_ms: 0.884834
+  type: 'test'
+  ...
+# Subtest: F08 abandoning an unconfirmed capture attempts a null finish and never presents a made-up receipt
+ok 21 - F08 abandoning an unconfirmed capture attempts a null finish and never presents a made-up receipt
+  ---
+  duration_ms: 0.345917
+  type: 'test'
+  ...
+# Subtest: F08 returning during settlement keeps the chosen won value and leaves on a bounded deadline
+ok 22 - F08 returning during settlement keeps the chosen won value and leaves on a bounded deadline
+  ---
+  duration_ms: 1.559166
+  type: 'test'
+  ...
+# Subtest: F10 a locally completed offline run reports its elapsed time once without a server receipt
+ok 23 - F10 a locally completed offline run reports its elapsed time once without a server receipt
+  ---
+  duration_ms: 0.390084
+  type: 'test'
+  ...
+# (node:85201) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/F08FunSession.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: F08 opens once, uses the three assigned slots, dex, real balances and server level snapshot
+ok 24 - F08 opens once, uses the three assigned slots, dex, real balances and server level snapshot
+  ---
+  duration_ms: 2.793417
+  type: 'test'
+  ...
+# Subtest: F08 enforces the 30-second boundary and ball availability before sending any throw
+ok 25 - F08 enforces the 30-second boundary and ball availability before sending any throw
+  ---
+  duration_ms: 0.892875
+  type: 'test'
+  ...
+# Subtest: F08 duplicate taps share one pending throw and only a receipt changes the balance, ownership and species pity
+ok 26 - F08 duplicate taps share one pending throw and only a receipt changes the balance, ownership and species pity
+  ---
+  duration_ms: 0.878458
+  type: 'test'
+  ...
+# Subtest: F08 start handles timeout and recovers on explicit retry
+ok 27 - F08 start handles timeout and recovers on explicit retry
+  ---
+  duration_ms: 0.530875
+  type: 'test'
+  ...
+# Subtest: F08 start handles service error and recovers on explicit retry
+ok 28 - F08 start handles service error and recovers on explicit retry
+  ---
+  duration_ms: 0.201208
+  type: 'test'
+  ...
+# Subtest: F08 dex handles timeout and recovers on explicit retry
+ok 29 - F08 dex handles timeout and recovers on explicit retry
+  ---
+  duration_ms: 0.157667
+  type: 'test'
+  ...
+# Subtest: F08 dex handles service error and recovers on explicit retry
+ok 30 - F08 dex handles service error and recovers on explicit retry
+  ---
+  duration_ms: 0.18525
+  type: 'test'
+  ...
+# Subtest: F08 capture handles timeout and recovers on explicit retry
+ok 31 - F08 capture handles timeout and recovers on explicit retry
+  ---
+  duration_ms: 0.234333
+  type: 'test'
+  ...
+# Subtest: F08 capture handles service error and recovers on explicit retry
+ok 32 - F08 capture handles service error and recovers on explicit retry
+  ---
+  duration_ms: 0.487792
+  type: 'test'
+  ...
+# Subtest: F08 finish handles timeout and recovers on explicit retry
+ok 33 - F08 finish handles timeout and recovers on explicit retry
+  ---
+  duration_ms: 0.565667
+  type: 'test'
+  ...
+# Subtest: F08 finish handles service error and recovers on explicit retry
+ok 34 - F08 finish handles service error and recovers on explicit retry
+  ---
+  duration_ms: 0.325
+  type: 'test'
+  ...
+# Subtest: F08 distinct run outcomes are posted exactly once, including explicit null for voluntary exit
+ok 35 - F08 distinct run outcomes are posted exactly once, including explicit null for voluntary exit
+  ---
+  duration_ms: 0.374916
+  type: 'test'
+  ...
+# Subtest: F08 handles start permission refusal, invalid dex, confirmed bad capture and malformed receipts
+ok 36 - F08 handles start permission refusal, invalid dex, confirmed bad capture and malformed receipts
+  ---
+  duration_ms: 0.4165
+  type: 'test'
+  ...
+# Subtest: F08 401 uses the bridge once and replays the identical request with refreshed Bearer credentials
+ok 37 - F08 401 uses the bridge once and replays the identical request with refreshed Bearer credentials
+  ---
+  duration_ms: 0.358875
+  type: 'test'
+  ...
+# Subtest: F08 failed native session refresh preserves 401 so access restrictions cannot degrade to an offline run
+ok 38 - F08 failed native session refresh preserves 401 so access restrictions cannot degrade to an offline run
+  ---
+  duration_ms: 0.104042
+  type: 'test'
+  ...
+# Subtest: F10 a run, hit, miss and abandonment report only confirmed outcomes through the native bridge
+ok 39 - F10 a run, hit, miss and abandonment report only confirmed outcomes through the native bridge
+  ---
+  duration_ms: 0.284917
+  type: 'test'
+  ...
+# Subtest: F10 rejected start reports the bounded reason and bridge loss cannot change a run result
+ok 40 - F10 rejected start reports the bounded reason and bridge loss cannot change a run result
+  ---
+  duration_ms: 0.358834
+  type: 'test'
+  ...
+# (node:85202) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/Sfx.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: six local music cues have the approved loop points, gains and crossfade timing
+ok 41 - six local music cues have the approved loop points, gains and crossfade timing
+  ---
+  duration_ms: 0.781917
+  type: 'test'
+  ...
+# Subtest: every authored one-shot yields a playable finite score within the desktop voice budget
+ok 42 - every authored one-shot yields a playable finite score within the desktop voice budget
+  ---
+  duration_ms: 1.10375
+  type: 'test'
+  ...
+# Subtest: loot, boss, level-up and result scores retain the original pitches, layers and offsets
+ok 43 - loot, boss, level-up and result scores retain the original pitches, layers and offsets
+  ---
+  duration_ms: 0.246417
+  type: 'test'
+  ...
+# Subtest: typed attacks use the original elemental branches and hit pitch depends on effectiveness
+ok 44 - typed attacks use the original elemental branches and hit pitch depends on effectiveness
+  ---
+  duration_ms: 0.778625
+  type: 'test'
+  ...
+# Subtest: rate limits use the audio clock, separate shot elements and allow an independent heavy-hit accent
+ok 45 - rate limits use the audio clock, separate shot elements and allow an independent heavy-hit accent
+  ---
+  duration_ms: 0.178833
+  type: 'test'
+  ...
+# (node:85204) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/animation.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: blue trainer uses the manifest pivot, the camera row and speed-scaled walk timing
+ok 46 - blue trainer uses the manifest pivot, the camera row and speed-scaled walk timing
+  ---
+  duration_ms: 0.972167
+  type: 'test'
+  ...
+# Subtest: companion reads actual atlas rectangles and its bottom-origin pivot, and plays one 780 ms attack
+ok 47 - companion reads actual atlas rectangles and its bottom-origin pivot, and plays one 780 ms attack
+  ---
+  duration_ms: 0.252333
+  type: 'test'
+  ...
+# (node:85205) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/app-selection.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: App sync sends the chosen trainer and companion under the current session
+ok 48 - App sync sends the chosen trainer and companion under the current session
+  ---
+  duration_ms: 21.389417
+  type: 'test'
+  ...
+# Subtest: App can keep the selection screen open when equipping a locked skin fails
+ok 49 - App can keep the selection screen open when equipping a locked skin fails
+  ---
+  duration_ms: 1.497584
+  type: 'test'
+  ...
+# (node:85206) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/assets.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: companion catalog has 96 entries with 5 attributes
+ok 50 - companion catalog has 96 entries with 5 attributes
+  ---
+  duration_ms: 23.385
+  type: 'test'
+  ...
+# Subtest: every companion has a 1024x512 atlas and animations.json
+ok 51 - every companion has a 1024x512 atlas and animations.json
+  ---
+  duration_ms: 371.421959
+  type: 'test'
+  ...
+# Subtest: trainers: 2 skins x 4 atlases (1536x1024) + manifest
+ok 52 - trainers: 2 skins x 4 atlases (1536x1024) + manifest
+  ---
+  duration_ms: 53.25875
+  type: 'test'
+  ...
+# Subtest: each trainer manifest resolves to four distinct PNG portraits
+ok 53 - each trainer manifest resolves to four distinct PNG portraits
+  ---
+  duration_ms: 28.503
+  type: 'test'
+  ...
+# Subtest: forest textures and music present
+ok 54 - forest textures and music present
+  ---
+  duration_ms: 0.989708
+  type: 'test'
+  ...
+# Subtest: the five companion attributes have usable icons and VFX shapes
+ok 55 - the five companion attributes have usable icons and VFX shapes
+  ---
+  duration_ms: 18.857333
+  type: 'test'
+  ...
+# Subtest: the shared atlas excludes restricted sprites and the altar embeds four replacement textures
+ok 56 - the shared atlas excludes restricted sprites and the altar embeds four replacement textures
+  ---
+  duration_ms: 4.426791
+  type: 'test'
+  ...
+# (node:85207) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/balance-catalog-map.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 重算草稿写到独立输出，并保留已验收地图与外部原始导出
+ok 57 - 重算草稿写到独立输出，并保留已验收地图与外部原始导出
+  ---
+  duration_ms: 540.50625
+  type: 'test'
+  ...
+# (node:85209) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/balance-catalog.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: 每项数值都有中文说明、作用对象、风险、基准和实际可用的范围
+ok 58 - 每项数值都有中文说明、作用对象、风险、基准和实际可用的范围
+  ---
+  duration_ms: 16.838917
+  type: 'test'
+  ...
+# Subtest: 无效、越界和资源契约拒写；平衡风险允许保存并单独提示
+ok 59 - 无效、越界和资源契约拒写；平衡风险允许保存并单独提示
+  ---
+  duration_ms: 31.101417
+  type: 'test'
+  ...
+# Subtest: 逐只搭档、敌方能力与动作各自继承，发布基线能比较恢复与显式覆盖
+ok 60 - 逐只搭档、敌方能力与动作各自继承，发布基线能比较恢复与显式覆盖
+  ---
+  duration_ms: 8.20975
+  type: 'test'
+  ...
+# Subtest: 风险推算区分金币与道具概率，分别展示跳高、开笼价格和碎石上下界
+ok 61 - 风险推算区分金币与道具概率，分别展示跳高、开笼价格和碎石上下界
+  ---
+  duration_ms: 80.391667
+  type: 'test'
+  ...
+# (node:85211) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/balance-core.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a draft is applied before spawning and clearing overrides restores shared objects and their arrays
+ok 62 - a draft is applied before spawning and clearing overrides restores shared objects and their arrays
+  ---
+  duration_ms: 24.837583
+  type: 'test'
+  ...
+# Subtest: individual companions inherit their template, the actual skill uses their override, and another companion keeps its template
+ok 63 - individual companions inherit their template, the actual skill uses their override, and another companion keeps its template
+  ---
+  duration_ms: 9.688708
+  type: 'test'
+  ...
+# Subtest: wild overrides apply to spawned bodies and preview data without affecting a guardian of the same species
+ok 64 - wild overrides apply to spawned bodies and preview data without affecting a guardian of the same species
+  ---
+  duration_ms: 11.197625
+  type: 'test'
+  ...
+# Subtest: item text, supply economics and upgrade offers reflect the same numbers used for play
+ok 65 - item text, supply economics and upgrade offers reflect the same numbers used for play
+  ---
+  duration_ms: 4.151416
+  type: 'test'
+  ...
+# Subtest: animation rates scale real authored clips for the next actor sheet
+ok 66 - animation rates scale real authored clips for the next actor sheet
+  ---
+  duration_ms: 14.700791
+  type: 'test'
+  ...
+# Subtest: malformed drafts, unused stats, unknown species, crossed phases and nonpositive loops cannot change a running configuration
+ok 67 - malformed drafts, unused stats, unknown species, crossed phases and nonpositive loops cannot change a running configuration
+  ---
+  duration_ms: 42.8065
+  type: 'test'
+  ...
+# Subtest: cue controls tune one score including noise and note delays; a silent cue does not consume voices
+ok 68 - cue controls tune one score including noise and note delays; a silent cue does not consume voices
+  ---
+  duration_ms: 5.8715
+  type: 'test'
+  ...
+# Subtest: reject per-frame runaway loops, excessive grid allocations and WebAudio-invalid profiles without constructing a scene
+ok 69 - reject per-frame runaway loops, excessive grid allocations and WebAudio-invalid profiles without constructing a scene
+  ---
+  duration_ms: 29.948125
+  type: 'test'
+  ...
+# Subtest: ordinary forest fog and sunlight use the actual map until explicitly changed for this run
+ok 70 - ordinary forest fog and sunlight use the actual map until explicitly changed for this run
+  ---
+  duration_ms: 47.559334
+  type: 'test'
+  ...
+# (node:85212) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/balance-server.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: only changed terrain controls determine a baked map identity, independent of order
+ok 71 - only changed terrain controls determine a baked map identity, independent of order
+  ---
+  duration_ms: 0.83925
+  type: 'test'
+  ...
+# Subtest: draft, project default and historical restore survive a restart; simultaneous edits conflict
+ok 72 - draft, project default and historical restore survive a restart; simultaneous edits conflict
+  ---
+  duration_ms: 729.415292
+  type: 'test'
+  ...
+# Subtest: local write endpoints require a local Host, same origin and JSON; filesystem is restricted
+ok 73 - local write endpoints require a local Host, same origin and JSON; filesystem is restricted
+  ---
+  duration_ms: 60.75675
+  type: 'test'
+  ...
+# Subtest: terrain edits require matching generated map, reusable by draft, both launches and later rollback
+ok 74 - terrain edits require matching generated map, reusable by draft, both launches and later rollback
+  ---
+  duration_ms: 614.274958
+  type: 'test'
+  ...
+# Subtest: external project edits while running preserve a dirty draft and reject stale publish and rollback
+ok 75 - external project edits while running preserve a dirty draft and reject stale publish and rollback
+  ---
+  duration_ms: 138.4325
+  type: 'test'
+  ...
+# Subtest: recovery of an interrupted publication keeps a newer external configuration
+ok 76 - recovery of an interrupted publication keeps a newer external configuration
+  ---
+  duration_ms: 56.227708
+  type: 'test'
+  ...
+# (node:85215) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/boss-attacks.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: radial shots, volleys and spirals fire after the tell with distinct firing geometries
+ok 77 - radial shots, volleys and spirals fire after the tell with distinct firing geometries
+  ---
+  duration_ms: 6.2745
+  type: 'test'
+  ...
+# Subtest: slams and meteors damage warned sites after the player has a chance to leave
+ok 78 - slams and meteors damage warned sites after the player has a chance to leave
+  ---
+  duration_ms: 4.518083
+  type: 'test'
+  ...
+# Subtest: a charge follows its warned line and hits the trainer only once on the pass
+ok 79 - a charge follows its warned line and hits the trainer only once on the pass
+  ---
+  duration_ms: 0.323833
+  type: 'test'
+  ...
+# Subtest: each expanding wave only hits its edge once and can be jumped
+ok 80 - each expanding wave only hits its edge once and can be jumped
+  ---
+  duration_ms: 0.571291
+  type: 'test'
+  ...
+# Subtest: lingering pools pulse inside their radius, expire, and leave the exit safe
+ok 81 - lingering pools pulse inside their radius, expire, and leave the exit safe
+  ---
+  duration_ms: 1.11775
+  type: 'test'
+  ...
+# Subtest: each elemental signature produces a damaging attack at its advertised location
+ok 82 - each elemental signature produces a damaging attack at its advertised location
+  ---
+  duration_ms: 0.895875
+  type: 'test'
+  ...
+# (node:85217) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/boss-brain.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the forest chooses the same owned guardian regardless of catalogue order
+ok 83 - the forest chooses the same owned guardian regardless of catalogue order
+  ---
+  duration_ms: 2.05575
+  type: 'test'
+  ...
+# Subtest: 595 seconds leaves five playable seconds; the cinematic and altar cannot awaken a second guardian
+ok 84 - 595 seconds leaves five playable seconds; the cinematic and altar cannot awaken a second guardian
+  ---
+  duration_ms: 1.760375
+  type: 'test'
+  ...
+# Subtest: an early altar request survives an obstructed clearing until the guardian can enter
+ok 85 - an early altar request survives an obstructed clearing until the guardian can enter
+  ---
+  duration_ms: 1.108791
+  type: 'test'
+  ...
+# Subtest: 66% and 33% change the bar phase; only below half latches fury
+ok 86 - 66% and 33% change the bar phase; only below half latches fury
+  ---
+  duration_ms: 0.119125
+  type: 'test'
+  ...
+# Subtest: only post-intro combat time counts for exhaustion, doubling at 100 and quadrupling at 120 seconds
+ok 87 - only post-intro combat time counts for exhaustion, doubling at 100 and quadrupling at 120 seconds
+  ---
+  duration_ms: 48.079209
+  type: 'test'
+  ...
+# Subtest: signatures alternate with non-repeating patterns; fury unlocks three attacks and speeds up the cadence
+ok 88 - signatures alternate with non-repeating patterns; fury unlocks three attacks and speeds up the cadence
+  ---
+  duration_ms: 10.141708
+  type: 'test'
+  ...
+# Subtest: a called escort batch lives in the world, deals damage and belongs to the guarding creature
+ok 89 - a called escort batch lives in the world, deals damage and belongs to the guarding creature
+  ---
+  duration_ms: 1.682709
+  type: 'test'
+  ...
+# Subtest: victory requires a dead guardian and portal entry; trainer defeat can end any unfinished run
+ok 90 - victory requires a dead guardian and portal entry; trainer defeat can end any unfinished run
+  ---
+  duration_ms: 1.629917
+  type: 'test'
+  ...
+# Subtest: a lethal reflected projectile clears shots already advanced in that same physics step
+ok 91 - a lethal reflected projectile clears shots already advanced in that same physics step
+  ---
+  duration_ms: 2.19975
+  type: 'test'
+  ...
+# (node:85221) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/camera.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: default camera follows the original orbit above and behind the spawn
+ok 92 - default camera follows the original orbit above and behind the spawn
+  ---
+  duration_ms: 0.941666
+  type: 'test'
+  ...
+# Subtest: follow converges at the horizontal and vertical rates regardless of tick frequency
+ok 93 - follow converges at the horizontal and vertical rates regardless of tick frequency
+  ---
+  duration_ms: 0.334542
+  type: 'test'
+  ...
+# Subtest: drag and wheel clamp pitch and orbit distance
+ok 94 - drag and wheel clamp pitch and orbit distance
+  ---
+  duration_ms: 0.225542
+  type: 'test'
+  ...
+# Subtest: an intervening ridge lifts the camera and the lift relaxes after clearing it
+ok 95 - an intervening ridge lifts the camera and the lift relaxes after clearing it
+  ---
+  duration_ms: 0.182292
+  type: 'test'
+  ...
+# (node:85223) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/combat-flow.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: an M05 challenge dies to real water waves, drops collectible XP, presents distinct one-pick drafts and unlocks a playable free chest
+ok 96 - an M05 challenge dies to real water waves, drops collectible XP, presents distinct one-pick drafts and unlocks a playable free chest
+  ---
+  duration_ms: 79.360875
+  type: 'test'
+  ...
+# (node:85224) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/combat.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: changing companion retains earned upgrades and cancels casts from the previous skill
+ok 97 - changing companion retains earned upgrades and cancels casts from the previous skill
+  ---
+  duration_ms: 3.019042
+  type: 'test'
+  ...
+# Subtest: initial .4 s delay, range by archetype, and nearest live target independent of input order
+ok 98 - initial .4 s delay, range by archetype, and nearest live target independent of input order
+  ---
+  duration_ms: 6.972917
+  type: 'test'
+  ...
+# Subtest: M05 attack speed and level modifiers respect the original .12 s cooldown floor
+ok 99 - M05 attack speed and level modifiers respect the original .12 s cooldown floor
+  ---
+  duration_ms: 0.314041
+  type: 'test'
+  ...
+# Subtest: strike hits a forward-offset arc circle, dash hits a corridor, and spin checks the complete circle
+ok 100 - strike hits a forward-offset arc circle, dash hits a corridor, and spin checks the complete circle
+  ---
+  duration_ms: 0.546416
+  type: 'test'
+  ...
+# Subtest: lightning walks to the nearest unvisited enemy, for four distinct contacts with .9 falloff
+ok 101 - lightning walks to the nearest unvisited enemy, for four distinct contacts with .9 falloff
+  ---
+  duration_ms: 0.271875
+  type: 'test'
+  ...
+# Subtest: continuous beams repeatedly hit only the forward 14 m slab, then expire
+ok 102 - continuous beams repeatedly hit only the forward 14 m slab, then expire
+  ---
+  duration_ms: 0.19225
+  type: 'test'
+  ...
+# Subtest: a warned smite damages the actual occupants after .22 s rather than the original target
+ok 103 - a warned smite damages the actual occupants after .22 s rather than the original target
+  ---
+  duration_ms: 0.157083
+  type: 'test'
+  ...
+# Subtest: bolts travel, respect target height and walls, and can hit a target that was behind the initial one
+ok 104 - bolts travel, respect target height and walls, and can hit a target that was behind the initial one
+  ---
+  duration_ms: 0.233875
+  type: 'test'
+  ...
+# Subtest: swept piercing and rebounds hit distinct bodies once, independent of array order
+ok 105 - swept piercing and rebounds hit distinct bodies once, independent of array order
+  ---
+  duration_ms: 0.435916
+  type: 'test'
+  ...
+# Subtest: homing stars reacquire a moving target after their original target dies
+ok 106 - homing stars reacquire a moving target after their original target dies
+  ---
+  duration_ms: 0.467333
+  type: 'test'
+  ...
+# Subtest: the travelling wave spans lateral lanes and the vortex pulls then explodes across its footprint
+ok 107 - the travelling wave spans lateral lanes and the vortex pulls then explodes across its footprint
+  ---
+  duration_ms: 8.537458
+  type: 'test'
+  ...
+# Subtest: all 3000 active projectile slots are bounded and reused without stale hit history
+ok 108 - all 3000 active projectile slots are bounded and reused without stale hit history
+  ---
+  duration_ms: 24.256917
+  type: 'test'
+  ...
+# Subtest: XP rolls over multiple levels, each three-way draft applies one real, archetype-relevant improvement
+ok 109 - XP rolls over multiple levels, each three-way draft applies one real, archetype-relevant improvement
+  ---
+  duration_ms: 0.599625
+  type: 'test'
+  ...
+# Subtest: dense projectile volleys preserve all live shots while sampling their cosmetic trails across frames
+ok 110 - dense projectile volleys preserve all live shots while sampling their cosmetic trails across frames
+  ---
+  duration_ms: 81.647125
+  type: 'test'
+  ...
+# Subtest: a fast shot stops at cover between frames but damages a body in front of that cover first
+ok 111 - a fast shot stops at cover between frames but damages a body in front of that cover first
+  ---
+  duration_ms: 0.249083
+  type: 'test'
+  ...
+# Subtest: a recycled projectile slot receives a new ID and leaves previously emitted geometry intact
+ok 112 - a recycled projectile slot receives a new ID and leaves previously emitted geometry intact
+  ---
+  duration_ms: 0.124834
+  type: 'test'
+  ...
+# Subtest: F08 server level multiplier scales actual companion hits and preserves forest upgrade level
+ok 113 - F08 server level multiplier scales actual companion hits and preserves forest upgrade level
+  ---
+  duration_ms: 9.0675
+  type: 'test'
+  ...
+# (node:85225) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/companion-ultimate.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: R fills from simulation time, bounded ordinary kills, elite kills and lost HP
+ok 114 - R fills from simulation time, bounded ordinary kills, elite kills and lost HP
+  ---
+  duration_ms: 1.45
+  type: 'test'
+  ...
+# Subtest: long ground fissures finish after the R slot resumes charging
+ok 115 - long ground fissures finish after the R slot resumes charging
+  ---
+  duration_ms: 1.226875
+  type: 'test'
+  ...
+# Subtest: 雷 uses its own charged attack and cannot be retriggered mid-cast
+ok 116 - 雷 uses its own charged attack and cannot be retriggered mid-cast
+  ---
+  duration_ms: 0.340583
+  type: 'test'
+  ...
+# Subtest: 土 uses its own charged attack and cannot be retriggered mid-cast
+ok 117 - 土 uses its own charged attack and cannot be retriggered mid-cast
+  ---
+  duration_ms: 0.217458
+  type: 'test'
+  ...
+# Subtest: 钢 uses its own charged attack and cannot be retriggered mid-cast
+ok 118 - 钢 uses its own charged attack and cannot be retriggered mid-cast
+  ---
+  duration_ms: 0.116542
+  type: 'test'
+  ...
+# Subtest: 水 uses its own charged attack and cannot be retriggered mid-cast
+ok 119 - 水 uses its own charged attack and cannot be retriggered mid-cast
+  ---
+  duration_ms: 0.408375
+  type: 'test'
+  ...
+# Subtest: 一般 uses its own charged attack and cannot be retriggered mid-cast
+ok 120 - 一般 uses its own charged attack and cannot be retriggered mid-cast
+  ---
+  duration_ms: 0.08425
+  type: 'test'
+  ...
+# (node:85226) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/damage-table.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: all 25 attacking rows and defending columns match the reference chart
+ok 121 - all 25 attacking rows and defending columns match the reference chart
+  ---
+  duration_ms: 0.607708
+  type: 'test'
+  ...
+# Subtest: STAB, weakness, immunity and the strict five percent critical threshold compose on one hit
+ok 122 - STAB, weakness, immunity and the strict five percent critical threshold compose on one hit
+  ---
+  duration_ms: 0.196458
+  type: 'test'
+  ...
+# Subtest: equipment, class, elite/boss and late boss vulnerability multiply once each
+ok 123 - equipment, class, elite/boss and late boss vulnerability multiply once each
+  ---
+  duration_ms: 0.158375
+  type: 'test'
+  ...
+# Subtest: incoming attacks use capped type scaling, armor/45, shared protection, evasion and death
+ok 124 - incoming attacks use capped type scaling, armor/45, shared protection, evasion and death
+  ---
+  duration_ms: 0.178875
+  type: 'test'
+  ...
+# Subtest: fractional hits reach enemy HP intact and runaway multipliers cap at the native combat limit
+ok 125 - fractional hits reach enemy HP intact and runaway multipliers cap at the native combat limit
+  ---
+  duration_ms: 0.144334
+  type: 'test'
+  ...
+# (node:85227) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/enemy-world.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: wild and elite health, damage and XP come from the user species and native stage-one modifiers
+ok 126 - wild and elite health, damage and XP come from the user species and native stage-one modifiers
+  ---
+  duration_ms: 3.569542
+  type: 'test'
+  ...
+# Subtest: shield absorption precedes HP damage and a flinching enemy gives XP once, then its corpse lasts .35 seconds
+ok 127 - shield absorption precedes HP damage and a flinching enemy gives XP once, then its corpse lasts .35 seconds
+  ---
+  duration_ms: 2.79425
+  type: 'test'
+  ...
+# Subtest: shots require sight, fly towards the aim point, collide with terrain, and can be dodged
+ok 128 - shots require sight, fly towards the aim point, collide with terrain, and can be dodged
+  ---
+  duration_ms: 2.181333
+  type: 'test'
+  ...
+# Subtest: a charger locks its warned direction and accelerates through it at 2.4 times its chase speed
+ok 129 - a charger locks its warned direction and accelerates through it at 2.4 times its chase speed
+  ---
+  duration_ms: 0.505917
+  type: 'test'
+  ...
+# Subtest: support pulses heal injured allies or build a capped shield every 4.5 seconds
+ok 130 - support pulses heal injured allies or build a capped shield every 4.5 seconds
+  ---
+  duration_ms: 1.750958
+  type: 'test'
+  ...
+# Subtest: M05 counts source-specific challenge waves including staggered pending spawns and preserves the ambush tint
+ok 131 - M05 counts source-specific challenge waves including staggered pending spawns and preserves the ambush tint
+  ---
+  duration_ms: 0.989959
+  type: 'test'
+  ...
+# Subtest: scheduled elites, herds, totems and summoners enter play and call real attackers
+ok 132 - scheduled elites, herds, totems and summoners enter play and call real attackers
+  ---
+  duration_ms: 45.9825
+  type: 'test'
+  ...
+# Subtest: the seeded random encounter creates weather-specific attackers, hazards and eclipse elites
+ok 133 - the seeded random encounter creates weather-specific attackers, hazards and eclipse elites
+  ---
+  duration_ms: 27.912375
+  type: 'test'
+  ...
+# Subtest: a projectile is blocked if its clear firing line closes during flight
+ok 134 - a projectile is blocked if its clear firing line closes during flight
+  ---
+  duration_ms: 1.387875
+  type: 'test'
+  ...
+# Subtest: unavailable terrain preserves an accepted challenge until its reserved spawns can enter play
+ok 135 - unavailable terrain preserves an accepted challenge until its reserved spawns can enter play
+  ---
+  duration_ms: 9.167333
+  type: 'test'
+  ...
+# Subtest: the full herd enters the cropped forest from another heading when its seeded approach is outside the rim
+ok 136 - the full herd enters the cropped forest from another heading when its seeded approach is outside the rim
+  ---
+  duration_ms: 1.474417
+  type: 'test'
+  ...
+# Subtest: physical overlap damages the trainer once per protection window and clears below an airborne trainer
+ok 137 - physical overlap damages the trainer once per protection window and clears below an airborne trainer
+  ---
+  duration_ms: 0.635833
+  type: 'test'
+  ...
+# Subtest: a real M05 challenge generates one adjacent free chest after its own final wild enemy falls
+ok 138 - a real M05 challenge generates one adjacent free chest after its own final wild enemy falls
+  ---
+  duration_ms: 1.439584
+  type: 'test'
+  ...
+# Subtest: the ambient budget does not refill occupied slots during the .35 second death animation
+ok 139 - the ambient budget does not refill occupied slots during the .35 second death animation
+  ---
+  duration_ms: 6.753583
+  type: 'test'
+  ...
+# (node:85228) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/experience-orbs.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: XP drops remain on the terrain until the trainer approaches, then credit the shared inventory once
+ok 140 - XP drops remain on the terrain until the trainer approaches, then credit the shared inventory once
+  ---
+  duration_ms: 1.333334
+  type: 'test'
+  ...
+# Subtest: pickup range and experience rewards from M05 apply to enemy drops
+ok 141 - pickup range and experience rewards from M05 apply to enemy drops
+  ---
+  duration_ms: 0.273209
+  type: 'test'
+  ...
+# (node:85229) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/explore-settings.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: old, missing and corrupt preferences start with playable forest settings
+ok 142 - old, missing and corrupt preferences start with playable forest settings
+  ---
+  duration_ms: 1.39375
+  type: 'test'
+  ...
+# Subtest: settings persist each independent control, preserving mute and bounding FOV
+ok 143 - settings persist each independent control, preserving mute and bounding FOV
+  ---
+  duration_ms: 0.187833
+  type: 'test'
+  ...
+# (node:85230) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/follow.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Pc reproduces the seeded native sequence for deterministic idle trips
+ok 144 - Pc reproduces the seeded native sequence for deterministic idle trips
+  ---
+  duration_ms: 0.727042
+  type: 'test'
+  ...
+# Subtest: slot zero is 2.6 m behind at +0.75 radians, and a sprint is caught within 3 s
+ok 145 - slot zero is 2.6 m behind at +0.75 radians, and a sprint is caught within 3 s
+  ---
+  duration_ms: 1.48275
+  type: 'test'
+  ...
+# Subtest: a player warp beyond 28 m or a height gap over 10 m snaps the pet to its grounded slot
+ok 146 - a player warp beyond 28 m or a height gap over 10 m snaps the pet to its grounded slot
+  ---
+  duration_ms: 0.099958
+  type: 'test'
+  ...
+# Subtest: the pet wades more slowly, ignores prop circles and smooths ground height
+ok 147 - the pet wades more slowly, ignores prop circles and smooths ground height
+  ---
+  duration_ms: 0.223458
+  type: 'test'
+  ...
+# Subtest: after 4 s idle the pet takes short seeded walks, rests between them, and immediately follows movement
+ok 148 - after 4 s idle the pet takes short seeded walks, rests between them, and immediately follows movement
+  ---
+  duration_ms: 1.52525
+  type: 'test'
+  ...
+# Subtest: each idle walk in deep water stays within 1.5 m of its start and leaves time to rest
+ok 149 - each idle walk in deep water stays within 1.5 m of its start and leaves time to rest
+  ---
+  duration_ms: 52.229125
+  type: 'test'
+  ...
+# Subtest: turning inward at the crop edge keeps the native rear slot on the rendered rim
+ok 150 - turning inward at the crop edge keeps the native rear slot on the rendered rim
+  ---
+  duration_ms: 0.707708
+  type: 'test'
+  ...
+# (node:85231) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/hud-feedback.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: toasts keep the newest four occurrences, including repeated messages, each for 2.8 seconds
+ok 151 - toasts keep the newest four occurrences, including repeated messages, each for 2.8 seconds
+  ---
+  duration_ms: 34.177
+  type: 'test'
+  ...
+# Subtest: a new banner replaces the previous banner and receives its full 3.2 seconds
+ok 152 - a new banner replaces the previous banner and receives its full 3.2 seconds
+  ---
+  duration_ms: 6.631667
+  type: 'test'
+  ...
+# Subtest: notices expire under an open menu while the streak and damage lag keep their gameplay time
+ok 153 - notices expire under an open menu while the streak and damage lag keep their gameplay time
+  ---
+  duration_ms: 1.509458
+  type: 'test'
+  ...
+# Subtest: three defeats show the streak, duplicate HUD updates do not add kills, and the latest defeat renews it
+ok 154 - three defeats show the streak, duplicate HUD updates do not add kills, and the latest defeat renews it
+  ---
+  duration_ms: 1.115375
+  type: 'test'
+  ...
+# Subtest: HP lag holds a hit for 0.4 seconds and heals immediately without trailing below actual HP
+ok 155 - HP lag holds a hit for 0.4 seconds and heals immediately without trailing below actual HP
+  ---
+  duration_ms: 1.054416
+  type: 'test'
+  ...
+# Subtest: danger uses logarithmic enemy strength, keeps the original late thresholds, and clamps the last segment
+ok 156 - danger uses logarithmic enemy strength, keeps the original late thresholds, and clamps the last segment
+  ---
+  duration_ms: 0.174417
+  type: 'test'
+  ...
+# (node:85232) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/interactables.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: seed 1234 reproduces the cropped forest counts, altar cycle and clearings
+ok 157 - seed 1234 reproduces the cropped forest counts, altar cycle and clearings
+  ---
+  duration_ms: 161.80525
+  type: 'test'
+  ...
+# Subtest: the closest unused E interaction includes the .8 m edge and excludes automatic pads
+ok 158 - the closest unused E interaction includes the .8 m edge and excludes automatic pads
+  ---
+  duration_ms: 0.179458
+  type: 'test'
+  ...
+# Subtest: a mushroom launches grounded feet along the native .85 s arc and lands on the shelf
+ok 159 - a mushroom launches grounded feet along the native .85 s arc and lands on the shelf
+  ---
+  duration_ms: 0.444958
+  type: 'test'
+  ...
+# (node:85233) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/interaction-run.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a cursed chest waits for two correct answers, opens once and settles only an offered item
+ok 160 - a cursed chest waits for two correct answers, opens once and settles only an offered item
+  ---
+  duration_ms: 4.9525
+  type: 'test'
+  ...
+# Subtest: gold altar requires its circle, three correct answers and two different blessings from four
+ok 161 - gold altar requires its circle, three correct answers and two different blessings from four
+  ---
+  duration_ms: 0.524667
+  type: 'test'
+  ...
+# Subtest: cancelled or failed async questions cannot complete a new or cancelled chest
+ok 162 - cancelled or failed async questions cannot complete a new or cancelled chest
+  ---
+  duration_ms: 0.444458
+  type: 'test'
+  ...
+# Subtest: cages debit only when funded and credit research and XP exactly once
+ok 163 - cages debit only when funded and credit research and XP exactly once
+  ---
+  duration_ms: 0.171875
+  type: 'test'
+  ...
+# Subtest: challenge clearance spawns one free chest on the terrain at the reserved offset
+ok 164 - challenge clearance spawns one free chest on the terrain at the reserved offset
+  ---
+  duration_ms: 0.579417
+  type: 'test'
+  ...
+# Subtest: rocks pay coins, roll a separate 15% pickup and only credit the bag when collected
+ok 165 - rocks pay coins, roll a separate 15% pickup and only credit the bag when collected
+  ---
+  duration_ms: 0.700042
+  type: 'test'
+  ...
+# Subtest: berries clamp health and the curse grants a rare item only once
+ok 166 - berries clamp health and the curse grants a rare item only once
+  ---
+  duration_ms: 0.312167
+  type: 'test'
+  ...
+# Subtest: stepping on a pad from the ground triggers once per 25 seconds and never awards loot
+ok 167 - stepping on a pad from the ground triggers once per 25 seconds and never awards loot
+  ---
+  duration_ms: 0.166708
+  type: 'test'
+  ...
+# Subtest: the boss and its later portal dispatch once, with no portal in the initial population
+ok 168 - the boss and its later portal dispatch once, with no portal in the initial population
+  ---
+  duration_ms: 0.4125
+  type: 'test'
+  ...
+# (node:85234) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/inventory.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: original item slots cover all five rarities and enforce stack limits and real stat changes
+ok 169 - original item slots cover all five rarities and enforce stack limits and real stat changes
+  ---
+  duration_ms: 1.443042
+  type: 'test'
+  ...
+# Subtest: rock gold uses the native chest price curve and greed scales income independently of loot rolls
+ok 170 - rock gold uses the native chest price curve and greed scales income independently of loot rolls
+  ---
+  duration_ms: 0.290916
+  type: 'test'
+  ...
+# Subtest: native positive bonuses sum inside their source and multiply across item and blessing sources
+ok 171 - native positive bonuses sum inside their source and multiply across item and blessing sources
+  ---
+  duration_ms: 0.1695
+  type: 'test'
+  ...
+# Subtest: a full item pool still offers three distinct immediate supplies and keeps item caps intact
+ok 172 - a full item pool still offers three distinct immediate supplies and keeps item caps intact
+  ---
+  duration_ms: 0.147708
+  type: 'test'
+  ...
+# (node:85235) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/loadout.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: equipped skin takes precedence, then owned knight, then classic, for every trainer
+ok 173 - equipped skin takes precedence, then owned knight, then classic, for every trainer
+  ---
+  duration_ms: 1.174541
+  type: 'test'
+  ...
+# Subtest: invalid payloads and numbers absent from the catalog warn and reset the entire selection
+ok 174 - invalid payloads and numbers absent from the catalog warn and reset the entire selection
+  ---
+  duration_ms: 0.167125
+  type: 'test'
+  ...
+# Subtest: mock query accepts individual overrides and uses the actual, non-contiguous catalog
+ok 175 - mock query accepts individual overrides and uses the actual, non-contiguous catalog
+  ---
+  duration_ms: 0.252916
+  type: 'test'
+  ...
+# (node:85236) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/minimap.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: camera-up maps the actual camera look vector up and rightward movement right for every quadrant
+ok 176 - camera-up maps the actual camera look vector up and rightward movement right for every quadrant
+  ---
+  duration_ms: 0.767584
+  type: 'test'
+  ...
+# Subtest: north-up leaves the landmarks fixed and turns the centre arrow towards the camera forward vector
+ok 177 - north-up leaves the landmarks fixed and turns the centre arrow towards the camera forward vector
+  ---
+  duration_ms: 0.391042
+  type: 'test'
+  ...
+# Subtest: panning the rotated terrain puts static routes and independently positioned live markers together
+ok 178 - panning the rotated terrain puts static routes and independently positioned live markers together
+  ---
+  duration_ms: 0.082583
+  type: 'test'
+  ...
+# Subtest: the cached map raster follows the exported trails and collision waterline including the raised rim
+ok 179 - the cached map raster follows the exported trails and collision waterline including the raised rim
+  ---
+  duration_ms: 129.829
+  type: 'test'
+  ...
+# Subtest: every site has a replaceable slot and its configured art resolves inside the permitted resources
+ok 180 - every site has a replaceable slot and its configured art resolves inside the permitted resources
+  ---
+  duration_ms: 12.397042
+  type: 'test'
+  ...
+# (node:85237) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/motor.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: combat knockback slides away from the hit and respects the cliff probe
+ok 181 - combat knockback slides away from the hit and respects the cliff probe
+  ---
+  duration_ms: 1.082125
+  type: 'test'
+  ...
+# Subtest: camera-relative input and all eight atlas rows turn with the camera
+ok 182 - camera-relative input and all eight atlas rows turn with the camera
+  ---
+  duration_ms: 0.288375
+  type: 'test'
+  ...
+# Subtest: walks 6 m or runs 9.6 m in one second, also on diagonals
+ok 183 - walks 6 m or runs 9.6 m in one second, also on diagonals
+  ---
+  duration_ms: 0.655459
+  type: 'test'
+  ...
+# Subtest: the forward radius probe stops a 4.6 m cliff while the other axis slides
+ok 184 - the forward radius probe stops a 4.6 m cliff while the other axis slides
+  ---
+  duration_ms: 0.386458
+  type: 'test'
+  ...
+# Subtest: walks up a 0.6 m step and stays grounded on a descending ramp
+ok 185 - walks up a 0.6 m step and stays grounded on a descending ramp
+  ---
+  duration_ms: 0.27525
+  type: 'test'
+  ...
+# Subtest: a 1.5 m ledge needs a jump, and the next drop exceeds ground snap
+ok 186 - a 1.5 m ledge needs a jump, and the next drop exceeds ground snap
+  ---
+  duration_ms: 0.185334
+  type: 'test'
+  ...
+# Subtest: jump apex is about 2 m, pressing again in the air cannot jump, and airborne steering works
+ok 187 - jump apex is about 2 m, pressing again in the air cannot jump, and airborne steering works
+  ---
+  duration_ms: 0.21025
+  type: 'test'
+  ...
+# Subtest: jump presses are buffered only within 0.1 s of landing
+ok 188 - jump presses are buffered only within 0.1 s of landing
+  ---
+  duration_ms: 0.202416
+  type: 'test'
+  ...
+# Subtest: radial colliders stop walking, allow jumping a rock or log, and still block a tree
+ok 189 - radial colliders stop walking, allow jumping a rock or log, and still block a tree
+  ---
+  duration_ms: 1.256625
+  type: 'test'
+  ...
+# Subtest: shallow and deep water share the rendered pond extent, depth, speed and jump rules
+ok 190 - shallow and deep water share the rendered pond extent, depth, speed and jump rules
+  ---
+  duration_ms: 0.8895
+  type: 'test'
+  ...
+# Subtest: cropped world bounds hold on both axes even on a long frame
+ok 191 - cropped world bounds hold on both axes even on a long frame
+  ---
+  duration_ms: 0.70925
+  type: 'test'
+  ...
+# Subtest: after three seconds in a trapped pocket the nearest open ring is used, while an ordinary wall has an exit
+ok 192 - after three seconds in a trapped pocket the nearest open ring is used, while an ordinary wall has an exit
+  ---
+  duration_ms: 1.061292
+  type: 'test'
+  ...
+# Subtest: a buffered press uses the actual landing time even when the input window ends between frames
+ok 193 - a buffered press uses the actual landing time even when the input window ends between frames
+  ---
+  duration_ms: 0.189458
+  type: 'test'
+  ...
+# (node:85238) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/quiz.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: a wrong answer goes to the back, partial, repeated or reordered matches do not pass
+ok 194 - a wrong answer goes to the back, partial, repeated or reordered matches do not pass
+  ---
+  duration_ms: 0.523041
+  type: 'test'
+  ...
+# Subtest: the shipped word bank provides distinct, answerable choice, match and order exercises
+ok 195 - the shipped word bank provides distinct, answerable choice, match and order exercises
+  ---
+  duration_ms: 16.975542
+  type: 'test'
+  ...
+# Subtest: chests and altars share a shuffled round and boundary batches contain distinct questions
+ok 196 - chests and altars share a shuffled round and boundary batches contain distinct questions
+  ---
+  duration_ms: 2.167417
+  type: 'test'
+  ...
+# (node:85239) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/spawn-director.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: stage-one budget measures elapsed seconds, caps the population and limits banked credits
+ok 197 - stage-one budget measures elapsed seconds, caps the population and limits banked credits
+  ---
+  duration_ms: 1.607667
+  type: 'test'
+  ...
+# Subtest: weighted cards consume their BST price only for successful spawns and never overshoot the target
+ok 198 - weighted cards consume their BST price only for successful spawns and never overshoot the target
+  ---
+  duration_ms: 3.955792
+  type: 'test'
+  ...
+# Subtest: three seeded cards lead to affordable early species and stronger individuals in each of the five pools
+ok 199 - three seeded cards lead to affordable early species and stronger individuals in each of the five pools
+  ---
+  duration_ms: 3.479667
+  type: 'test'
+  ...
+# Subtest: stage calendar dispatches clear milestones and a bounded random encounter once across repeated clock seeks
+ok 200 - stage calendar dispatches clear milestones and a bounded random encounter once across repeated clock seeks
+  ---
+  duration_ms: 0.523959
+  type: 'test'
+  ...
+# Subtest: spawn rings sample walkable ground, reject occupied ground and respect the playable rim
+ok 201 - spawn rings sample walkable ground, reject occupied ground and respect the playable rim
+  ---
+  duration_ms: 0.949083
+  type: 'test'
+  ...
+# (node:85240) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/terrain.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the 192 m crop at spawn contains the three routes and three complete ponds
+ok 202 - the 192 m crop at spawn contains the three routes and three complete ponds
+  ---
+  duration_ms: 25.750417
+  type: 'test'
+  ...
+# Subtest: the ridge maps noise monotonically to 18–26 m, with the original smoothstep transition
+ok 203 - the ridge maps noise monotonically to 18–26 m, with the original smoothstep transition
+  ---
+  duration_ms: 23.936833
+  type: 'test'
+  ...
+# Subtest: serialized ridge vertices preserve the measured seed relief at the low, middle and high points
+ok 204 - serialized ridge vertices preserve the measured seed relief at the low, middle and high points
+  ---
+  duration_ms: 3.714916
+  type: 'test'
+  ...
+# Subtest: crop translation is the nearest feasible point and respects the 30 m cap
+ok 205 - crop translation is the nearest feasible point and respects the 30 m cap
+  ---
+  duration_ms: 0.605167
+  type: 'test'
+  ...
+# Subtest: the exported height field reaches the repaired plateau and all three route nodes
+ok 206 - the exported height field reaches the repaired plateau and all three route nodes
+  ---
+  duration_ms: 64.162208
+  type: 'test'
+  ...
+# Subtest: every prop uses its instance height and every active collider shares the exported top
+ok 207 - every prop uses its instance height and every active collider shares the exported top
+  ---
+  duration_ms: 41.85525
+  type: 'test'
+  ...
+# (node:85242) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://$HOME/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/vfx-map.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to $WORKSPACE/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: every catalog companion retains its skill and gains an element-appropriate mapped recipe
+ok 208 - every catalog companion retains its skill and gains an element-appropriate mapped recipe
+  ---
+  duration_ms: 8.967125
+  type: 'test'
+  ...
+# Subtest: valid live overrides retain identity, diagnose invalid elements, variants, names and numbers
+ok 209 - valid live overrides retain identity, diagnose invalid elements, variants, names and numbers
+  ---
+  duration_ms: 1.081584
+  type: 'test'
+  ...
+# Subtest: regeneration is byte-reproducible, keeps manual overrides, reacts to description changes, rejects orphan overrides atomically
+ok 210 - regeneration is byte-reproducible, keeps manual overrides, reacts to description changes, rejects orphan overrides atomically
+  ---
+  duration_ms: 595.558708
+  type: 'test'
+  ...
+1..210
+# tests 210
+# suites 0
+# pass 210
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2787.010292
