@@ -1,0 +1,17 @@
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '$HOME/.codex/worktrees/f06-android-native/xueba-android/forest-game/build.gradle' line: 26
+
+* What went wrong:
+Could not determine the dependencies of task ':forest-game:extractForestLibraries'.
+> Build the standalone forest APK first or pass -PforestApk=<APK>.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 5s

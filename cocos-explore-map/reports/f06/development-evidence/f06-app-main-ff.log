@@ -1,0 +1,41 @@
+Updating 93d3cd4..da2bad1
+Fast-forward
+ app/build.gradle                                   |   5 +
+ .../java/cn/xueba/client/ForestDebugButton.kt      |  76 +++++++++
+ app/src/main/java/cn/xueba/client/MainActivity.kt  |   1 +
+ .../java/cn/xueba/client/ForestDebugButton.kt      |   8 +
+ feature-fun/build.gradle                           |  10 +-
+ .../java/cn/xueba/client/game/BridgeProtocol.kt    |  58 +++++++
+ .../main/java/cn/xueba/client/game/LaunchStore.kt  |  64 +++++++
+ .../java/cn/xueba/client/game/F06BridgeTest.kt     |  90 ++++++++++
+ forest-game/build.gradle                           |  60 +++++++
+ forest-game/consumer-rules.pro                     |   3 +
+ forest-game/src/main/AndroidManifest.xml           |  15 ++
+ forest-game/src/main/assets/xueba-forest-host      |   1 +
+ .../java/cn/xueba/client/game/ForestActivity.kt    | 116 +++++++++++++
+ .../main/java/cn/xueba/client/game/ForestHost.kt   |  70 ++++++++
+ .../main/res/drawable/forest_loading_capsule.xml   |   4 +
+ .../src/main/res/drawable/forest_loading_fill.xml  |   4 +
+ .../src/main/res/drawable/forest_loading_track.xml |   5 +
+ forest-game/src/main/res/layout/forest_loading.xml |  41 +++++
+ forest-game/src/main/res/values/strings.xml        |   7 +
+ settings.gradle                                    |   7 +
+ tools/f06_device_check.py                          | 187 +++++++++++++++++++++
+ 21 files changed, 831 insertions(+), 1 deletion(-)
+ create mode 100644 app/src/forestDebug/java/cn/xueba/client/ForestDebugButton.kt
+ create mode 100644 app/src/withoutForestDebug/java/cn/xueba/client/ForestDebugButton.kt
+ create mode 100644 feature-fun/src/main/java/cn/xueba/client/game/BridgeProtocol.kt
+ create mode 100644 feature-fun/src/main/java/cn/xueba/client/game/LaunchStore.kt
+ create mode 100644 feature-fun/src/test/java/cn/xueba/client/game/F06BridgeTest.kt
+ create mode 100644 forest-game/build.gradle
+ create mode 100644 forest-game/consumer-rules.pro
+ create mode 100644 forest-game/src/main/AndroidManifest.xml
+ create mode 100644 forest-game/src/main/assets/xueba-forest-host
+ create mode 100644 forest-game/src/main/java/cn/xueba/client/game/ForestActivity.kt
+ create mode 100644 forest-game/src/main/java/cn/xueba/client/game/ForestHost.kt
+ create mode 100644 forest-game/src/main/res/drawable/forest_loading_capsule.xml
+ create mode 100644 forest-game/src/main/res/drawable/forest_loading_fill.xml
+ create mode 100644 forest-game/src/main/res/drawable/forest_loading_track.xml
+ create mode 100644 forest-game/src/main/res/layout/forest_loading.xml
+ create mode 100644 forest-game/src/main/res/values/strings.xml
+ create mode 100755 tools/f06_device_check.py

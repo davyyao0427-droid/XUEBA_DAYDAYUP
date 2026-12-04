@@ -1,0 +1,132 @@
+12-4-2026 20:48:49 - warn: $HOME/.CocosCreator/editor/layout.json: Unexpected end of JSON inputSyntaxError: $HOME/.CocosCreator/editor/layout.json: Unexpected end of JSON input
+    at JSON.parse (<anonymous>)
+    at _readFile (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/fs-extra/node_modules/jsonfile/index.js:25:16)
+    at async Object.init (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@editor/creator/dist/layout/protected/browser.ccc:1:676)
+12-4-2026 20:48:49 - warn: Failed to connect to login server: connect EPERM [editor login service]:443 - Local (0.0.0.0:0)
+12-4-2026 20:48:49 - warn: Failed to connect to login server: connect EPERM [editor login service]:443 - Local (0.0.0.0:0)
+12-4-2026 20:48:52 - log: Load engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine
+12-4-2026 20:48:52 - log: Register native engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+12-4-2026 20:48:53 - log: Request namespace: device-list
+12-4-2026 20:49:00 - log: [RB] extension loaded v0.1.17 sha256=2b29a44cdea974847be961a22b003fbf17f92c42f0a20d16cda76b9eab7a88a1 path=$HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge
+12-4-2026 20:49:01 - warn: native 插件构建配置无版本号，将跳过数据迁移
+12-4-2026 20:49:01 - warn: android 插件构建配置无版本号，将跳过数据迁移
+12-4-2026 20:49:02 - warn: [RB] Policy refresh retained: request timed out
+12-4-2026 20:49:03 - warn: Failed to connect to login server: connect EPERM [editor login service]:443 - Local (0.0.0.0:0)
+12-4-2026 20:49:03 - warn: Failed to connect to login server: connect EPERM [editor login service]:443 - Local (0.0.0.0:0)
+12-4-2026 20:49:03 - warn: Failed to connect to login server: connect EPERM [editor login service]:443 - Local (0.0.0.0:0)
+12-4-2026 20:49:10 - warn: 构建参数 mainBundleCompressionType (merge_dep) 校验失败,  compression type(undefined) is invalid for this platform!, 将会使用默认值 "merge_dep"
+12-4-2026 20:49:10 - warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl 在当前平台 android 不支持，将会自动移除或者回退成其他模块Warn: [Assets] 当前引擎模块配置内有部分模块 gfx-webgl 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at warnModuleFallBack (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/share/utils.ccc:1:3336)
+    at checkProjectSetting (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/share/common-options-validator.ccc:1:8200)
+    at BuildTask.initOptions (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/index.ccc:1:9952)
+    at BuildTask.init (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/index.ccc:1:3382)
+    at BuildTask.run (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/builder/index.ccc:1:3885)
+    at build (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/index.ccc:1:4763)
+    at Ipc.<anonymous> (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/msg-util.ccc:1:210)
+12-4-2026 20:49:13 - warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-2-of-3 reason=transport type=Error sdk=514:33Warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-2-of-3 reason=transport type=Error sdk=514:33
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 ($HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at $HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9333
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+12-4-2026 20:49:13 - log: 2026-12-4 20:49:10 - log: Asset DB is paused with build!
+
+12-4-2026 20:49:13 - warn: 2026-12-4 20:49:10 - warn: 当前引擎模块配置内有部分模块 gfx-webgl 在当前平台 android 不支持，将会自动移除或者回退成其他模块
+
+12-4-2026 20:49:13 - warn: 2026-12-4 20:49:13 - warn: [RB] Build statistics diagnostic. stage=init-retry-2-of-3 reason=transport type=Error sdk=514:33
+
+12-4-2026 20:49:14 - log: 2026-12-4 20:49:13 - log: creating executor ...
+
+12-4-2026 20:49:14 - warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-3-of-3 reason=transport type=Error sdk=514:33Warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-3-of-3 reason=transport type=Error sdk=514:33
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 ($HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at $HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9333
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+12-4-2026 20:49:14 - warn: 2026-12-4 20:49:14 - warn: [RB] Build statistics diagnostic. stage=init-retry-3-of-3 reason=transport type=Error sdk=514:33
+
+12-4-2026 20:49:14 - log: 2026-12-4 20:49:14 - log: run build task 查询 Asset Bundle success in 852 ms√, progress: 18%
+
+12-4-2026 20:49:14 - log: 2026-12-4 20:49:14 - log: run build task 查询 Asset Bundle success in 2 ms√, progress: 23%
+
+12-4-2026 20:49:15 - warn: [Assets] [RB] Build statistics diagnostic. stage=init reason=transport type=Error sdk=514:33Warn: [Assets] [RB] Build statistics diagnostic. stage=init reason=transport type=Error sdk=514:33
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 ($HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at $HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9739
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+12-4-2026 20:49:15 - warn: 2026-12-4 20:49:15 - warn: [RB] Build statistics diagnostic. stage=init reason=transport type=Error sdk=514:33
+
+12-4-2026 20:49:15 - log: 2026-12-4 20:49:15 - log: [buildPolyfillsCommand]enter sub process 86436, 9229, see: chrome://inspect/#devices
+
+
+
+12-4-2026 20:49:18 - log: 2026-12-4 20:49:18 - log: [buildPolyfillsCommand]Caught exception during build core-js: WebpackOptionsValidationError: Invalid configuration object. Webpack has been initialised using a configuration object that does not match the API schema.
+ - configuration.entry should be an non-empty array.
+   -> A non-empty array of non-empty strings
+This may indicates the core-js polyfill is not necessary. See https://github.com/zloirock/core-js/issues/822
+
+
+
+12-4-2026 20:49:27 - log: 2026-12-4 20:49:27 - log: [buildScriptCommand]Number of non-entry chunks: 5
+
+
+
+12-4-2026 20:49:27 - log: 2026-12-4 20:49:27 - log: run build task 打包脚本 success in 12 s√, progress: 28%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task Build Assets success in 5 s√, progress: 33%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task 整理部分构建选项内数据到 settings.json success in 1 ms√, progress: 34%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task 填充脚本数据到 settings.json success in 1 ms√, progress: 36%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task 整理部分构建选项内数据到 settings.json success in 16 ms√, progress: 38%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task 整理静态模板文件 success in 63 ms√, progress: 45%
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: Checking template version...
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: Validating template consistency...
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: While replace template content, file $WORKSPACE/cocos-explore-map/build/android/proj/main.cpp
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: While replace template content, file $WORKSPACE/cocos-explore-map/build/android/proj/main.m
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: While replace template content, file $WORKSPACE/cocos-explore-map/native/engine/android/entry/src/main/config.json
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: update settings.properties
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: update gradle.properties
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: AndroidAPI level 26
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: AndroidManifest.xml has already been updated!
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:32 - log: run build task 给所有的资源加上 MD5 后缀 success in 1 ms√, progress: 58%
+
+12-4-2026 20:49:33 - warn: [Assets] [RB] Policy refresh retained: request unavailableWarn: [Assets] [RB] Policy refresh retained: request unavailable
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at warn ($HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:36:6082)
+    at Object.Fjttg ($HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:44:7072)
+    at $HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:44:14038
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+12-4-2026 20:49:33 - warn: 2026-12-4 20:49:33 - warn: [RB] Policy refresh retained: request unavailable
+
+12-4-2026 20:49:33 - warn: [Assets] [RB] Build statistics unconfirmed. Continuing build. build_flow_id=a899c525258f1e8adab7e6409dc41eaeWarn: [Assets] [RB] Build statistics unconfirmed. Continuing build. build_flow_id=a899c525258f1e8adab7e6409dc41eae
+    at console.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/node_modules/@sentry/core/src/utils-hoist/instrument/console.ts:40:14)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at $HOME/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:18324
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+12-4-2026 20:49:33 - warn: 2026-12-4 20:49:33 - warn: [RB] Build statistics unconfirmed. Continuing build. build_flow_id=a899c525258f1e8adab7e6409dc41eae
+
+12-4-2026 20:49:33 - log: 2026-12-4 20:49:33 - log: Asset DB is resume!
+

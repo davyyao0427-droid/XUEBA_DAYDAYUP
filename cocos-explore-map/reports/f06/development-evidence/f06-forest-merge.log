@@ -1,0 +1,279 @@
+Merge made by the 'ort' strategy.
+ assets/resources/audio/forest-sfx.meta             |   9 +++
+ assets/resources/audio/forest-sfx/alarm.mp3        | Bin 0 -> 6237 bytes
+ assets/resources/audio/forest-sfx/alarm.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/beam.mp3         | Bin 0 -> 4269 bytes
+ assets/resources/audio/forest-sfx/beam.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/bell.mp3         | Bin 0 -> 5445 bytes
+ assets/resources/audio/forest-sfx/bell.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/boom.mp3         | Bin 0 -> 3453 bytes
+ assets/resources/audio/forest-sfx/boom.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/bossStart.mp3    | Bin 0 -> 12645 bytes
+ .../resources/audio/forest-sfx/bossStart.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/caught.mp3       | Bin 0 -> 7461 bytes
+ assets/resources/audio/forest-sfx/caught.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/charge.mp3       | Bin 0 -> 1389 bytes
+ assets/resources/audio/forest-sfx/charge.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/chest.mp3        | Bin 0 -> 5229 bytes
+ assets/resources/audio/forest-sfx/chest.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/click.mp3        | Bin 0 -> 981 bytes
+ assets/resources/audio/forest-sfx/click.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/coin.mp3         | Bin 0 -> 1917 bytes
+ assets/resources/audio/forest-sfx/coin.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/cone.mp3         | Bin 0 -> 5685 bytes
+ assets/resources/audio/forest-sfx/cone.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/defeat.mp3       | Bin 0 -> 7581 bytes
+ assets/resources/audio/forest-sfx/defeat.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/deny.mp3         | Bin 0 -> 3501 bytes
+ assets/resources/audio/forest-sfx/deny.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/dive.mp3         | Bin 0 -> 2685 bytes
+ assets/resources/audio/forest-sfx/dive.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/dodge.mp3        | Bin 0 -> 885 bytes
+ assets/resources/audio/forest-sfx/dodge.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/encounter.mp3    | Bin 0 -> 3789 bytes
+ .../resources/audio/forest-sfx/encounter.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/evolve.mp3       | Bin 0 -> 32925 bytes
+ assets/resources/audio/forest-sfx/evolve.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/evolveDone.mp3   | Bin 0 -> 13077 bytes
+ .../resources/audio/forest-sfx/evolveDone.mp3.meta |  14 ++++
+ assets/resources/audio/forest-sfx/heal.mp3         | Bin 0 -> 3885 bytes
+ assets/resources/audio/forest-sfx/heal.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/hit-critical.mp3 | Bin 0 -> 1509 bytes
+ .../audio/forest-sfx/hit-critical.mp3.meta         |  14 ++++
+ .../resources/audio/forest-sfx/hit-effective.mp3   | Bin 0 -> 1317 bytes
+ .../audio/forest-sfx/hit-effective.mp3.meta        |  14 ++++
+ assets/resources/audio/forest-sfx/hit-mega.mp3     | Bin 0 -> 1821 bytes
+ .../resources/audio/forest-sfx/hit-mega.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/hit-resisted.mp3 | Bin 0 -> 1245 bytes
+ .../audio/forest-sfx/hit-resisted.mp3.meta         |  14 ++++
+ assets/resources/audio/forest-sfx/hit.mp3          | Bin 0 -> 1269 bytes
+ assets/resources/audio/forest-sfx/hit.mp3.meta     |  14 ++++
+ assets/resources/audio/forest-sfx/hover.mp3        | Bin 0 -> 765 bytes
+ assets/resources/audio/forest-sfx/hover.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/hurt.mp3         | Bin 0 -> 2397 bytes
+ assets/resources/audio/forest-sfx/hurt.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/jackpot.mp3      | Bin 0 -> 14733 bytes
+ assets/resources/audio/forest-sfx/jackpot.mp3.meta |  14 ++++
+ assets/resources/audio/forest-sfx/jump.mp3         | Bin 0 -> 1677 bytes
+ assets/resources/audio/forest-sfx/jump.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/land.mp3         | Bin 0 -> 1197 bytes
+ assets/resources/audio/forest-sfx/land.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/latch.mp3        | Bin 0 -> 2637 bytes
+ assets/resources/audio/forest-sfx/latch.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/levelUp.mp3      | Bin 0 -> 7653 bytes
+ assets/resources/audio/forest-sfx/levelUp.mp3.meta |  14 ++++
+ assets/resources/audio/forest-sfx/melody.mp3       | Bin 0 -> 2301 bytes
+ assets/resources/audio/forest-sfx/melody.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/nova-ground.mp3  | Bin 0 -> 2325 bytes
+ .../audio/forest-sfx/nova-ground.mp3.meta          |  14 ++++
+ assets/resources/audio/forest-sfx/nova.mp3         | Bin 0 -> 2277 bytes
+ assets/resources/audio/forest-sfx/nova.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/overtake.mp3     | Bin 0 -> 1965 bytes
+ .../resources/audio/forest-sfx/overtake.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/pop.mp3          | Bin 0 -> 909 bytes
+ assets/resources/audio/forest-sfx/pop.mp3.meta     |  14 ++++
+ assets/resources/audio/forest-sfx/power.mp3        | Bin 0 -> 4485 bytes
+ assets/resources/audio/forest-sfx/power.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/rattle.mp3       | Bin 0 -> 2181 bytes
+ assets/resources/audio/forest-sfx/rattle.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/scope.mp3        | Bin 0 -> 1869 bytes
+ assets/resources/audio/forest-sfx/scope.mp3.meta   |  14 ++++
+ .../resources/audio/forest-sfx/shiny-extended.mp3  | Bin 0 -> 14901 bytes
+ .../audio/forest-sfx/shiny-extended.mp3.meta       |  14 ++++
+ assets/resources/audio/forest-sfx/shiny.mp3        | Bin 0 -> 5373 bytes
+ assets/resources/audio/forest-sfx/shiny.mp3.meta   |  14 ++++
+ .../resources/audio/forest-sfx/shot-electric.mp3   | Bin 0 -> 1389 bytes
+ .../audio/forest-sfx/shot-electric.mp3.meta        |  14 ++++
+ assets/resources/audio/forest-sfx/shot-water.mp3   | Bin 0 -> 1461 bytes
+ .../resources/audio/forest-sfx/shot-water.mp3.meta |  14 ++++
+ assets/resources/audio/forest-sfx/shot.mp3         | Bin 0 -> 1413 bytes
+ assets/resources/audio/forest-sfx/shot.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/slam.mp3         | Bin 0 -> 4053 bytes
+ assets/resources/audio/forest-sfx/slam.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/slash.mp3        | Bin 0 -> 1701 bytes
+ assets/resources/audio/forest-sfx/slash.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/slotCoins.mp3    | Bin 0 -> 6261 bytes
+ .../resources/audio/forest-sfx/slotCoins.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/slotCurse.mp3    | Bin 0 -> 5589 bytes
+ .../resources/audio/forest-sfx/slotCurse.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/slotLever.mp3    | Bin 0 -> 3717 bytes
+ .../resources/audio/forest-sfx/slotLever.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/slotStop.mp3     | Bin 0 -> 1389 bytes
+ .../resources/audio/forest-sfx/slotStop.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/slotTease.mp3    | Bin 0 -> 7149 bytes
+ .../resources/audio/forest-sfx/slotTease.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/slotTick.mp3     | Bin 0 -> 885 bytes
+ .../resources/audio/forest-sfx/slotTick.mp3.meta   |  14 ++++
+ assets/resources/audio/forest-sfx/streak.mp3       | Bin 0 -> 1197 bytes
+ assets/resources/audio/forest-sfx/streak.mp3.meta  |  14 ++++
+ .../resources/audio/forest-sfx/streakMilestone.mp3 | Bin 0 -> 4437 bytes
+ .../audio/forest-sfx/streakMilestone.mp3.meta      |  14 ++++
+ assets/resources/audio/forest-sfx/toss.mp3         | Bin 0 -> 2637 bytes
+ assets/resources/audio/forest-sfx/toss.mp3.meta    |  14 ++++
+ assets/resources/audio/forest-sfx/unseal.mp3       | Bin 0 -> 2469 bytes
+ assets/resources/audio/forest-sfx/unseal.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/victory.mp3      | Bin 0 -> 9765 bytes
+ assets/resources/audio/forest-sfx/victory.mp3.meta |  14 ++++
+ assets/resources/audio/forest-sfx/whoosh.mp3       | Bin 0 -> 2373 bytes
+ assets/resources/audio/forest-sfx/whoosh.mp3.meta  |  14 ++++
+ assets/resources/audio/forest-sfx/xp.mp3           | Bin 0 -> 1197 bytes
+ assets/resources/audio/forest-sfx/xp.mp3.meta      |  14 ++++
+ assets/resources/audio/forest-sfx/zap.mp3          | Bin 0 -> 1701 bytes
+ assets/resources/audio/forest-sfx/zap.mp3.meta     |  14 ++++
+ assets/resources/config/strings.zh.json            |   1 +
+ assets/resources/textures/common/combat-atlas.png  | Bin 0 -> 89159 bytes
+ .../textures/common/combat-atlas.png.meta          |  42 +++++++++++
+ assets/resources/textures/common/combat-glyphs.png | Bin 0 -> 25209 bytes
+ .../textures/common/combat-glyphs.png.meta         |  42 +++++++++++
+ assets/scripts/game/AudioBus.ts                    |  23 +++++-
+ assets/scripts/game/Bootstrap.ts                   |  12 ++--
+ assets/scripts/game/InputState.ts                  |  19 +++--
+ assets/scripts/game/InteractionUI.ts               |   8 ++-
+ assets/scripts/game/NativeForestAudio.ts           |  77 +++++++++++++++++++++
+ assets/scripts/game/NativeForestAudio.ts.meta      |   9 +++
+ assets/scripts/net/AndroidForest.ts                |  29 ++++++++
+ assets/scripts/net/AndroidForest.ts.meta           |   9 +++
+ assets/scripts/net/ForestBridge.ts                 |  60 ++++++++++++++++
+ assets/scripts/net/ForestBridge.ts.meta            |   9 +++
+ assets/scripts/net/LoadoutClient.ts                |  11 ++-
+ assets/scripts/vfx/CombatVfxView.ts                |  18 ++++-
+ tests/F06ForestBridge.test.ts                      |  42 +++++++++++
+ tools/android-native/README.md                     |  28 ++++++++
+ tools/android-native/assemble.py                   |  65 +++++++++++++++++
+ tools/android-native/export.py                     |  56 +++++++++++++++
+ 142 files changed, 1389 insertions(+), 20 deletions(-)
+ create mode 100644 assets/resources/audio/forest-sfx.meta
+ create mode 100644 assets/resources/audio/forest-sfx/alarm.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/alarm.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/beam.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/beam.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/bell.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/bell.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/boom.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/boom.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/bossStart.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/bossStart.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/caught.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/caught.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/charge.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/charge.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/chest.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/chest.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/click.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/click.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/coin.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/coin.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/cone.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/cone.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/defeat.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/defeat.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/deny.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/deny.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/dive.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/dive.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/dodge.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/dodge.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/encounter.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/encounter.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/evolve.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/evolve.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/evolveDone.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/evolveDone.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/heal.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/heal.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hit-critical.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hit-critical.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hit-effective.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hit-effective.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hit-mega.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hit-mega.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hit-resisted.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hit-resisted.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hit.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hit.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hover.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hover.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/hurt.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/hurt.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/jackpot.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/jackpot.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/jump.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/jump.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/land.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/land.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/latch.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/latch.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/levelUp.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/levelUp.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/melody.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/melody.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/nova-ground.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/nova-ground.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/nova.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/nova.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/overtake.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/overtake.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/pop.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/pop.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/power.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/power.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/rattle.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/rattle.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/scope.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/scope.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/shiny-extended.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/shiny-extended.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/shiny.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/shiny.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/shot-electric.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/shot-electric.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/shot-water.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/shot-water.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/shot.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/shot.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slam.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slam.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slash.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slash.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotCoins.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotCoins.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotCurse.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotCurse.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotLever.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotLever.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotStop.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotStop.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotTease.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotTease.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/slotTick.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/slotTick.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/streak.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/streak.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/streakMilestone.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/streakMilestone.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/toss.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/toss.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/unseal.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/unseal.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/victory.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/victory.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/whoosh.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/whoosh.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/xp.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/xp.mp3.meta
+ create mode 100644 assets/resources/audio/forest-sfx/zap.mp3
+ create mode 100644 assets/resources/audio/forest-sfx/zap.mp3.meta
+ create mode 100644 assets/resources/textures/common/combat-atlas.png
+ create mode 100644 assets/resources/textures/common/combat-atlas.png.meta
+ create mode 100644 assets/resources/textures/common/combat-glyphs.png
+ create mode 100644 assets/resources/textures/common/combat-glyphs.png.meta
+ create mode 100644 assets/scripts/game/NativeForestAudio.ts
+ create mode 100644 assets/scripts/game/NativeForestAudio.ts.meta
+ create mode 100644 assets/scripts/net/AndroidForest.ts
+ create mode 100644 assets/scripts/net/AndroidForest.ts.meta
+ create mode 100644 assets/scripts/net/ForestBridge.ts
+ create mode 100644 assets/scripts/net/ForestBridge.ts.meta
+ create mode 100644 tests/F06ForestBridge.test.ts
+ create mode 100644 tools/android-native/README.md
+ create mode 100644 tools/android-native/assemble.py
+ create mode 100644 tools/android-native/export.py

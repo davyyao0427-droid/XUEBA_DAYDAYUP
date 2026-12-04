@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "$HOME/.codex/worktrees/f03-practice/xueba-android/tools/f03_practice_check.py", line 205, in <module>
+    check(device, args.output, args.apk, args.design)
+  File "$HOME/.codex/worktrees/f03-practice/xueba-android/tools/f03_practice_check.py", line 170, in check
+    device.start(apk)
+  File "$HOME/.codex/worktrees/f03-practice/xueba-android/tools/f03_practice_check.py", line 73, in start
+    self.click("学霸天天练")
+  File "$HOME/.codex/worktrees/f03-practice/xueba-android/tools/f03_practice_check.py", line 65, in click
+    node, _ = self.wait(lambda n: label(n, name), name)
+  File "$HOME/.codex/worktrees/f03-practice/xueba-android/tools/f03_practice_check.py", line 58, in wait
+    raise AssertionError(f"F03 missing {expected}: {visible}")
+AssertionError: F03 missing 学霸天天练: []

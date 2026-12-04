@@ -1,0 +1,10 @@
+F05 P10-a 1600×1200
+F05 P10-b 1600×1200
+F05 P22 1600×1200
+F05 P10-server-409 1600×1200
+F05 P22-guide 1600×1200
+F05 answer 1/30 PK-T2
+F05 P10-offline 1600×1200
+F05 P22-resumed 1600×1200
+F05 offline resume via P22 and P10 · same session · 1 queued answer delivered
+F05 study tablet OK · vocab sessions [{'type': 'vocab', 'unitId': 'park', 'levelNo': 1}] · settlements 0

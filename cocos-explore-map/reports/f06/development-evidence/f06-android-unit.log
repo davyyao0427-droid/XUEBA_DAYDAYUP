@@ -1,0 +1,32 @@
+> Task :feature-fun:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :feature-fun:preBuild UP-TO-DATE
+> Task :feature-fun:preDebugBuild UP-TO-DATE
+> Task :feature-fun:generateDebugResValues
+> Task :feature-fun:generateDebugResources
+> Task :feature-fun:packageDebugResources
+> Task :feature-fun:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-fun:javaPreCompileDebug
+> Task :feature-fun:javaPreCompileDebugUnitTest
+> Task :feature-fun:parseDebugLocalResources
+> Task :feature-fun:generateDebugRFile
+> Task :feature-fun:generateDebugUnitTestStubRFile
+> Task :feature-fun:compileDebugKotlin
+> Task :feature-fun:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-fun:bundleLibRuntimeToJarDebug
+> Task :feature-fun:bundleLibCompileToJarDebug
+> Task :feature-fun:processDebugJavaRes
+> Task :feature-fun:compileDebugUnitTestKotlin
+> Task :feature-fun:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-fun:processDebugUnitTestJavaRes
+> Task :feature-fun:testDebugUnitTest
+
+[Incubating] Problems report is available at: file://$HOME/.codex/worktrees/f06-android-native/xueba-android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1m 26s
+15 actionable tasks: 15 executed

@@ -1,0 +1,545 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugBuildConfig
+> Task :core-assets:exportForestAndTextbookAssets
+> Task :core-assets:generateDesignResources UP-TO-DATE
+> Task :core-assets:preBuild
+> Task :core-assets:preDebugBuild
+> Task :core-auth:preBuild UP-TO-DATE
+> Task :core-auth:preDebugBuild UP-TO-DATE
+> Task :core-config:preBuild UP-TO-DATE
+> Task :core-config:preDebugBuild UP-TO-DATE
+> Task :core-network:preBuild UP-TO-DATE
+> Task :core-network:preDebugBuild UP-TO-DATE
+> Task :core-auth:writeDebugAarMetadata
+> Task :core-assets:writeDebugAarMetadata
+> Task :core-config:writeDebugAarMetadata
+> Task :core-ui:generateDesignResources UP-TO-DATE
+> Task :core-ui:preBuild UP-TO-DATE
+> Task :core-ui:preDebugBuild UP-TO-DATE
+> Task :core-network:writeDebugAarMetadata
+> Task :feature-fun:preBuild UP-TO-DATE
+> Task :feature-fun:preDebugBuild UP-TO-DATE
+> Task :core-ui:writeDebugAarMetadata
+> Task :feature-home:preBuild UP-TO-DATE
+> Task :feature-home:preDebugBuild UP-TO-DATE
+> Task :feature-fun:writeDebugAarMetadata
+> Task :feature-onboarding:preBuild UP-TO-DATE
+> Task :feature-onboarding:preDebugBuild UP-TO-DATE
+> Task :feature-parent:preBuild UP-TO-DATE
+> Task :feature-home:writeDebugAarMetadata
+> Task :feature-parent:preDebugBuild UP-TO-DATE
+> Task :feature-plan:preBuild UP-TO-DATE
+> Task :feature-plan:preDebugBuild UP-TO-DATE
+> Task :feature-onboarding:writeDebugAarMetadata
+> Task :feature-practice:preBuild UP-TO-DATE
+> Task :feature-practice:preDebugBuild UP-TO-DATE
+> Task :feature-parent:writeDebugAarMetadata
+> Task :feature-settings:preBuild UP-TO-DATE
+> Task :feature-settings:preDebugBuild UP-TO-DATE
+> Task :feature-plan:writeDebugAarMetadata
+> Task :feature-sprites:preBuild UP-TO-DATE
+> Task :feature-sprites:preDebugBuild UP-TO-DATE
+> Task :feature-practice:writeDebugAarMetadata
+> Task :feature-settings:writeDebugAarMetadata
+> Task :feature-streak:preBuild UP-TO-DATE
+> Task :feature-streak:preDebugBuild UP-TO-DATE
+> Task :forest-game:preBuild UP-TO-DATE
+> Task :forest-game:preDebugBuild UP-TO-DATE
+> Task :feature-sprites:writeDebugAarMetadata
+> Task :feature-streak:writeDebugAarMetadata
+> Task :forest-game:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :core-assets:generateDebugResValues
+> Task :core-assets:generateDebugResources
+> Task :app:checkDebugAarMetadata
+> Task :core-assets:packageDebugResources
+> Task :core-auth:generateDebugResValues
+> Task :core-auth:generateDebugResources
+> Task :core-auth:packageDebugResources
+> Task :core-config:generateDebugResValues
+> Task :core-config:generateDebugResources
+> Task :core-config:packageDebugResources
+> Task :core-network:generateDebugResValues
+> Task :core-network:generateDebugResources
+> Task :core-network:packageDebugResources
+> Task :core-ui:generateDebugResValues
+> Task :core-ui:generateDebugResources
+> Task :core-ui:packageDebugResources
+> Task :feature-fun:generateDebugResValues
+> Task :feature-fun:generateDebugResources
+> Task :feature-fun:packageDebugResources
+> Task :feature-home:generateDebugResValues
+> Task :feature-home:generateDebugResources
+> Task :feature-home:packageDebugResources
+> Task :feature-onboarding:generateDebugResValues
+> Task :feature-onboarding:generateDebugResources
+> Task :feature-onboarding:packageDebugResources
+> Task :feature-parent:generateDebugResValues
+> Task :feature-parent:generateDebugResources
+> Task :feature-parent:packageDebugResources
+> Task :feature-plan:generateDebugResValues
+> Task :feature-plan:generateDebugResources
+> Task :feature-plan:packageDebugResources
+> Task :feature-practice:generateDebugResValues
+> Task :feature-practice:generateDebugResources
+> Task :feature-practice:packageDebugResources
+> Task :feature-settings:generateDebugResValues
+> Task :feature-settings:generateDebugResources
+> Task :feature-settings:packageDebugResources
+> Task :feature-sprites:generateDebugResValues
+> Task :feature-sprites:generateDebugResources
+> Task :feature-sprites:packageDebugResources
+> Task :feature-streak:generateDebugResValues
+> Task :feature-streak:generateDebugResources
+> Task :feature-streak:packageDebugResources
+> Task :forest-game:generateDebugResValues
+> Task :forest-game:generateDebugResources
+> Task :forest-game:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :core-assets:extractDeepLinksDebug
+> Task :core-auth:extractDeepLinksDebug
+> Task :app:parseDebugLocalResources
+> Task :core-config:extractDeepLinksDebug
+> Task :core-assets:processDebugManifest
+> Task :core-config:processDebugManifest
+> Task :core-auth:processDebugManifest
+> Task :core-network:extractDeepLinksDebug
+> Task :core-ui:extractDeepLinksDebug
+> Task :core-network:processDebugManifest
+> Task :feature-fun:extractDeepLinksDebug
+> Task :core-ui:processDebugManifest
+> Task :feature-home:extractDeepLinksDebug
+> Task :feature-fun:processDebugManifest
+> Task :feature-onboarding:extractDeepLinksDebug
+> Task :feature-parent:extractDeepLinksDebug
+> Task :feature-home:processDebugManifest
+> Task :feature-onboarding:processDebugManifest
+> Task :feature-plan:extractDeepLinksDebug
+> Task :feature-parent:processDebugManifest
+> Task :feature-practice:extractDeepLinksDebug
+> Task :feature-settings:extractDeepLinksDebug
+> Task :feature-practice:processDebugManifest
+> Task :feature-sprites:extractDeepLinksDebug
+> Task :feature-settings:processDebugManifest
+> Task :feature-plan:processDebugManifest
+> Task :feature-sprites:processDebugManifest
+> Task :app:mergeDebugResources
+> Task :feature-streak:extractDeepLinksDebug
+> Task :forest-game:extractDeepLinksDebug
+> Task :feature-streak:processDebugManifest
+> Task :forest-game:processDebugManifest
+> Task :core-assets:compileDebugLibraryResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :core-auth:compileDebugLibraryResources
+> Task :app:processDebugManifestForPackage
+> Task :core-assets:parseDebugLocalResources
+> Task :core-auth:parseDebugLocalResources
+> Task :core-config:compileDebugLibraryResources
+> Task :core-network:compileDebugLibraryResources
+> Task :core-config:parseDebugLocalResources
+> Task :core-network:parseDebugLocalResources
+> Task :core-config:generateDebugRFile
+> Task :core-auth:generateDebugRFile
+> Task :core-assets:generateDebugRFile
+> Task :core-network:generateDebugRFile
+> Task :core-ui:compileDebugLibraryResources
+> Task :feature-fun:compileDebugLibraryResources
+> Task :core-ui:parseDebugLocalResources
+> Task :feature-home:compileDebugLibraryResources
+> Task :feature-fun:parseDebugLocalResources
+> Task :feature-fun:generateDebugRFile
+> Task :feature-onboarding:compileDebugLibraryResources
+> Task :core-ui:generateDebugRFile
+> Task :feature-home:parseDebugLocalResources
+> Task :feature-parent:compileDebugLibraryResources
+> Task :feature-onboarding:parseDebugLocalResources
+> Task :feature-plan:compileDebugLibraryResources
+> Task :feature-home:generateDebugRFile
+> Task :feature-parent:parseDebugLocalResources
+> Task :feature-onboarding:generateDebugRFile
+> Task :feature-plan:parseDebugLocalResources
+> Task :feature-practice:compileDebugLibraryResources
+> Task :feature-settings:compileDebugLibraryResources
+> Task :feature-parent:generateDebugRFile
+> Task :feature-practice:parseDebugLocalResources
+> Task :feature-plan:generateDebugRFile
+> Task :feature-settings:parseDebugLocalResources
+> Task :feature-sprites:compileDebugLibraryResources
+> Task :feature-sprites:parseDebugLocalResources
+> Task :feature-practice:generateDebugRFile
+> Task :feature-streak:compileDebugLibraryResources
+> Task :feature-settings:generateDebugRFile
+> Task :feature-streak:parseDebugLocalResources
+> Task :feature-sprites:generateDebugRFile
+> Task :core-assets:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :forest-game:compileDebugLibraryResources
+> Task :feature-streak:generateDebugRFile
+> Task :forest-game:parseDebugLocalResources
+> Task :core-assets:javaPreCompileDebug
+> Task :core-auth:javaPreCompileDebug
+> Task :core-auth:compileDebugJavaWithJavac NO-SOURCE
+> Task :forest-game:generateDebugRFile
+> Task :core-auth:bundleLibCompileToJarDebug
+> Task :core-config:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-network:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-network:javaPreCompileDebug
+> Task :core-config:javaPreCompileDebug
+> Task :core-ui:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :core-ui:javaPreCompileDebug
+> Task :feature-fun:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:processDebugResources
+> Task :feature-fun:javaPreCompileDebug
+> Task :feature-home:javaPreCompileDebug
+> Task :feature-home:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-home:bundleLibCompileToJarDebug
+> Task :feature-onboarding:javaPreCompileDebug
+> Task :feature-onboarding:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-onboarding:bundleLibCompileToJarDebug
+> Task :feature-parent:javaPreCompileDebug
+> Task :feature-parent:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-parent:bundleLibCompileToJarDebug
+> Task :feature-plan:javaPreCompileDebug
+> Task :feature-plan:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-plan:bundleLibCompileToJarDebug
+> Task :feature-practice:javaPreCompileDebug
+> Task :feature-practice:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-practice:bundleLibCompileToJarDebug
+> Task :feature-settings:javaPreCompileDebug
+> Task :feature-settings:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-settings:bundleLibCompileToJarDebug
+> Task :feature-sprites:javaPreCompileDebug
+> Task :feature-sprites:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-sprites:bundleLibCompileToJarDebug
+> Task :feature-streak:javaPreCompileDebug
+> Task :feature-streak:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-streak:bundleLibCompileToJarDebug
+> Task :forest-game:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :forest-game:generateDebugBuildConfig
+> Task :forest-game:javaPreCompileDebug
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :core-assets:mergeDebugShaders
+> Task :core-assets:compileDebugShaders NO-SOURCE
+> Task :core-assets:generateDebugAssets UP-TO-DATE
+> Task :feature-fun:compileDebugKotlin
+> Task :core-assets:compileDebugKotlin
+> Task :core-assets:mergeDebugAssets
+> Task :core-assets:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-fun:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-auth:mergeDebugShaders
+> Task :core-auth:compileDebugShaders NO-SOURCE
+> Task :core-auth:generateDebugAssets UP-TO-DATE
+> Task :core-auth:mergeDebugAssets
+> Task :core-config:mergeDebugShaders
+> Task :core-config:compileDebugShaders NO-SOURCE
+> Task :core-config:generateDebugAssets UP-TO-DATE
+> Task :core-config:mergeDebugAssets
+> Task :core-network:mergeDebugShaders
+> Task :core-network:compileDebugShaders NO-SOURCE
+> Task :core-network:generateDebugAssets UP-TO-DATE
+> Task :core-network:mergeDebugAssets
+> Task :feature-fun:bundleLibCompileToJarDebug
+> Task :core-ui:mergeDebugShaders
+> Task :core-ui:compileDebugShaders NO-SOURCE
+> Task :core-ui:generateDebugAssets UP-TO-DATE
+> Task :core-ui:mergeDebugAssets
+> Task :core-assets:bundleLibCompileToJarDebug
+> Task :feature-fun:mergeDebugShaders
+> Task :core-network:compileDebugKotlin
+> Task :core-network:compileDebugJavaWithJavac NO-SOURCE
+> Task :feature-fun:compileDebugShaders NO-SOURCE
+> Task :feature-fun:generateDebugAssets UP-TO-DATE
+> Task :feature-fun:mergeDebugAssets
+> Task :feature-home:mergeDebugShaders
+> Task :feature-home:compileDebugShaders NO-SOURCE
+> Task :feature-home:generateDebugAssets UP-TO-DATE
+> Task :feature-home:mergeDebugAssets
+> Task :feature-onboarding:mergeDebugShaders
+> Task :feature-onboarding:compileDebugShaders NO-SOURCE
+> Task :feature-onboarding:generateDebugAssets UP-TO-DATE
+> Task :feature-onboarding:mergeDebugAssets
+> Task :feature-parent:mergeDebugShaders
+> Task :feature-parent:compileDebugShaders NO-SOURCE
+> Task :feature-parent:generateDebugAssets UP-TO-DATE
+> Task :feature-parent:mergeDebugAssets
+> Task :feature-plan:mergeDebugShaders
+> Task :feature-plan:compileDebugShaders NO-SOURCE
+> Task :feature-plan:generateDebugAssets UP-TO-DATE
+> Task :feature-plan:mergeDebugAssets
+> Task :feature-practice:mergeDebugShaders
+> Task :feature-practice:compileDebugShaders NO-SOURCE
+> Task :feature-practice:generateDebugAssets UP-TO-DATE
+> Task :feature-practice:mergeDebugAssets
+> Task :feature-settings:mergeDebugShaders
+> Task :feature-settings:compileDebugShaders NO-SOURCE
+> Task :feature-settings:generateDebugAssets UP-TO-DATE
+> Task :feature-settings:mergeDebugAssets
+> Task :feature-sprites:mergeDebugShaders
+> Task :feature-sprites:compileDebugShaders NO-SOURCE
+> Task :feature-sprites:generateDebugAssets UP-TO-DATE
+> Task :feature-sprites:mergeDebugAssets
+> Task :feature-streak:mergeDebugShaders
+> Task :feature-streak:compileDebugShaders NO-SOURCE
+> Task :feature-streak:generateDebugAssets UP-TO-DATE
+> Task :feature-streak:mergeDebugAssets
+> Task :forest-game:mergeDebugShaders
+> Task :forest-game:compileDebugShaders NO-SOURCE
+> Task :forest-game:generateDebugAssets UP-TO-DATE
+> Task :core-network:bundleLibCompileToJarDebug
+> Task :core-ui:compileDebugKotlin
+> Task :forest-game:mergeDebugAssets
+> Task :core-ui:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-ui:bundleLibCompileToJarDebug
+> Task :core-config:compileDebugKotlin
+> Task :app:mergeDebugAssets
+> Task :core-config:compileDebugJavaWithJavac NO-SOURCE
+> Task :core-config:bundleLibCompileToJarDebug
+> Task :forest-game:compileDebugKotlin
+
+> Task :forest-game:compileDebugJavaWithJavac
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine/native/cocos/platform/android/java/src/com/cocos/lib/CocosReflectionHelper.java使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+
+> Task :core-ui:bundleLibRuntimeToJarDebug
+> Task :forest-game:bundleLibRuntimeToJarDebug
+> Task :forest-game:bundleLibCompileToJarDebug
+> Task :core-auth:bundleLibRuntimeToJarDebug
+> Task :core-assets:bundleLibRuntimeToJarDebug
+> Task :app:compressDebugAssets
+> Task :core-config:bundleLibRuntimeToJarDebug
+> Task :feature-fun:bundleLibRuntimeToJarDebug
+> Task :app:compileDebugKotlin
+> Task :core-network:bundleLibRuntimeToJarDebug
+> Task :app:compileDebugJavaWithJavac
+> Task :feature-home:bundleLibRuntimeToJarDebug
+> Task :feature-onboarding:bundleLibRuntimeToJarDebug
+> Task :feature-parent:bundleLibRuntimeToJarDebug
+> Task :feature-plan:bundleLibRuntimeToJarDebug
+> Task :feature-practice:bundleLibRuntimeToJarDebug
+> Task :feature-settings:bundleLibRuntimeToJarDebug
+> Task :feature-sprites:bundleLibRuntimeToJarDebug
+> Task :feature-streak:bundleLibRuntimeToJarDebug
+> Task :app:dexBuilderDebug
+> Task :app:processDebugJavaRes
+> Task :core-assets:processDebugJavaRes
+> Task :core-auth:processDebugJavaRes NO-SOURCE
+> Task :core-config:processDebugJavaRes
+> Task :core-network:processDebugJavaRes
+> Task :core-ui:processDebugJavaRes
+> Task :feature-fun:processDebugJavaRes
+> Task :feature-home:processDebugJavaRes NO-SOURCE
+> Task :feature-onboarding:processDebugJavaRes NO-SOURCE
+> Task :feature-parent:processDebugJavaRes NO-SOURCE
+> Task :feature-plan:processDebugJavaRes NO-SOURCE
+> Task :feature-practice:processDebugJavaRes NO-SOURCE
+> Task :feature-settings:processDebugJavaRes NO-SOURCE
+> Task :feature-sprites:processDebugJavaRes NO-SOURCE
+> Task :feature-streak:processDebugJavaRes NO-SOURCE
+> Task :forest-game:processDebugJavaRes
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :core-ui:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :forest-game:bundleLibRuntimeToDirDebug
+> Task :core-assets:bundleLibRuntimeToDirDebug
+> Task :core-auth:bundleLibRuntimeToDirDebug
+> Task :core-config:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJavaResource
+> Task :feature-fun:bundleLibRuntimeToDirDebug
+> Task :feature-home:bundleLibRuntimeToDirDebug
+> Task :feature-onboarding:bundleLibRuntimeToDirDebug
+> Task :feature-parent:bundleLibRuntimeToDirDebug
+> Task :feature-plan:bundleLibRuntimeToDirDebug
+> Task :feature-practice:bundleLibRuntimeToDirDebug
+> Task :feature-settings:bundleLibRuntimeToDirDebug
+> Task :feature-sprites:bundleLibRuntimeToDirDebug
+> Task :feature-streak:bundleLibRuntimeToDirDebug
+> Task :app:mergeDebugJniLibFolders
+> Task :core-assets:mergeDebugJniLibFolders
+> Task :core-assets:mergeDebugNativeLibs NO-SOURCE
+> Task :core-assets:copyDebugJniLibsProjectOnly
+> Task :core-auth:mergeDebugJniLibFolders
+> Task :core-auth:mergeDebugNativeLibs NO-SOURCE
+> Task :core-auth:copyDebugJniLibsProjectOnly
+> Task :core-config:mergeDebugJniLibFolders
+> Task :core-config:mergeDebugNativeLibs NO-SOURCE
+> Task :core-config:copyDebugJniLibsProjectOnly
+> Task :app:mergeProjectDexDebug
+> Task :core-network:mergeDebugJniLibFolders
+> Task :core-network:mergeDebugNativeLibs NO-SOURCE
+> Task :core-network:copyDebugJniLibsProjectOnly
+> Task :core-ui:mergeDebugJniLibFolders
+> Task :core-ui:mergeDebugNativeLibs NO-SOURCE
+> Task :core-ui:copyDebugJniLibsProjectOnly
+> Task :feature-fun:mergeDebugJniLibFolders
+> Task :feature-fun:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-fun:copyDebugJniLibsProjectOnly
+> Task :feature-home:mergeDebugJniLibFolders
+> Task :feature-home:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-home:copyDebugJniLibsProjectOnly
+> Task :feature-onboarding:mergeDebugJniLibFolders
+> Task :feature-onboarding:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-onboarding:copyDebugJniLibsProjectOnly
+> Task :feature-parent:mergeDebugJniLibFolders
+> Task :feature-parent:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-parent:copyDebugJniLibsProjectOnly
+> Task :feature-plan:mergeDebugJniLibFolders
+> Task :feature-plan:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-plan:copyDebugJniLibsProjectOnly
+> Task :feature-practice:mergeDebugJniLibFolders
+> Task :feature-practice:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-practice:copyDebugJniLibsProjectOnly
+> Task :feature-settings:mergeDebugJniLibFolders
+> Task :feature-settings:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-settings:copyDebugJniLibsProjectOnly
+> Task :feature-sprites:mergeDebugJniLibFolders
+> Task :feature-sprites:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-sprites:copyDebugJniLibsProjectOnly
+> Task :feature-streak:mergeDebugJniLibFolders
+> Task :feature-streak:mergeDebugNativeLibs NO-SOURCE
+> Task :feature-streak:copyDebugJniLibsProjectOnly
+> Task :core-network:bundleLibRuntimeToDirDebug
+> Task :app:mergeExtDexDebug
+> Task :forest-game:extractForestLibraries UP-TO-DATE
+> Task :forest-game:mergeDebugJniLibFolders
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:compileDebugUnitTestKotlin NO-SOURCE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :forest-game:mergeDebugNativeLibs
+> Task :app:processDebugUnitTestJavaRes NO-SOURCE
+> Task :app:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :app:testDebugUnitTest NO-SOURCE
+> Task :core-assets:preDebugUnitTestBuild
+> Task :core-assets:javaPreCompileDebugUnitTest
+> Task :core-auth:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-auth:generateDebugUnitTestStubRFile
+> Task :core-assets:generateDebugUnitTestStubRFile
+> Task :core-auth:javaPreCompileDebugUnitTest
+> Task :core-auth:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-auth:processDebugUnitTestJavaRes NO-SOURCE
+> Task :core-auth:testDebugUnitTest NO-SOURCE
+> Task :core-config:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-config:generateDebugUnitTestStubRFile
+> Task :forest-game:copyDebugJniLibsProjectOnly
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libcocos.so.
+
+> Task :core-config:javaPreCompileDebugUnitTest
+> Task :core-network:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-network:generateDebugUnitTestStubRFile
+> Task :core-config:compileDebugUnitTestKotlin
+> Task :core-config:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-config:processDebugUnitTestJavaRes
+> Task :core-assets:compileDebugUnitTestKotlin
+> Task :core-network:compileDebugUnitTestKotlin
+> Task :core-config:testDebugUnitTest
+> Task :core-assets:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-assets:processDebugUnitTestJavaRes
+> Task :app:mergeLibDexDebug
+> Task :core-assets:testDebugUnitTest
+> Task :core-network:javaPreCompileDebugUnitTest
+> Task :core-network:processDebugUnitTestJavaRes
+> Task :core-network:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-network:testDebugUnitTest
+> Task :core-ui:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-fun:preDebugUnitTestBuild UP-TO-DATE
+> Task :core-ui:javaPreCompileDebugUnitTest
+> Task :feature-fun:javaPreCompileDebugUnitTest
+> Task :feature-home:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-fun:generateDebugUnitTestStubRFile
+> Task :core-ui:generateDebugUnitTestStubRFile
+> Task :feature-home:generateDebugUnitTestStubRFile
+> Task :feature-home:javaPreCompileDebugUnitTest
+> Task :feature-home:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-home:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-home:testDebugUnitTest NO-SOURCE
+> Task :feature-onboarding:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-onboarding:generateDebugUnitTestStubRFile
+> Task :feature-onboarding:javaPreCompileDebugUnitTest
+> Task :feature-onboarding:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-onboarding:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-onboarding:testDebugUnitTest NO-SOURCE
+> Task :feature-parent:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-parent:generateDebugUnitTestStubRFile
+> Task :feature-parent:javaPreCompileDebugUnitTest
+> Task :feature-parent:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-parent:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-parent:testDebugUnitTest NO-SOURCE
+> Task :feature-plan:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-plan:generateDebugUnitTestStubRFile
+> Task :feature-plan:javaPreCompileDebugUnitTest
+> Task :feature-plan:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-plan:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-plan:testDebugUnitTest NO-SOURCE
+> Task :feature-practice:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-practice:generateDebugUnitTestStubRFile
+> Task :feature-practice:javaPreCompileDebugUnitTest
+> Task :feature-practice:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-practice:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-practice:testDebugUnitTest NO-SOURCE
+> Task :feature-settings:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-settings:generateDebugUnitTestStubRFile
+> Task :feature-settings:javaPreCompileDebugUnitTest
+> Task :feature-settings:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-settings:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-settings:testDebugUnitTest NO-SOURCE
+> Task :feature-sprites:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-sprites:generateDebugUnitTestStubRFile
+> Task :feature-sprites:javaPreCompileDebugUnitTest
+> Task :feature-sprites:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-sprites:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-sprites:testDebugUnitTest NO-SOURCE
+> Task :feature-streak:preDebugUnitTestBuild UP-TO-DATE
+> Task :feature-streak:generateDebugUnitTestStubRFile
+> Task :feature-streak:javaPreCompileDebugUnitTest
+> Task :feature-streak:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :feature-streak:processDebugUnitTestJavaRes NO-SOURCE
+> Task :feature-streak:testDebugUnitTest NO-SOURCE
+> Task :forest-game:preDebugUnitTestBuild UP-TO-DATE
+> Task :forest-game:generateDebugUnitTestStubRFile
+> Task :forest-game:compileDebugUnitTestKotlin NO-SOURCE
+> Task :forest-game:javaPreCompileDebugUnitTest
+> Task :forest-game:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :forest-game:processDebugUnitTestJavaRes NO-SOURCE
+> Task :forest-game:testDebugUnitTest NO-SOURCE
+> Task :feature-fun:compileDebugUnitTestKotlin
+> Task :feature-fun:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-ui:compileDebugUnitTestKotlin
+> Task :feature-fun:processDebugUnitTestJavaRes
+> Task :core-ui:compileDebugUnitTestJavaWithJavac NO-SOURCE
+> Task :core-ui:processDebugUnitTestJavaRes
+> Task :core-ui:testDebugUnitTest
+> Task :feature-fun:testDebugUnitTest
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+
+[Incubating] Problems report is available at: file://$HOME/.codex/worktrees/f06-android-native/xueba-android/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 27s
+359 actionable tasks: 356 executed, 3 up-to-date

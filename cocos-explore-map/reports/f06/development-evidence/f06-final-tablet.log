@@ -1,0 +1,9 @@
+{"apk_bytes": 143125529, "screen": [1600, 1200], "first_frame_observed_seconds": 6.134}
+Traceback (most recent call last):
+  File "$HOME/.codex/worktrees/f06-android-native/xueba-android/tools/f06_device_check.py", line 183, in <module>
+    verify(parser.parse_args())
+  File "$HOME/.codex/worktrees/f06-android-native/xueba-android/tools/f06_device_check.py", line 160, in verify
+    wait_for('native P28 overlay', lambda: device.button(package, '答对宝箱里的题目可以拿到道具'))
+  File "$HOME/.codex/worktrees/f06-android-native/xueba-android/tools/f06_device_check.py", line 65, in wait_for
+    raise RuntimeError(f'F06 timed out waiting for {label}')
+RuntimeError: F06 timed out waiting for native P28 overlay

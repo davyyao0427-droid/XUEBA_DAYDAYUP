@@ -1,0 +1,190 @@
+
+> Configure project :libcocos
+WARNING: The option setting 'android.overridePathCheck=true' is experimental.
+The current default is 'false'.
+
+> Configure project :XuebaForest
+WARNING: DSL element 'isRenderscriptDebuggable' is obsolete and should be removed.
+It will be removed in version 9.0 of the Android Gradle plugin.
+WARNING: DSL element 'isRenderscriptDebuggable' is obsolete and should be removed.
+It will be removed in version 9.0 of the Android Gradle plugin.
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. Please use android.ndkVersion or android.ndkPath in build.gradle to specify the NDK to use. https://developer.android.com/r/studio-ui/ndk-dir
+
+> Task :XuebaForest:preBuild UP-TO-DATE
+> Task :XuebaForest:preDebugBuild UP-TO-DATE
+> Task :XuebaForest:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :libcocos:preBuild UP-TO-DATE
+> Task :libcocos:preDebugBuild UP-TO-DATE
+> Task :libcocos:generateDebugBuildConfig UP-TO-DATE
+> Task :libcocos:generateDebugResValues UP-TO-DATE
+> Task :libcocos:generateDebugResources UP-TO-DATE
+> Task :libcocos:packageDebugResources UP-TO-DATE
+> Task :libcocos:parseDebugLocalResources UP-TO-DATE
+> Task :libcocos:generateDebugRFile UP-TO-DATE
+> Task :libcocos:javaPreCompileDebug UP-TO-DATE
+> Task :libcocos:compileDebugJavaWithJavac UP-TO-DATE
+> Task :libcocos:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :libservice:preBuild UP-TO-DATE
+> Task :libservice:preDebugBuild UP-TO-DATE
+> Task :libservice:generateDebugResValues UP-TO-DATE
+> Task :libservice:generateDebugResources UP-TO-DATE
+> Task :libservice:packageDebugResources UP-TO-DATE
+> Task :libservice:parseDebugLocalResources UP-TO-DATE
+> Task :libservice:generateDebugRFile UP-TO-DATE
+> Task :libservice:javaPreCompileDebug UP-TO-DATE
+> Task :libservice:compileDebugJavaWithJavac UP-TO-DATE
+> Task :libservice:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :XuebaForest:javaPreCompileDebug UP-TO-DATE
+> Task :libcocos:compileDebugLibraryResources UP-TO-DATE
+> Task :libservice:compileDebugLibraryResources UP-TO-DATE
+> Task :libcocos:writeDebugAarMetadata UP-TO-DATE
+> Task :libservice:writeDebugAarMetadata UP-TO-DATE
+> Task :XuebaForest:checkDebugAarMetadata UP-TO-DATE
+> Task :XuebaForest:generateDebugResValues UP-TO-DATE
+> Task :XuebaForest:mapDebugSourceSetPaths UP-TO-DATE
+> Task :XuebaForest:generateDebugResources UP-TO-DATE
+> Task :XuebaForest:mergeDebugResources UP-TO-DATE
+> Task :XuebaForest:packageDebugResources UP-TO-DATE
+> Task :XuebaForest:parseDebugLocalResources UP-TO-DATE
+> Task :XuebaForest:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :libcocos:extractDeepLinksDebug UP-TO-DATE
+> Task :libcocos:processDebugManifest UP-TO-DATE
+> Task :libservice:extractDeepLinksDebug UP-TO-DATE
+> Task :libservice:processDebugManifest UP-TO-DATE
+> Task :XuebaForest:extractDeepLinksDebug UP-TO-DATE
+> Task :XuebaForest:processDebugMainManifest UP-TO-DATE
+> Task :XuebaForest:processDebugManifest UP-TO-DATE
+> Task :XuebaForest:processDebugManifestForPackage UP-TO-DATE
+> Task :XuebaForest:processDebugResources UP-TO-DATE
+> Task :XuebaForest:compileDebugJavaWithJavac UP-TO-DATE
+> Task :libcocos:mergeDebugShaders UP-TO-DATE
+> Task :libcocos:compileDebugShaders NO-SOURCE
+> Task :libcocos:generateDebugAssets UP-TO-DATE
+> Task :libcocos:mergeDebugAssets UP-TO-DATE
+> Task :libservice:mergeDebugShaders UP-TO-DATE
+> Task :libservice:compileDebugShaders NO-SOURCE
+> Task :libservice:generateDebugAssets UP-TO-DATE
+> Task :libservice:mergeDebugAssets UP-TO-DATE
+> Task :XuebaForest:mergeDebugShaders UP-TO-DATE
+> Task :XuebaForest:compileDebugShaders NO-SOURCE
+> Task :XuebaForest:generateDebugAssets UP-TO-DATE
+> Task :XuebaForest:mergeDebugAssets
+> Task :libcocos:processDebugJavaRes NO-SOURCE
+> Task :libservice:processDebugJavaRes NO-SOURCE
+> Task :XuebaForest:processDebugJavaRes NO-SOURCE
+> Task :XuebaForest:mergeDebugJavaResource UP-TO-DATE
+> Task :XuebaForest:checkDebugDuplicateClasses UP-TO-DATE
+> Task :XuebaForest:desugarDebugFileDependencies UP-TO-DATE
+> Task :XuebaForest:mergeExtDexDebug UP-TO-DATE
+> Task :libservice:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :libcocos:bundleLibRuntimeToDirDebug UP-TO-DATE
+> Task :XuebaForest:dexBuilderDebug UP-TO-DATE
+> Task :XuebaForest:mergeProjectDexDebug UP-TO-DATE
+> Task :libcocos:mergeDebugJniLibFolders UP-TO-DATE
+> Task :libcocos:mergeDebugNativeLibs NO-SOURCE
+> Task :XuebaForest:mergeLibDexDebug UP-TO-DATE
+> Task :libcocos:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :libservice:mergeDebugJniLibFolders UP-TO-DATE
+> Task :libservice:mergeDebugNativeLibs NO-SOURCE
+> Task :libservice:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :XuebaForest:compressDebugAssets
+
+> Task :XuebaForest:configureCMakeDebug[arm64-v8a]
+C/C++: -- platform: Android
+C/C++: -- Ignore NO_WERROR
+C/C++: -- OPTION BUILTIN_COCOS_X_PATH:	
+C/C++: -- OPTION USE_BUILTIN_EXTERNAL:	OFF
+C/C++: -- OPTION USE_MODULES:	OFF
+C/C++: -- OPTION CC_USE_METAL:	
+C/C++: -- OPTION CC_USE_GLES3:	ON
+C/C++: -- OPTION CC_USE_GLES2:	OFF
+C/C++: -- OPTION CC_USE_VULKAN:	OFF
+C/C++: -- OPTION CC_DEBUG_FORCE:	OFF
+C/C++: -- OPTION USE_SE_V8:	ON
+C/C++: -- OPTION USE_SE_JSVM:	OFF
+C/C++: -- OPTION USE_V8_DEBUGGER:	ON
+C/C++: -- OPTION USE_V8_DEBUGGER_FORCE:	OFF
+C/C++: -- OPTION USE_SE_SM:	OFF
+C/C++: -- OPTION USE_SOCKET:	ON
+C/C++: -- OPTION USE_AUDIO:	ON
+C/C++: -- OPTION USE_EDIT_BOX:	ON
+C/C++: -- OPTION USE_VIDEO:	ON
+C/C++: -- OPTION USE_WEBVIEW:	ON
+C/C++: -- OPTION USE_MIDDLEWARE:	ON
+C/C++: -- OPTION USE_DRAGONBONES:	ON
+C/C++: -- OPTION USE_SPINE:	ON
+C/C++: -- OPTION USE_SPINE_3_8:	ON
+C/C++: -- OPTION USE_SPINE_4_2:	OFF
+C/C++: -- OPTION USE_WEBSOCKET_SERVER:	OFF
+C/C++: -- OPTION USE_PHYSICS_PHYSX:	OFF
+C/C++: -- OPTION USE_JOB_SYSTEM_TBB:	OFF
+C/C++: -- OPTION USE_JOB_SYSTEM_TASKFLOW:	OFF
+C/C++: -- OPTION USE_XR:	OFF
+C/C++: -- OPTION USE_SERVER_MODE:	OFF
+C/C++: -- OPTION USE_AR_MODULE:	OFF
+C/C++: -- OPTION USE_AR_AUTO:	OFF
+C/C++: -- OPTION USE_AR_CORE:	OFF
+C/C++: -- OPTION USE_AR_ENGINE:	OFF
+C/C++: -- OPTION USE_CCACHE:	OFF
+C/C++: -- OPTION CCACHE_EXECUTABLE:	CCACHE_EXECUTABLE-NOTFOUND
+C/C++: -- OPTION NODE_EXECUTABLE:	<home>/.local/bin/node
+C/C++: -- OPTION NET_MODE:	0
+C/C++: -- OPTION USE_REMOTE_LOG:	OFF
+C/C++: -- OPTION USE_BOX2D_JSB:	OFF
+C/C++: -- platform path: 
+C/C++: -- Try generating <workspace>/cocos-explore-map/native/engine/android/Pre-AutoLoadPlulgins.cmake
+C/C++: --  execute <home>/.local/bin/node plugin_parser.js
+C/C++: [searching plugins] directory <workspace>/cocos-explore-map/extensions does not exist
+C/C++: [searching plugins] no plugins found!
+C/C++: -- Searching hook files Pre*.cmake or *Pre.cmake in <workspace>/cocos-explore-map/native/engine/android
+C/C++: -- No plugins are loaded!
+C/C++: -- Searching hook files Post*.cmake or *Post.cmake in <workspace>/cocos-explore-map/native/engine/android
+C/C++: -- Configuring done
+C/C++: -- Generating done
+C/C++: -- Build files have been written to: <workspace>/cocos-explore-map/build/android/proj/build/Debug/4i76j532/arm64-v8a
+
+> Task :XuebaForest:buildCMakeDebug[arm64-v8a][cocos]
+C/C++: ninja: Entering directory `<workspace>/cocos-explore-map/build/android/proj/build/Debug/4i76j532/arm64-v8a'
+C/C++: ninja: no work to do.
+
+> Task :XuebaForest:mergeDebugJniLibFolders UP-TO-DATE
+> Task :XuebaForest:mergeDebugNativeLibs UP-TO-DATE
+> Task :XuebaForest:stripDebugDebugSymbols UP-TO-DATE
+> Task :XuebaForest:validateSigningDebug UP-TO-DATE
+> Task :XuebaForest:writeDebugAppMetadata UP-TO-DATE
+> Task :XuebaForest:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :XuebaForest:packageDebug
+> Task :XuebaForest:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :XuebaForest:assembleDebug
+
+[Incubating] Problems report is available at: file://<home>/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/build/android/proj/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 4s
+70 actionable tasks: 5 executed, 65 up-to-date
