@@ -1,0 +1,13 @@
+{
+  "platform": "web-desktop",
+  "name": "explore-server",
+  "outputName": "explore-server",
+  "buildPath": "project://build",
+  "debug": false,
+  "flags": {
+    "SUPPORT_JIT": false
+  },
+  "polyfills": {
+    "asyncFunctions": false
+  }
+}

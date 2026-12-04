@@ -1,0 +1,982 @@
+{
+  "cards": [
+    {
+      "no": 129,
+      "name": "金角甲",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "金属利刃",
+      "introduction": "尖锐刃面在近处迅速闪动，交错金属锋光伴着短促清鸣掠出。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 130,
+      "name": "齿轮蛙",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "转转齿轮",
+      "introduction": "相邻齿轮咬合着飞快转动，金属齿尖闪出有节奏的细亮光点。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 132,
+      "name": "铁甲熊",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "钢铁猛击",
+      "introduction": "钢铁重臂蓄力后猛砸而下，坚硬岩台在沉重轰鸣中震出深坑。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 133,
+      "name": "日冕雷昂",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "太阳之牙",
+      "introduction": "尖牙映出太阳般的金亮光泽，咬合时迸开短促而炽热的火星。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 136,
+      "name": "岩芽龟",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "岩石打磨",
+      "introduction": "细细磨去岩石表面的粗糙棱角，露出的光滑石面渐渐映亮天色。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 137,
+      "name": "晶鼻掘仔",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "挖掘攻击",
+      "introduction": "从地底猛然掘出，翻卷的泥块随着向前一扑轰然飞散。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 138,
+      "name": "榧拳猴",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "刺拳",
+      "introduction": "肩头一送打出笔直短拳，尖锐拳风刺穿近处悬浮薄雾。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 139,
+      "name": "浮孔烟螺",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "烟幕",
+      "introduction": "一股浓烟从近处冒起，迅速展开的灰幕遮住晃动身形。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 141,
+      "name": "空砾仔",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "落石",
+      "introduction": "几块岩石从高处接连落下，砸在地面溅起短促灰尘。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 143,
+      "name": "陶墩力仔",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "握拳拳",
+      "introduction": "努力攥紧小小拳头向前挥出，脚边腾起一小簇尘土。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 144,
+      "name": "页甲古仔",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "化石搜寻",
+      "introduction": "俯身细看散落石块，在一片尘土中挑出带着骨纹的碎片。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 147,
+      "name": "层页石鳗",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "岩石撞击",
+      "introduction": "坚硬岩块正面撞向阻碍，清脆裂响在两侧飞出的碎屑间回荡。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 148,
+      "name": "岩甲兽",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "岩石坠落",
+      "introduction": "悬空岩石失去支撑向下掉落，沉重石影在地面投下越来越大的暗斑。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 150,
+      "name": "晶脊掘岭兽",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "重晶石牢笼",
+      "introduction": "厚重晶柱从四周缓缓升起，交错晶面围出冷亮而紧密的笼影。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 151,
+      "name": "榧甲拳猿",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "冲击重拳",
+      "introduction": "拳锋压缩空气猛然贯出，轰响中掀起一圈乳白气浪。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 152,
+      "name": "白刺獾",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "尖刺射击",
+      "introduction": "瞄准前方抖出细长尖刺，笔直寒光接连钉向远处树干。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 153,
+      "name": "空环岩卫",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "岩盘震撼",
+      "introduction": "巨力撞上平整岩盘，深厚震动沿石层传向远处山脚。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 154,
+      "name": "竹掌回风卫",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "三旋击",
+      "introduction": "连续旋身挥出三道弧光，扬起尘沙绕着落脚处盘旋。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 155,
+      "name": "竹跷跃卫",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "跳跃压制",
+      "introduction": "高高跃到上方后沉身压落，张开的影子迅速盖住脚下空地。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 156,
+      "name": "赤砂裂岭兽",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "岩盘压制",
+      "introduction": "厚重岩盘缓缓向下压落，盘缘气流把脚边灰尘挤成平平一圈。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 157,
+      "name": "陶环举兽",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "强力金勾臂",
+      "introduction": "弯起手臂横扫前方，厚重气浪紧贴臂弯轰然涌出。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 158,
+      "name": "吕布狐",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "大地劈裂",
+      "introduction": "沉重力道沿地面猛然劈入，深长裂口将远处岩坡分成两半。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 159,
+      "name": "岩帆古翼",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "化石坠落",
+      "introduction": "高处的古老化石骤然坠下，裹着灰尘在岩面砸出浑厚回声。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 160,
+      "name": "张啸熊",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "大声咆哮",
+      "introduction": "昂首发出震耳咆哮，宽阔声波推得近处树冠齐齐向后摇摆。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 161,
+      "name": "空岳镇环",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "大地轰鸣",
+      "introduction": "地底传出持续雄浑的巨响，脚边砂砾随着低音整齐跳动。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 162,
+      "name": "赵翼龙",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "破坏者重拳",
+      "introduction": "沉重拳头带着破风声落下，地面碎石像浪花般溅起。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 165,
+      "name": "窑岳卫士",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "大地压制",
+      "introduction": "大地仿佛随着步伐沉沉压近，厚重土浪将空地上的尘雾挤平。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 166,
+      "name": "寰界·礴衡",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "大地神力",
+      "introduction": "古老金光从大地纹理中升起，庄严力量将周围山石缓缓托住。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 167,
+      "name": "玄德灵猿",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "王者之刃",
+      "introduction": "抬起锋刃端然向前，威严刀光伴着低鸣划出宽阔弧线。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 168,
+      "name": "霆心·无相",
+      "rarity": "R",
+      "attribute": "土",
+      "skillName": "波导冲天",
+      "introduction": "汇聚的蓝白波纹直冲天空，修长光柱拨开头顶旋转薄云。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 170,
+      "name": "旋木电陀",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "回转充能",
+      "introduction": "旋转身体引来周围微光，明亮光带随着转动逐层贴近身侧。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 171,
+      "name": "铜耳电鼯",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "充电光束",
+      "introduction": "先让电芒在身前聚集，再将它收成笔直耀眼的长束。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 172,
+      "name": "闪圆啵",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "电火花攻击",
+      "introduction": "身形前探喷出成片电火，噼啪火星沿着空气疾速弹跳。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 173,
+      "name": "游针磁灵",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "电磁声呐",
+      "introduction": "柔细电波向远处铺开，折回的亮纹勾出雾中障碍的轮廓。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 174,
+      "name": "电纹猫",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "蹭蹭发电",
+      "introduction": "轻轻摩擦身体两侧，细小金色电火在接触处逐渐跳动起来。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 175,
+      "name": "雷霜狼",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "雷电之尾",
+      "introduction": "尾尖先亮起一束金电，猛烈甩尾时分叉雷弧跟着横扫半空。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 176,
+      "name": "云匣·智嵌",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "超频电光",
+      "introduction": "电流急促闪动连成亮带，金白细弧沿身体轮廓高速穿梭。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 177,
+      "name": "雷云狐",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "落雷风暴",
+      "introduction": "厚重雷云翻涌着压近，接连落下的闪电把原野照得雪亮。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 178,
+      "name": "雷岩龟",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "电磁岩石炮",
+      "introduction": "被电光包裹的岩块骤然射出，沉重轨迹拖着明亮尾弧。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 180,
+      "name": "雷铠兽",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "极雷轰",
+      "introduction": "极亮雷柱猛然贯穿云底，轰鸣声与地面腾起的电浪一同扩散。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 181,
+      "name": "星驰·梦电龙",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "星耀雷鸣",
+      "introduction": "星辉汇成轰鸣雷柱，夜空中接连闪出明亮的枝状裂纹。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 182,
+      "name": "闪电喵",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "雷霆喵啸",
+      "introduction": "粉色雷光在爪尖跃动，软萌的喵鸣响彻云霄。谁说雷霆只能威严，甜蜜也能闪耀天际。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 183,
+      "name": "雷冠龙",
+      "rarity": "R",
+      "attribute": "雷",
+      "skillName": "雷电风暴",
+      "introduction": "狂风搅起厚重雷云，纵横电弧在翻滚雨幕里接连照亮天空。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 185,
+      "name": "帆鳍灵",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "水流传递",
+      "introduction": "托起一段弯曲水流送向身旁，晶亮水珠在交接处一颗颗跳起。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 186,
+      "name": "泡冠灵",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "泡沫投射",
+      "introduction": "抬手托出一团泡沫抛向高处，轻盈泡群沿弧线慢慢落下。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 187,
+      "name": "浪纹獭",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "水枪",
+      "introduction": "一股清水笔直喷向前方，细密水珠在落点溅成亮色圆花。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 188,
+      "name": "澄尾绒兽",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "蓄水",
+      "introduction": "缓缓吸入周围清水，透明水纹朝中央汇成越来越深的水团。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 189,
+      "name": "澄泡蝌仔",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "泡沫吸取",
+      "introduction": "小泡泡缓缓围拢细碎亮点，合成稍大的水泡后悠悠回到身旁。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 190,
+      "name": "澄泡鸣蛙（幼体）",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "泡沫",
+      "introduction": "轻轻吐出一串透明泡泡，圆润泡面映着天光缓缓向上漂浮。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 191,
+      "name": "礁盘小蟹",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "蟹钳锤",
+      "introduction": "沉重钳部如锤般高高落下，岩面在脆响中跳起零星石片。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 192,
+      "name": "绫扇小贝",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "贝壳攻击",
+      "introduction": "侧转身体挥动坚硬贝壳，沉重壳缘扫出一片扇形水雾。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 193,
+      "name": "苇织蓑鸭",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "羽毛舞",
+      "introduction": "轻抖羽毛旋身起舞，柔软白羽沿着舒缓舞步纷纷扬扬。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 194,
+      "name": "蒲枕憨獭",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "打水漂",
+      "introduction": "扁平石片贴着水面飞跳，连续溅起一串明亮水花。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 196,
+      "name": "雪绒狐",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "冰砾",
+      "introduction": "抖出数枚细小冰砾，棱角晶光在半空跳成零星亮点。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 197,
+      "name": "雾盏鸭",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "汲水",
+      "introduction": "俯身从清浅水边汲取泉水，透明水线随着抬起动作缓缓垂落。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 199,
+      "name": "光斑獭",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "冲浪回转",
+      "introduction": "沿着浪峰滑出优美圆弧，回身时带起一面扇形水幕。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 200,
+      "name": "冰尾狐",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "冰霜子弹",
+      "introduction": "小巧冰晶被压成锐亮弹丸，接连穿过半空飘落的雪幕。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 202,
+      "name": "冰棘狸",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "冰柱环",
+      "introduction": "一圈冰柱从脚边依次生长，透明尖锋围成耀眼寒环。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 203,
+      "name": "冰轮蟹",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "冰块回转",
+      "introduction": "数块透明冰体绕身回转，彼此擦过时折出明亮冷光。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 204,
+      "name": "卷阶海螺",
+      "rarity": "R",
+      "attribute": "水",
+      "skillName": "螺旋喷射",
+      "introduction": "喷出的水气不断自转，细密浪纹沿长柱盘成一道道旋带。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 205,
+      "name": "旋潮耳兽",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "水流环",
+      "introduction": "透明水带围成缓转圆环，点点水珠沿环边轻轻上下浮动。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 208,
+      "name": "潮轮龟",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "潮旋",
+      "introduction": "近岸潮水绕成紧密圆旋，细小白浪顺着弯曲水线不断前移。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 209,
+      "name": "澄泡鸣蛙（成长体）",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "泡沫射击",
+      "introduction": "瞄准前方弹出一颗透明水泡，轻亮球影直直飞过叶间缝隙。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 210,
+      "name": "澄涛盾蛙",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "水流冲击",
+      "introduction": "强劲水流正面奔来，透明浪头撞出宽阔飞扬的白色水花。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 211,
+      "name": "芦栖獭",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "水之俯冲",
+      "introduction": "裹着清澈水幕从高处俯冲，斜斜水线在落地时扬成银浪。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 212,
+      "name": "芦沼蛙",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "泥巴射击",
+      "introduction": "一团泥巴沿笔直轨迹射出，撞上石面后铺成湿亮的圆形泥斑。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 214,
+      "name": "雪晶兔",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "冰雪劈裂",
+      "introduction": "利落挥击劈开厚厚积雪，冰层随之裂出一道明亮长缝。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 215,
+      "name": "霜眼灵",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "冰霜屏障",
+      "introduction": "透明霜纹在身前迅速交织，展开一层弯曲而坚实的冰幕。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 218,
+      "name": "冰核狼",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "原始冰冻",
+      "introduction": "古老寒气从地层深处升起，粗粝岩面凝上厚厚苍蓝冰壳。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 219,
+      "name": "冻原兽",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "冰霜重压",
+      "introduction": "凝满冰霜的沉重身影压落，脚下寒气伴着闷响向外奔流。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 220,
+      "name": "幻沫·梦汐",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "奇幻浪涌",
+      "introduction": "梦幻般的浅彩波浪层层涌来，透明浪尖映出不属于水面的星光。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 221,
+      "name": "月澜灵",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "月面水爆",
+      "introduction": "映着满月的水面猛然炸开，圆形水墙把碎银月色扬向高空。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 222,
+      "name": "海冠灵",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "漩涡之尾",
+      "introduction": "尾巴在水中有力地绕圈，扇动水流卷出越来越深的蓝色旋涡。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 223,
+      "name": "澄泡鸣蛙（完全体）",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "水流风暴",
+      "introduction": "狂涌水流被大风卷高，旋转水柱带着飞溅白沫席卷空地。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 224,
+      "name": "礁盾横行将",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "破坏潮漩",
+      "introduction": "汹涌潮头向中心倒卷，白色浪脊拧成轰鸣的巨大旋涡。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 225,
+      "name": "藻帆海爵",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "漩涡波浪",
+      "introduction": "起伏波浪沿中心旋转，层叠浪脊像盘绕绸带一样向内收紧。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 227,
+      "name": "霜甲龙",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "暴雪利刃",
+      "introduction": "冰冷风雪凝成锋利薄刃，贴着低空划出一条银白切线。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 229,
+      "name": "霜裙舞鳐",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "暴雪回旋曲",
+      "introduction": "风雪随着高低旋律回环，飞旋雪花在空中画出起伏圆舞。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 230,
+      "name": "寂海·溟歌",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "深海漩涡",
+      "introduction": "深海暗处水流缓缓收紧，巨大的蓝黑旋眼卷着细沙不断下沉。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 231,
+      "name": "渊噬·溟瞳",
+      "rarity": "SR",
+      "attribute": "水",
+      "skillName": "深渊光流",
+      "introduction": "细长幽光从深渊底部上涌，汇成光河照出遥远石壁的轮廓。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 233,
+      "name": "云绒兔",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "柔和音色",
+      "introduction": "清润音色从轻启的口中流出，温柔旋律慢慢融进傍晚微风。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 234,
+      "name": "回声帆蝠",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "回声",
+      "introduction": "清亮声音碰上远处岩壁，又沿着空旷谷道一层层传回来。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 235,
+      "name": "沙笛雀",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "鸟笛",
+      "introduction": "小小喙尖吹出清脆音符，林间枝叶伴着悠长笛声轻摇。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 237,
+      "name": "绒蒲眠兽",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "睡眠波动",
+      "introduction": "闭目放出悠缓波纹，淡紫光圈如呼吸般一层层远去。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 238,
+      "name": "绒袋暖暖",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "分赠",
+      "introduction": "将珍藏的小物轻轻分开，逐一递到围拢过来的伙伴面前。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 239,
+      "name": "翠羽雀",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "锐利之羽",
+      "introduction": "挺直羽片迎风甩出，锋锐羽缘拖着薄薄银线掠向远处。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 241,
+      "name": "风签雀",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "吹飞",
+      "introduction": "猛然鼓动强风向前推出，轻小身影被托起飞向半空。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 242,
+      "name": "三扇疾羽",
+      "rarity": "SR",
+      "attribute": "一般",
+      "skillName": "旋转折返",
+      "introduction": "转身绕出一段弧路再迅速回返，交叠脚印围住地上落叶。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 243,
+      "name": "回声巡蝠",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "魔法回声",
+      "introduction": "轻柔歌声在山谷回荡，折返的音波带来若隐若现的彩虹。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 245,
+      "name": "绫帆长蛇",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "滑翔",
+      "introduction": "舒展姿态借风缓缓滑行，轻盈影子平稳掠过山谷与树梢。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 246,
+      "name": "铃腔咏兽",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "歌声",
+      "introduction": "清澈歌声轻轻越过水面，悠长尾音在远处岩壁间回旋。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 247,
+      "name": "长风鸢使",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "利刃之风",
+      "introduction": "锐利风刃在空中骤然成形，贴着树梢一路切开浓密雾气。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 248,
+      "name": "曦扇鹤",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "太阳之风",
+      "introduction": "暖金气流拂过辽阔草地，像阳光织成的轻风缓缓推向远山。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 249,
+      "name": "金羽鹫",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "风暴俯冲",
+      "introduction": "巨大的身影穿过风暴俯冲，层叠云浪在两侧轰然分开。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 251,
+      "name": "风翎·穹歌",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "旋律回声",
+      "introduction": "悠扬旋律撞上远处山壁，柔和回声一层接一层缓缓归来。",
+      "state": "unseen",
+      "pityMisses": 0
+    },
+    {
+      "no": 252,
+      "name": "黄鹰弩",
+      "rarity": "SSR",
+      "attribute": "一般",
+      "skillName": "尖锐飞羽",
+      "introduction": "坚挺飞羽像细刃般接连掠出，羽尖在晨光中切出清楚短弧。",
+      "state": "unseen",
+      "pityMisses": 0
+    }
+  ],
+  "owned": 0,
+  "total": 96,
+  "capture": {
+    "base": {
+      "R": 0.45,
+      "SR": 0.3,
+      "SSR": 0.15
+    },
+    "ballMultiplier": {
+      "normal": 1,
+      "advanced": 1.5,
+      "master": 2.5
+    },
+    "minProbability": 0.05,
+    "maxProbability": 0.95,
+    "pityMisses": 10,
+    "pityRule": "同一用户对同一卡种连续 10 次未中，下一次必中，命中后该卡种的计数清零。"
+  }
+}

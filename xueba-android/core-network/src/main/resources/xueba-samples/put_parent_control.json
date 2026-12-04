@@ -1,0 +1,15 @@
+{
+  "learningMode": "custom",
+  "funDailyMinutes": 15,
+  "allowedWindow": {
+    "start": "16:00",
+    "end": "18:00"
+  },
+  "studyBeforePlay": true,
+  "separateWeekend": true,
+  "weekend": {
+    "funDailyMinutes": 30,
+    "studyBeforePlay": false
+  },
+  "appDailyMinutes": 60
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ui_loading">加载中</string>
+    <string name="ui_offline">网络不太好</string>
+    <string name="ui_retry">重试</string>
+    <string name="ui_empty">这里还什么都没有</string>
+    <string name="ui_request_id">请求编号 %1$s</string>
+    <string name="ui_checkmark">✓</string>
+    <string name="ui_close">关闭</string>
+    <string name="ui_close_symbol">×</string>
+    <string name="ui_parent_title">请家长操作</string>
+    <string name="ui_parent_instruction">请依次点击：%1$s、%2$s、%3$s</string>
+    <string name="ui_parent_wrong">顺序有误，请重新点击</string>
+    <string name="ui_parent_wait">请 30 秒后再试　00:%1$02d</string>
+    <string name="ui_digit">%1$d</string>
+    <string-array name="ui_chinese_digits">
+        <item>一</item><item>二</item><item>三</item><item>四</item><item>五</item>
+        <item>六</item><item>七</item><item>八</item><item>九</item>
+    </string-array>
+</resources>

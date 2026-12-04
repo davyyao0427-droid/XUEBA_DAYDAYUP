@@ -1,0 +1,28 @@
+{
+  "runId": "cc000000000000000000000000000001",
+  "levelMultiplier": 1.08,
+  "rulesVersion": 1,
+  "encounters": [
+    {
+      "slot": 0,
+      "kind": "cage",
+      "cardNo": 132,
+      "rarity": "R",
+      "guaranteed": true
+    },
+    {
+      "slot": 1,
+      "kind": "cage",
+      "cardNo": 130,
+      "rarity": "R",
+      "guaranteed": false
+    },
+    {
+      "slot": 2,
+      "kind": "guard",
+      "cardNo": 205,
+      "rarity": "SR",
+      "guaranteed": false
+    }
+  ]
+}

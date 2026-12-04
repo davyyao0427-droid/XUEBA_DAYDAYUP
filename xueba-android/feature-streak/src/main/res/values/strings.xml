@@ -1,0 +1,15 @@
+<resources>
+    <string name="streak_consecutive">连续学习 %1$d 天</string>
+    <string name="streak_week_day">%1$s，%2$s</string>
+    <string name="streak_checked">已打卡</string>
+    <string name="streak_unchecked">未打卡</string>
+    <string name="streak_great">太棒了</string>
+    <string name="streak_milestone">累计学习 %1$d 天奖励</string>
+    <string name="streak_advanced_balls">高级球 ×%1$d</string>
+    <string name="streak_master_balls">大师球 ×%1$d</string>
+    <string name="streak_sprite">精灵 #%1$d</string>
+    <string name="streak_accept">收下</string>
+    <string-array name="streak_week_labels">
+        <item>一</item><item>二</item><item>三</item><item>四</item><item>五</item><item>六</item><item>日</item>
+    </string-array>
+</resources>

@@ -1,0 +1,17 @@
+// Included by the two libraries that own generated resources.
+def isTheme = project.name == 'core-ui'
+def mode = isTheme ? 'theme' : 'assets'
+def outputDirectory = layout.buildDirectory.dir('generated/design/res')
+def scriptFile = rootProject.file('tools/design_resources.py')
+def generateDesign = tasks.register('generateDesignResources', Exec) {
+    inputs.file(scriptFile)
+    if (isTheme) {
+        inputs.file(new File(rootProject.designDirectory, 'tokens.json'))
+    } else {
+        inputs.dir(new File(rootProject.designDirectory, 'assets'))
+    }
+    outputs.dir(outputDirectory)
+    commandLine 'python3', '-I', scriptFile.absolutePath, mode, rootProject.designDirectory.absolutePath, outputDirectory.get().asFile.absolutePath
+}
+android.sourceSets.main.res.srcDir(outputDirectory)
+tasks.named('preBuild').configure { dependsOn(generateDesign) }

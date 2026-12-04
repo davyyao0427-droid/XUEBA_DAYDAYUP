@@ -1,0 +1,20 @@
+#!/bin/sh
+# Use the Gradle 8.13 distribution already installed by a wrapper where available.
+set -eu
+cd "$(dirname "$0")/.."
+if [ -z "${JAVA_HOME:-}" ] && [ -x /usr/libexec/java_home ]; then
+    JAVA_HOME=$(/usr/libexec/java_home -v 17 2>/dev/null || true)
+    if [ -z "$JAVA_HOME" ]; then
+        for installation in "$HOME"/Library/Android/tools-downloads/jdk-17*/Contents/Home; do
+            if [ -x "$installation/bin/java" ]; then JAVA_HOME=$installation; break; fi
+        done
+    fi
+    export JAVA_HOME
+fi
+if [ -z "${ANDROID_HOME:-}" ] && [ -d "$HOME/Library/Android/sdk" ]; then
+    export ANDROID_HOME="$HOME/Library/Android/sdk"
+fi
+for distribution in "${GRADLE_USER_HOME:-$HOME/.gradle}"/wrapper/dists/gradle-8.13-bin/*/gradle-8.13/bin/gradle; do
+    if [ -x "$distribution" ]; then exec "$distribution" "$@"; fi
+done
+exec ./gradlew "$@"

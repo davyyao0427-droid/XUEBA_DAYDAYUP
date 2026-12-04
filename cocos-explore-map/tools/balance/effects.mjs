@@ -1,0 +1,240 @@
+// Behaviour-specific notes used by the parameter catalogue when a row has no bespoke explanation.
+// Related parameters share notes only when they feed the same calculation or decision.
+const rules = [];
+function rule(pattern, effect, risk, verify) {
+  rules.push({ pattern, effect, risk, verify });
+}
+
+rule(
+  /^ENEMIES\.(baseTarget|targetLinear|targetQuadratic)$/,
+  '决定希望同时存在几只野怪。目标数取「初始数量 + 经过秒数 × 线性项 + 经过分钟数² × 二次项」，最后受常规上限约束。',
+  '提高目标数还需要足够的刷怪预算和合适落点。后期二次项可能让敌群突然变密。',
+  '以相同种子分别在第 1、4、8 分钟查看同场数量和刷怪速度。',
+);
+rule(
+  /^ENEMIES\.(rateBase|rateLinear|ratePower|rateCurve|bankSeconds|bankFloor|spawnRateLimit|allowanceSeconds)$/,
+  '控制补怪预算。每秒收入按基础项、随秒数增长的线性项和随分钟数增长的幂次项相加，余额、出怪频率及目标数量各有上限。',
+  '增加收入可能只会让空位补得更快。囤积额度过高会使清完一波后的下一波集中出现。',
+  '同一时刻清除一批野怪，比较补到原数量所需时间，并观察帧率。',
+);
+rule(
+  /^ENEMIES\.(hpBase|hpBst|hpLinear|hpCurve|hpKnee|toughnessBase|toughnessEarly|toughnessEnd)$/,
+  '影响新生成敌人的最大生命。基础生命由综合能力值换算，再乘随时间增长的生命曲线、难度和阶级倍率。',
+  '早期与后期的影响可能相差很大。高生命叠加高密度后，玩家可能无法及时清场。',
+  '用同一无装备搭档，在开局和后期分别生成同编号敌人，记录其初始血量和击杀时间。',
+);
+rule(
+  /^ENEMIES\.(attackDivisor|specialDivisor|damageBase|damageGrowth)$/,
+  '敌人基础伤害等于固定值加物攻除以物攻除数，再加特攻除以特攻除数；随后乘时间、阶级与招式的伤害倍率。',
+  '调高除数会减少这一部分伤害。不同职业的物攻、特攻不同，影响幅度也不同。',
+  '让同等级近战和远程敌人分别打中无装备训练家，比较单次实际扣血。',
+);
+rule(
+  /^ENEMIES\.(speedBase|speedStatDivisor|speedLimit|speedGrowth|speedCap)$/,
+  '新敌人移动速度先由基础值和速度能力计算并封顶，再乘时间增长、阶级及特殊行为倍率。',
+  '接近训练家奔跑速度后，玩家可能无法在开阔地拉开距离；提高基础速度也可能被速度上限截住。',
+  '在相同时间生成同编号敌人，沿直线奔跑，比较十秒后彼此距离。',
+);
+rule(
+  /^ENEMIES\.(xpDivisor|xpToughness)$/,
+  '击杀经验由综合能力值、韧性修正和阶级倍率共同换算。提高经验除数会减少能力值贡献的经验。',
+  '精英额外倍率会放大差距。同样击杀数下，升级时机和后续技能强度会变化。',
+  '在同一分钟击败同编号的普通和精英敌人并拾取经验，比较升级进度。',
+);
+rule(
+  /^ENEMIES\.(initialCards|bstCost|oldWeight|newWeight|cardPeriod|lastCard|residentInterval|residentIndex|latePoolAt|lateChance|unlockAt|individualGrowth|bstBase|bstSpan)/,
+  '改变可抽取的野怪或其刷出成本。编号和属性先决定能力与解锁档，入选卡片再用权重参与抽取，每次生成要消耗对应预算。',
+  '改变卡池组成也会改变地图上的敌人职业与总密度。同一预算不一定能买到同样数量的高能力敌人。',
+  '用相同种子在开局和后期分别查看已抽卡片、刷出的编号和同场数量。',
+);
+rule(
+  /^ENEMIES\.(alphaAt|hordesAt|elitesAt|totemsAt|summonerAt|randomBetween|earlyHordeEnd|miniUntil|miniRetry)/,
+  '用于安排这类遭遇的触发窗口或重试时机。计划中的事件随关卡计时触发，还要满足落点与敌人容量条件。',
+  '事件靠得太近会叠在同一波；靠后时玩家可能已击败守卫并进入结算。',
+  '从事件前几秒正常推进，对照敌潮、守卫和其他事件是否重叠。直接跳过标记时间可能跳过事件。',
+);
+rule(
+  /^ENEMIES\.(rangedRadius|retreatRadius|strafeRadius|strafeFactor|losStep|losMargin|blockedRetry)/,
+  '用于远程敌人决定逼近、侧移、后撤或寻找可射击的视线。射程内仍需通过障碍检查才能发射。',
+  '距离区间不协调时可能在边界反复切换行为；视线检查太宽松会产生隔障碍命中的观感。',
+  '站在开阔地、树干后方与射程边缘，比较同一远程敌人的移动方向和首次出手。',
+);
+rule(
+  /^ENEMIES\.(support|firstSupport|heal$|shield|specialHeal|specialShield|specialAidWait)/,
+  '影响援护敌人的治疗或护盾。生效还取决于援护间隔、范围、目标数量与护盾上限。',
+  '高频援护可能抵消玩家持续输出，尤其是多名辅助互相保护时。',
+  '让一名辅助和受伤盟友相邻，再加入第二名辅助，分别记录回血、护盾和再次生效的时间。',
+);
+rule(
+  /^ENEMIES\.(rangedCooldown|firstAttack|chargeNext|miniCall\.|miniFirstCall\.|weatherEvery|stormEvery|specialAidWait|waveRetry)/,
+  '控制该动作下次可触发的时间。成对数值给出随机区间，缩短时间会提高触发频率。',
+  '动作可能和上一轮预警、特效或伤害保护时间重叠。',
+  '在同一距离观察连续五轮，分别记录第一次与后续动作的间隔。',
+);
+rule(
+  /^ENEMIES\.(.*Ring|ring)(\.|Min|Max)/,
+  '确定这类敌人相对目标选取生成位置的距离。系统仍需找到可容纳其身体的地形和净空。',
+  '缩小半径可能贴身出怪；放大后在地图边缘可能反复找不到有效落点。',
+  '在地图中心与靠近崖壁时触发同一遭遇，比较实际出现数量和最近距离。',
+);
+rule(
+  /^ENEMIES\.(nearLod|middleLod|lodStep)/,
+  '按到训练家的距离选择敌人更新细节，远处的行为或动画按较低频率刷新。',
+  '较密的更新会增加同屏大量敌人时的帧耗，过于稀疏则可能出现远处移动不连贯。',
+  '在同一批敌人中从远处跑近，检查移动连续性并比较满池帧率。',
+);
+rule(
+  /^ENEMIES\.(noElitesUntil|eliteChance|elitePerMinute|eliteDifficulty|weatherElite)/,
+  '影响普通生成或天气事件中出现精英个体的机会。时间门槛、每分钟增长与局内难度一起决定实际分布。',
+  '精英生命、伤害和经验另有倍率，增加精英比例会同时改变难度与升级速度。',
+  '在相同难度下比较多个时间段的精英占比，并记录每分钟所得经验。',
+);
+rule(
+  /^ENEMIES\.(bodyWidth|bodyHeight|bodyRadius|minRadius|maxRadius|spawnInset|normalY|probe|samples|propCell)/,
+  '参与敌人身体尺寸或落点检查，选址会避开地图边缘、过陡地形和已有障碍。',
+  '大体型在窄地形中更难找到落点。同样预算可能产生较少敌人。',
+  '在平地和有树的窄道分别生成普通与大型敌人，观察出现位置和碰撞边界。',
+);
+rule(
+  /^BOSS\.(fightSeconds|exhaustionDelay|exhaustionDouble|exhaustionCap)$/,
+  '疲惫起点等于基础战斗时长乘延迟倍数；之后每过一个翻倍周期，守卫受到的伤害翻倍，直到上限。',
+  '周期过短会让后段输出急速增加；把起点推后会延长低输出搭档的战斗。',
+  '在疲惫起点前后用同一技能各命中一次，再过一个翻倍周期复测。',
+);
+rule(
+  /^BOSS\.(escort|eliteEscorts|furyEscort)/,
+  '控制守卫召援的间隔、数量、阶级或相对守卫的落点。常态和狂暴分别使用各自的召援间隔。',
+  '同时在场的护卫受上限影响；护卫过多可能堵住移动路线，使玩家难以躲开守卫攻击。',
+  '在满血和半血以下各经历两轮召援，比较护卫数量、位置及是否仍留有躲避通道。',
+);
+rule(
+  /^BOSS\.(firstCast|furyCast|furySpeed|pursuit|farDistance)$/,
+  '影响守卫开始出招、狂暴状态下的行动节奏，或远离玩家时的追赶。狂暴速度同时参与移动和出招计时。',
+  '提高移动和出招频率会共同压缩闪避窗口；只改初次出招延时则主要影响开场。',
+  '分别在入场结束、跨过狂暴线以及远距离拉扯时记录首次招式和追上用时。',
+);
+rule(
+  /^BOSS\.(rankHp|hpMinimumMinutes|zoneHp|rankDamage|rankXp|baseSpeed|scale)$/,
+  '守卫沿用物种的基础档案，再应用守卫专属的生命、伤害、经验、速度与体型倍率。提前召唤时生命成长另有最低时间。',
+  '提前触发和倒计时触发的强度可能不同；体型变化还会影响可用落点和接触范围。',
+  '使用相同搭档，分别通过祭坛和自动倒计时触发，比较生命条、接触伤害和移动。',
+);
+rule(
+  /^BOSS\.(orbit|intro|bannerSeconds|moveLabel)/,
+  '影响守卫入场镜头、演出时序或提示显示。入场动画结束后才进入可战斗阶段。',
+  '演出太快可能看不清目标；停留太久会遮住场地或让玩家误判恢复操作的时机。',
+  '从守卫入场前开始观察，记录镜头回归、提示消失和第一击之间的间隔。',
+);
+rule(
+  /^BOSS\.sound\./,
+  '调整守卫入场合成音中的对应音符、噪声音轨或音量包络。音高、间隔与响度共同决定入场提示的辨识度。',
+  '音轨叠加后可能掩盖首次招式的预警声，频率过高或过低也可能难以听清。',
+  '使用相同总音量触发守卫入场，在菜单和战斗音乐切换时试听完整提示。',
+);
+rule(
+  /^(BOSS|ULTIMATE)\..*\.(furyCooldown|cooldown|interval|repeat|tick|stagger|delay|warn|pulseAt|finale)$/,
+  '设定此招式的计时点或两次触发之间的等待。预警决定玩家的反应时间，重复间隔决定同一轮攻击的密度，冷却决定何时能再出招。',
+  '过短时预警、连续命中或后一招会重叠；间隔很短也可能被受击保护抵消。',
+  '以同一位置触发该招式，逐次记录预警、初次命中、重复命中和下次出招的时刻。',
+);
+rule(
+  /^(BOSS|ULTIMATE)\..*\.(power|dropPower|finalPower|leapPower|pulsePower|healthFraction)$/,
+  '决定该段命中的伤害系数。系数和该攻击的基础伤害共同结算，多段效果还受实际命中次数影响。',
+  '一次只提高少量，连续多段全中时差距仍可能很大；按生命比例计伤时高血量目标受到的绝对伤害更高。',
+  '在同装备与同生命条件下分别测单段命中和整招命中，记录实际损失生命。',
+);
+rule(
+  /^(BOSS|ULTIMATE)\..*\.(radius|warnRadius|splash|width|thickness|edge|line|length|range|end|finalRange|pulseRadius|finalRadius|leapRadius|spread|scatter)$/,
+  '控制此段攻击的覆盖几何。预警半径用于提示，命中半径、宽度和散布用于实际攻击位置，请分别观察。',
+  '范围过宽可能封住逃生通道；单独改视觉预警时，显示边缘可能偏离真实命中边缘。',
+  '分别站在圈内、边缘、圈外触发一次，比较预警图形、弹道及实际命中位置。',
+);
+rule(
+  /^(BOSS|ULTIMATE)\..*\.(count|bursts|furyBursts|rays|furyRays|arms|halfFan|drops|finalCount)$/,
+  '改变每轮这一攻击产生的弹道、落点、波次或分支数量。各次命中与受击保护单独结算。',
+  '增加数量可能堵住躲避空隙，同时增加弹道与特效池占用；伤害不会简单按数量线性增加。',
+  '在相同视角触发整轮攻击，数清方向和波次，核对最密集时可用的躲避通道。',
+);
+rule(
+  /^REWARDS\.(rarityWeights|rarityLevelGates|chestLuck|luckLevelDivisor|blessingScale|chestRare)/,
+  '参与奖励的稀有度抽取或强度缩放。权重按当前可用项归一化，幸运、等级门槛与尚未满层的道具都会改变实际结果。',
+  '同一权重在开局与高等级的实际概率不同；让高稀有度过早出现，会提前抬高成长曲线。',
+  '在开局及高等级、相同幸运下分别开箱或领取祝福，检查候选集合和具体数值。',
+);
+rule(
+  /^REWARDS\.(price|chestBase|rockPriceUnit)/,
+  '参与按累计开箱次数计算价格，随后折算碎石金币。增长项、分段加价和取整会让不同进度的收益有所差异。',
+  '前几次开箱可能几乎看不出差异，进入新增价区间后收益却会快速累积。',
+  '固定碎石随机结果，在初始、跨过分段门槛以及后期分别比较金币入账。',
+);
+rule(
+  /^REWARDS\.(xpBase|xpPerLevel|xpPower|notesXp|cageXp)/,
+  '影响升级门槛或按本级门槛发放的经验。门槛取整自「基础值 + 当前等级 × 线性项 + 等级的指数次方」。',
+  '提高指数对高等级影响更大，按本级门槛发放的奖励也会随门槛调整。',
+  '在一级和较高等级记录升一级还差多少经验，再分别领取一次经验补给。',
+);
+rule(
+  /^REWARDS\.(goldOffers|goldPicks|offers|quiz|research|altarWaves|challengeBase|challengePerStage|ambush)/,
+  '决定此交互需要完成或发放的数量。题目、奖励候选、可选次数、召出的敌人和研究度分别在对应步骤使用。',
+  '增加步骤会延迟回到探索；增加奖励或减少守卫数量会降低取得同一奖励的代价。',
+  '从靠近交互物开始完成一次全流程，核对每一步的题数、波次数量和最终入账。',
+);
+rule(
+  /^COMBAT\.(critDamage|armorScale|hitProtection|dodgeProtection|incomingType|maximumHit)/,
+  '参与单次伤害结算。暴击伤害乘在成功暴击的命中上，护甲通过「护甲 ÷（护甲 + 护甲系数）」减伤，保护期内后续来伤跳过。',
+  '短保护期会显著放大连续攻击的危险；调整护甲系数时，高护甲与空装备受到的影响不同。',
+  '使用固定属性及招式，分别测试暴击、连续命中与高护甲下的实际扣血。',
+);
+rule(
+  /^CAMERA\.(horizontalRate|verticalRate|riseRate|fallRate|liftEpsilon|clearance|probes|pivotHeight|eyeOffset|lookOffset)/,
+  '镜头以训练家为目标进行平滑跟随，沿目标到相机的连线采样地形；需要时抬高相机，再平滑回落。',
+  '抬高太慢或采样太稀可能短暂穿过崖壁，贴得太紧则会在崎岖路面明显晃动。',
+  '以同一速度绕过山壁、跑下坡再急停，观察人物遮挡和镜头恢复时间。',
+);
+rule(
+  /^AUDIO\.(busGain|trackGain|voices|compressor|fadeIn|fadeOut|envelope|stopTail|noise|retrySeconds)/,
+  '控制声音进入输出总线时的响度、时间包络、播放资源或压缩。最终响度还要乘对应频道和总音量。',
+  '单独试听正常的音量，在多音效叠加时可能压住音乐；过短的淡出或包络可能出现突兀切断。',
+  '比较静场、密集命中、切换音乐三种场景，在相同系统音量下试听。',
+);
+rule(
+  /^ENCOUNTER_LOOK\..*\.(near|far|light)$/,
+  '修改这种天气下雾开始、完全遮蔽的距离或光照强度，事件触发后随过渡时间渐变。',
+  '雾过近或光线太暗时，远处弹道、预警与地形轮廓更难识别。',
+  '触发该天气，在相同视角对照近处训练家与远处树木、攻击预警。',
+);
+rule(
+  /^XP_ORBS\.(merge|capacity|pickup|collect|magnet|velocityResponse|targetLift)/,
+  '决定经验晶体何时合并、开始被吸引，或进入最终拾取范围；拾取时才将经验计入背包。',
+  '过小的吸附范围容易让玩家漏经验，过大则会使走位拾取几乎没有影响。密集晶体还会触发容量限制。',
+  '击败一批怪物，从远到近靠近晶体，测开始吸附和经验实际入账的距离。',
+);
+rule(
+  /^HUD_FEEDBACK\.(hp|danger|streak|toast|finalDanger)/,
+  '用于 HUD 判定提示、颜色档位、连击或提示持续时间。玩家看到的反馈会改变，生命和伤害仍按战斗规则结算。',
+  '档位太接近或提示停留太短，玩家可能错过危险变化；停留太久则可能遮挡后续消息。',
+  '记录同一段受击与连击过程，核对提示出现、切档及消失的时刻。',
+);
+rule(
+  /^MINIMAP\./,
+  '改变小地图显示坐标、标记大小或重绘节奏。世界坐标会按有效显示半径换算成界面像素。',
+  '放大视野会使相邻图标挤在一起；增大图标或降低刷新频率也可能遮挡目标或产生明显延迟。',
+  '在多个交互物之间移动并旋转镜头，核对图标与实际方位及圆盘边缘。',
+);
+rule(
+  /^TERRAIN\.(minPlateau|ramp|wall|maxWallLift|minWallLift|gridHalfSize|maxShift|maxStep)/,
+  '地图重新截取时使用此值计算网格、山脊或补坡。新图生成后应重新验证出生点连通分量和路线节点。',
+  '地图仍有路可走，并不保证每处原有台地均可进入。补坡范围过大还可能削平附近的崖壁。',
+  '对照俯视图、可达格数与最大剩余分量，再实际走过改变的坡道。',
+);
+rule(
+  /^ACTOR\.(lean|cameraNudge|alphaCutoff|companionMetresPerPixel|shadow|trainerShadow|companionShadow|.*Rate|airFrame)/,
+  '改变角色贴图在画面中的姿态、尺寸、帧节奏或脚下阴影。攻击判定和角色运动分别按对应玩法数值计算。',
+  '显示体型或攻击帧节奏偏离玩法后，玩家可能把视觉边缘误认作碰撞或打击时机。',
+  '使用固定镜头并排观察训练家与搭档，比较站立、跑动、腾空及施放技能的完整动作。',
+);
+
+export function explainParameter(field) {
+  const match = rules.find((rule) => rule.pattern.test(field.key));
+  return match && { effect: field.label + '。' + match.effect, risk: match.risk, verify: match.verify };
+}

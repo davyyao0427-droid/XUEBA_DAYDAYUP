@@ -1,0 +1,7 @@
+<resources>
+    <string name="forest_loading_title">正在加载…</string>
+    <string name="forest_loading_hint">答对宝箱里的题目可以拿到道具</string>
+    <string name="forest_debug_start">启动森林关卡</string>
+    <string name="forest_interrupted">森林关卡已中断</string>
+    <string name="forest_back_home">返回主页</string>
+</resources>

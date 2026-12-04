@@ -1,0 +1,41 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:clickable="true" android:focusable="true">
+    <ImageView android:id="@+id/loading_woods"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:scaleType="centerCrop" android:src="@drawable/art_bg_loading" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center_horizontal" android:weightSum="100">
+        <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="18" />
+        <ImageView android:id="@+id/loading_sprite" android:layout_width="match_parent"
+            android:layout_height="0dp" android:layout_weight="47" android:src="@drawable/art_sprite_129"
+            android:scaleType="fitCenter" android:importantForAccessibility="no" />
+        <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="5" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="13"
+            android:orientation="horizontal" android:baselineAligned="false">
+            <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+            <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="4"
+                android:background="@drawable/forest_loading_track" android:padding="@dimen/spacing_xs">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="horizontal" android:weightSum="3">
+                    <View android:id="@+id/loading_stage" android:layout_width="0dp"
+                        android:layout_height="match_parent" android:layout_weight="1"
+                        android:background="@drawable/forest_loading_fill" />
+                </LinearLayout>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:layout_gravity="center" android:textStyle="bold" android:textSize="@dimen/typography_button"
+                    android:textColor="@color/design_text" android:text="@string/forest_loading_title" />
+            </FrameLayout>
+            <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+        </LinearLayout>
+        <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="2" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="12">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="center" android:gravity="center" android:singleLine="true"
+                android:paddingHorizontal="@dimen/spacing_lg" android:paddingVertical="@dimen/spacing_xs"
+                android:background="@drawable/forest_loading_capsule" android:textStyle="bold"
+                android:textSize="@dimen/typography_body" android:textColor="@color/design_text"
+                android:text="@string/forest_loading_hint" />
+        </FrameLayout>
+    </LinearLayout>
+</FrameLayout>

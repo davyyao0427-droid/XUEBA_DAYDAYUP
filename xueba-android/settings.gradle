@@ -1,0 +1,37 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = 'xueba-android'
+include ':app'
+include ':core-network'
+include ':core-auth'
+include ':core-config'
+include ':core-ui'
+include ':core-assets'
+include ':feature-onboarding'
+include ':feature-home'
+include ':feature-plan'
+include ':feature-practice'
+include ':feature-streak'
+include ':feature-sprites'
+include ':feature-fun'
+include ':feature-parent'
+include ':feature-settings'
+
+// A normal paired checkout finds the Creator export automatically. Worktrees can pass -PforestExport.
+def forest = file(providers.gradleProperty('forestExport').getOrElse('../cocos-explore-map/build/android'))
+if (providers.gradleProperty('forestExport').isPresent() || new File(forest, 'data').isDirectory()) {
+    include ':forest-game'
+    gradle.ext.forestExport = forest
+}

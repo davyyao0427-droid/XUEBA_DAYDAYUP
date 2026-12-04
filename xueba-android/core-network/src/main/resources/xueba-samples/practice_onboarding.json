@@ -1,0 +1,80 @@
+{
+  "sessionId": "01e8ebcaf6acd263c33fabb2ab9967a6",
+  "type": "onboarding",
+  "bookId": "example-walk-and-lunch",
+  "unitId": "park",
+  "dayNo": 1,
+  "completedSteps": 3,
+  "nextStepNo": 4,
+  "questions": [
+    {
+      "questionId": "01e8ebcaf6acd263c33fabb2ab9967a6-1",
+      "type": "PK-T2",
+      "itemId": "park-bridge",
+      "word": {
+        "wordId": "park-bridge",
+        "english": "bridge",
+        "chinese": "桥",
+        "phonetic": "/brɪdʒ/",
+        "imagePath": "example/park/words/bridge.png",
+        "audioPath": "example/park/words/bridge.mp3",
+        "phrase": "a stone bridge",
+        "phraseChinese": "一座石桥"
+      },
+      "options": [
+        "example/park/words/boat.png",
+        "example/park/words/bridge.png",
+        "example/park/words/gate.png"
+      ],
+      "answer": [
+        "example/park/words/bridge.png"
+      ]
+    },
+    {
+      "questionId": "01e8ebcaf6acd263c33fabb2ab9967a6-2",
+      "type": "PK-T2",
+      "itemId": "park-bench",
+      "word": {
+        "wordId": "park-bench",
+        "english": "bench",
+        "chinese": "长椅",
+        "phonetic": "/bentʃ/",
+        "imagePath": "example/park/words/bench.png",
+        "audioPath": "example/park/words/bench.mp3",
+        "phrase": "a green bench",
+        "phraseChinese": "一把绿色的长椅"
+      },
+      "options": [
+        "example/park/words/hill.png",
+        "example/park/words/house.png",
+        "example/park/words/bench.png"
+      ],
+      "answer": [
+        "example/park/words/bench.png"
+      ]
+    },
+    {
+      "questionId": "01e8ebcaf6acd263c33fabb2ab9967a6-3",
+      "type": "PK-T2",
+      "itemId": "park-hill",
+      "word": {
+        "wordId": "park-hill",
+        "english": "hill",
+        "chinese": "小山",
+        "phonetic": "/hɪl/",
+        "imagePath": "example/park/words/hill.png",
+        "audioPath": "example/park/words/hill.mp3",
+        "phrase": "a grassy hill",
+        "phraseChinese": "一座长满草的小山"
+      },
+      "options": [
+        "example/park/words/gate.png",
+        "example/park/words/bridge.png",
+        "example/park/words/hill.png"
+      ],
+      "answer": [
+        "example/park/words/hill.png"
+      ]
+    }
+  ]
+}

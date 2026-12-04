@@ -1,0 +1,28 @@
+<resources>
+    <string name="onboard_identity">先告诉我你是谁</string>
+    <string name="onboard_student">我是学生</string>
+    <string name="onboard_parent">我是家长</string>
+    <string name="onboard_grade">选择年级</string>
+    <string name="onboard_grade_required">请选择你的年级哦~</string>
+    <string-array name="onboard_grades">
+        <item>一年级</item><item>二年级</item><item>三年级</item>
+        <item>四年级</item><item>五年级</item><item>六年级</item>
+    </string-array>
+    <string name="onboard_confirm">确定</string>
+    <string name="onboard_back">上一步</string>
+    <string name="onboard_book">选择你的英语教材</string>
+    <string name="onboard_semester_first">上学期</string>
+    <string name="onboard_semester_second">下学期</string>
+    <string name="onboard_open_count">当前仅开放 %1$d 册，更多教材陆续上线</string>
+    <string name="onboard_trainer">创建训练家</string>
+    <string name="onboard_name_default">小石头</string>
+    <string name="onboard_starter">选一只精灵做你的伙伴</string>
+    <string name="onboard_choose">就选它</string>
+    <string name="onboard_celebrate">%1$s 成为了你的伙伴</string>
+    <string name="onboard_start_practice">开始第一次练习</string>
+    <string name="onboard_step">第 %1$d 步，共 %2$d 步</string>
+    <string name="onboard_gift">送你 %1$d 个高级球</string>
+    <string name="onboard_to_forest">带上它去森林里抓一只新精灵吧</string>
+    <string name="onboard_fun">趣味练</string>
+    <string name="onboard_hand">☝</string>
+</resources>

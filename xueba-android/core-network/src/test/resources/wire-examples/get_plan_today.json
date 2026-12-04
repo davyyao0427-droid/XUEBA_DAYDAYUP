@@ -1,0 +1,54 @@
+{
+  "textbook": {
+    "bookId": "example-walk-and-lunch",
+    "name": "示例教材",
+    "grade": 4,
+    "semester": "上学期",
+    "coverPath": "example/cover.png",
+    "wordCount": 20,
+    "open": true,
+    "current": true
+  },
+  "unit": {
+    "unitId": "park",
+    "unitNo": 1,
+    "name": "沿着公园小路",
+    "days": [
+      {
+        "dayNo": 1,
+        "words": [
+          {
+            "wordId": "park-boat",
+            "english": "boat",
+            "chinese": "小船",
+            "phonetic": "/bəʊt/",
+            "imagePath": "example/park/words/boat.png",
+            "audioPath": "example/park/words/boat.mp3",
+            "phrase": "a paper boat",
+            "phraseChinese": "一只纸船"
+          }
+        ],
+        "sentences": [
+          {
+            "sentenceId": "park-paper-boat",
+            "english": "My paper boat floats under the bridge.",
+            "chinese": "我的纸船从桥下漂过。",
+            "audioPath": "example/park/sentences/paper-boat.mp3",
+            "chunks": [
+              "My paper boat",
+              "floats",
+              "under the bridge."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "dayNo": 1,
+  "completedToday": false,
+  "bookCompleted": false,
+  "rewardPreview": {
+    "xp": 100,
+    "advancedBalls": 2
+  }
+}

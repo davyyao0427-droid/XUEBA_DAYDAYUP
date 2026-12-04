@@ -1,0 +1,17 @@
+{
+  "valid": true,
+  "accuracy": 1,
+  "elapsedMs": 6600,
+  "xp": 30,
+  "advancedBalls": 0,
+  "spriteId": "bb000000000000000000000000000001",
+  "levelBefore": 1,
+  "levelAfter": 1,
+  "xpBefore": 0,
+  "xpAfter": 30,
+  "maxLevel": false,
+  "spriteUnavailable": false,
+  "dailyCapReached": false,
+  "checkedIn": false,
+  "milestoneRewards": []
+}

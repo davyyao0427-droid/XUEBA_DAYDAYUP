@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vocab_generic_title">背单词</string>
+    <string name="vocab_title">背单词 · Unit %1$d</string>
+    <string name="vocab_today">今天的奖励</string>
+    <string name="vocab_first_clear">今日首关 +%1$d 经验</string>
+    <string name="vocab_daily_clears">今日前 %1$d 关 +%2$d 经验</string>
+    <string name="vocab_no_replay_reward">重练不发奖励</string>
+    <string name="vocab_levels">返回关卡</string>
+    <string name="vocab_level_count">%1$d/%2$d 关</string>
+    <string name="vocab_level_number">第 %1$d 关</string>
+    <string name="vocab_completed">本单元已完成</string>
+    <string name="vocab_start">开始</string>
+    <string name="vocab_cleared">已完成</string>
+    <string name="vocab_replay">重练</string>
+    <string name="vocab_locked">未解锁</string>
+    <string name="vocab_words">本单元单词 · %1$d 个</string>
+    <string name="vocab_back_symbol">←</string>
+    <string name="vocab_check_symbol">✓</string>
+    <string name="vocab_guide">翻卡学词</string>
+    <string name="vocab_next_word">下一张</string>
+    <string name="vocab_begin_questions">开始答题</string>
+</resources>

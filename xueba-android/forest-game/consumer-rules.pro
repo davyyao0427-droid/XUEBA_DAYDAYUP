@@ -1,0 +1,3 @@
+-keep class cn.xueba.client.game.ForestBridge { public static *; }
+-keep class com.cocos.lib.** { *; }
+-keep class com.google.androidgamesdk.** { *; }

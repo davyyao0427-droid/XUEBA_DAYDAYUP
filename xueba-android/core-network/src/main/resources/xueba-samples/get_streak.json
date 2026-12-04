@@ -1,0 +1,64 @@
+{
+  "consecutiveDays": 1,
+  "totalDays": 1,
+  "week": [
+    {
+      "date": "2026-11-30",
+      "checkedIn": false
+    },
+    {
+      "date": "2026-12-01",
+      "checkedIn": false
+    },
+    {
+      "date": "2026-12-02",
+      "checkedIn": false
+    },
+    {
+      "date": "2026-12-03",
+      "checkedIn": false
+    },
+    {
+      "date": "2026-12-04",
+      "checkedIn": true
+    },
+    {
+      "date": "2026-12-05",
+      "checkedIn": false
+    },
+    {
+      "date": "2026-12-06",
+      "checkedIn": false
+    }
+  ],
+  "milestones": [
+    {
+      "day": 3,
+      "advancedBalls": 3,
+      "masterBalls": 0,
+      "cardNo": 0,
+      "claimed": false
+    },
+    {
+      "day": 7,
+      "advancedBalls": 5,
+      "masterBalls": 0,
+      "cardNo": 205,
+      "claimed": false
+    },
+    {
+      "day": 14,
+      "advancedBalls": 8,
+      "masterBalls": 0,
+      "cardNo": 0,
+      "claimed": false
+    },
+    {
+      "day": 30,
+      "advancedBalls": 0,
+      "masterBalls": 1,
+      "cardNo": 243,
+      "claimed": false
+    }
+  ]
+}

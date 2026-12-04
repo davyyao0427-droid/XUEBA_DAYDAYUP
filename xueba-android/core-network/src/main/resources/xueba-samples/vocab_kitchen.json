@@ -1,0 +1,109 @@
+{
+  "unitId": "kitchen",
+  "wordCount": 10,
+  "words": [
+    {
+      "wordId": "kitchen-bowl",
+      "english": "bowl",
+      "chinese": "碗",
+      "phonetic": "/bəʊl/",
+      "imagePath": "example/kitchen/words/bowl.png",
+      "audioPath": "example/kitchen/words/bowl.mp3",
+      "phrase": "an empty bowl",
+      "phraseChinese": "一只空碗"
+    },
+    {
+      "wordId": "kitchen-cup",
+      "english": "cup",
+      "chinese": "杯子",
+      "phonetic": "/kʌp/",
+      "imagePath": "example/kitchen/words/cup.png",
+      "audioPath": "example/kitchen/words/cup.mp3",
+      "phrase": "a white cup",
+      "phraseChinese": "一只白色的杯子"
+    },
+    {
+      "wordId": "kitchen-jar",
+      "english": "jar",
+      "chinese": "罐子",
+      "phonetic": "/dʒɑː/",
+      "imagePath": "example/kitchen/words/jar.png",
+      "audioPath": "example/kitchen/words/jar.mp3",
+      "phrase": "a glass jar",
+      "phraseChinese": "一个玻璃罐"
+    },
+    {
+      "wordId": "kitchen-lemon",
+      "english": "lemon",
+      "chinese": "柠檬",
+      "phonetic": "/ˈlemən/",
+      "imagePath": "example/kitchen/words/lemon.png",
+      "audioPath": "example/kitchen/words/lemon.mp3",
+      "phrase": "a yellow lemon",
+      "phraseChinese": "一个黄色的柠檬"
+    },
+    {
+      "wordId": "kitchen-peach",
+      "english": "peach",
+      "chinese": "桃子",
+      "phonetic": "/piːtʃ/",
+      "imagePath": "example/kitchen/words/peach.png",
+      "audioPath": "example/kitchen/words/peach.mp3",
+      "phrase": "peach jam",
+      "phraseChinese": "桃子酱"
+    },
+    {
+      "wordId": "kitchen-pear",
+      "english": "pear",
+      "chinese": "梨",
+      "phonetic": "/peə/",
+      "imagePath": "example/kitchen/words/pear.png",
+      "audioPath": "example/kitchen/words/pear.mp3",
+      "phrase": "pear juice",
+      "phraseChinese": "梨汁"
+    },
+    {
+      "wordId": "kitchen-plate",
+      "english": "plate",
+      "chinese": "盘子",
+      "phonetic": "/pleɪt/",
+      "imagePath": "example/kitchen/words/plate.png",
+      "audioPath": "example/kitchen/words/plate.mp3",
+      "phrase": "a blue plate",
+      "phraseChinese": "一个蓝色的盘子"
+    },
+    {
+      "wordId": "kitchen-plum",
+      "english": "plum",
+      "chinese": "李子",
+      "phonetic": "/plʌm/",
+      "imagePath": "example/kitchen/words/plum.png",
+      "audioPath": "example/kitchen/words/plum.mp3",
+      "phrase": "a purple plum",
+      "phraseChinese": "一个紫色的李子"
+    },
+    {
+      "wordId": "kitchen-spoon",
+      "english": "spoon",
+      "chinese": "勺子",
+      "phonetic": "/spuːn/",
+      "imagePath": "example/kitchen/words/spoon.png",
+      "audioPath": "example/kitchen/words/spoon.mp3",
+      "phrase": "a small spoon",
+      "phraseChinese": "一把小勺子"
+    },
+    {
+      "wordId": "kitchen-tray",
+      "english": "tray",
+      "chinese": "托盘",
+      "phonetic": "/treɪ/",
+      "imagePath": "example/kitchen/words/tray.png",
+      "audioPath": "example/kitchen/words/tray.mp3",
+      "phrase": "a wooden tray",
+      "phraseChinese": "一个木托盘"
+    }
+  ],
+  "completedLevels": 0,
+  "totalLevels": 5,
+  "unitCompleted": false
+}

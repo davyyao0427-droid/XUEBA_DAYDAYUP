@@ -1,0 +1,32 @@
+{
+  "cards": [
+    {
+      "no": 129,
+      "name": "金角甲",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "金属利刃",
+      "introduction": "尖锐刃面在近处迅速闪动，交错金属锋光伴着短促清鸣掠出。",
+      "state": "owned",
+      "pityMisses": 0
+    }
+  ],
+  "owned": 1,
+  "total": 96,
+  "capture": {
+    "base": {
+      "R": 0.45,
+      "SR": 0.3,
+      "SSR": 0.15
+    },
+    "ballMultiplier": {
+      "normal": 1,
+      "advanced": 1.5,
+      "master": 2.5
+    },
+    "minProbability": 0.05,
+    "maxProbability": 0.95,
+    "pityMisses": 10,
+    "pityRule": "同一用户对同一卡种连续 10 次未中，下一次必中，命中后该卡种的计数清零。"
+  }
+}

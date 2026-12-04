@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173d35" />
+    <title>森林数值台 · 森林关卡</title>
+    <link rel="stylesheet" href="/balance.css" />
+  </head>
+  <body>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>森林数值台
+      </div>
+      <div class="side-scroll">
+        <p class="nav-label">工作空间</p>
+        <nav aria-label="工作空间" id="main-nav"></nav>
+        <p class="nav-label">数值分类</p>
+        <nav aria-label="数值分类" id="categories"></nav>
+      </div>
+      <div class="forest-card">
+        <div><strong>森林关卡</strong><small>种子 1234</small></div>
+      </div>
+    </aside>
+    <div class="shell">
+      <header class="topline">
+        <button id="mobile-nav" class="icon-button" type="button" aria-label="切换导航">☰</button
+        ><span>森林关卡</span><span class="crumb-sep">/</span><strong id="crumb">参数工作台</strong
+        ><span class="local-status"><i></i> 本机工作区</span>
+      </header>
+      <main id="main" tabindex="-1"><p class="placeholder">正在读取项目数值…</p></main>
+    </div>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <dialog id="dialog"><div id="dialog-body"></div></dialog>
+    <script src="/balance.js" type="module"></script>
+  </body>
+</html>

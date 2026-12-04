@@ -1,0 +1,11 @@
+{
+  "extends": "./temp/tsconfig.cocos.json",
+  "compilerOptions": {
+    "strict": false,
+    "target": "ES2020",
+    "module": "ES2015",
+    "experimentalDecorators": true,
+    "skipLibCheck": true,
+    "noImplicitAny": false
+  }
+}

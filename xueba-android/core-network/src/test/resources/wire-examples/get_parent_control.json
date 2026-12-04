@@ -1,0 +1,11 @@
+{
+  "learningMode": "free",
+  "funDailyMinutes": 0,
+  "studyBeforePlay": false,
+  "separateWeekend": false,
+  "weekend": {
+    "funDailyMinutes": 0,
+    "studyBeforePlay": false
+  },
+  "appDailyMinutes": 0
+}

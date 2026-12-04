@@ -1,0 +1,83 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    id 'org.jetbrains.kotlin.plugin.compose'
+}
+
+def prebuiltForest = rootProject.file('forest-game/prebuilt/forest-game-debug.aar')
+def forestFromSource = findProject(':forest-game') != null
+def forestAvailable = forestFromSource || prebuiltForest.isFile()
+
+def endpoint = { String name ->
+    providers.gradleProperty(name).orElse(providers.environmentVariable(name)).getOrElse('')
+}
+
+android {
+    namespace = rootProject.codeNamespace
+    compileSdk = 35
+    defaultConfig {
+        applicationId = rootProject.property('xuebaPackage')
+        minSdk = 26
+        targetSdk = 35
+        def useFake = providers.gradleProperty('XUEBA_FAKE_DATA').getOrElse('false').toBoolean()
+        buildConfigField 'boolean', 'USE_FAKE_DATA', useFake.toString()
+        buildConfigField 'String', 'SUPPORT_CONTACT', groovy.json.JsonOutput.toJson(endpoint('XUEBA_SUPPORT_CONTACT'))
+        versionCode = 1
+        versionName = '0.1'
+        ndk { abiFilters 'arm64-v8a' }
+    }
+    buildFeatures { compose = true; buildConfig = true }
+    buildTypes {
+        debug {
+            buildConfigField 'String', 'API_BASE_URL', groovy.json.JsonOutput.toJson('http://10.0.2.2:8081')
+            if (providers.gradleProperty('debugEmulatorAbi').getOrElse('') == 'x86_64') {
+                ndk { abiFilters 'x86_64' }
+            }
+        }
+        staging {
+            matchingFallbacks = ['release']
+            buildConfigField 'String', 'API_BASE_URL', groovy.json.JsonOutput.toJson(endpoint('XUEBA_STAGING_API_BASE'))
+        }
+        release {
+            buildConfigField 'String', 'API_BASE_URL', groovy.json.JsonOutput.toJson(endpoint('XUEBA_RELEASE_API_BASE'))
+        }
+    }
+    ['staging', 'release'].each { sourceSets[it].java.srcDir 'src/shipping/java' }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+kotlin { jvmToolchain(17) }
+
+['staging','release'].each { type ->
+    def envName = 'XUEBA_' + type.toUpperCase(Locale.ROOT) + '_API_BASE'
+    tasks.matching { it.name == 'pre' + type.capitalize() + 'Build' }.configureEach {
+        doLast {
+            def uri = new URI(endpoint(envName))
+            if (uri.scheme != 'https' || !uri.host || uri.userInfo) {
+                throw new GradleException("Configure a valid HTTPS service URL with " + envName)
+            }
+        }
+    }
+}
+
+dependencies {
+    if (!forestFromSource && prebuiltForest.isFile()) {
+        implementation files(prebuiltForest)
+    }
+    debugImplementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.8.1'
+    testImplementation 'junit:junit:4.13.2'
+    rootProject.subprojects.findAll { it.name != 'app' }.each { implementation project(it.path) }
+    implementation 'androidx.activity:activity-compose:1.10.1'
+    implementation 'androidx.navigation:navigation-compose:2.8.9'
+    implementation 'androidx.compose.material3:material3:1.3.2'
+}
+
+// Keep the temporary entry on the debug homepage only.
+android.sourceSets.debug.java.srcDir(forestAvailable ?
+        'src/forestDebug/java' : 'src/withoutForestDebug/java')
+['release', 'staging'].each { android.sourceSets[it].java.srcDir('src/withoutForestDebug/java') }
+
+// The real homepage entry is also available to staging and release builds with a Creator export.
+android.sourceSets.main.java.srcDir(forestAvailable ? 'src/withForest/java' : 'src/withoutForest/java')

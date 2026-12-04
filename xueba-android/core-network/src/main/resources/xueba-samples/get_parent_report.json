@@ -1,0 +1,51 @@
+{
+  "today": {
+    "studyMs": 6600,
+    "funMs": 0,
+    "completedPlanDays": 0,
+    "questionCount": 3,
+    "accuracy": 0.6666666666666666,
+    "newSprites": [
+      {
+        "spriteId": "bb000000000000000000000000000001",
+        "speciesNo": 129
+      }
+    ],
+    "topCompanions": [
+      {
+        "spriteId": "bb000000000000000000000000000001",
+        "speciesNo": 129,
+        "questions": 3
+      }
+    ]
+  },
+  "last7Days": {
+    "studyMs": 6600,
+    "funMs": 0,
+    "completedPlanDays": 0,
+    "questionCount": 3,
+    "accuracy": 0.6666666666666666,
+    "newSprites": [
+      {
+        "spriteId": "bb000000000000000000000000000001",
+        "speciesNo": 129
+      }
+    ],
+    "topCompanions": [
+      {
+        "spriteId": "bb000000000000000000000000000001",
+        "speciesNo": 129,
+        "questions": 3
+      }
+    ]
+  },
+  "topMistakes": [
+    {
+      "bookId": "example-walk-and-lunch",
+      "itemType": "word",
+      "itemId": "park-bench",
+      "english": "bench",
+      "wrongCount": 1
+    }
+  ]
+}

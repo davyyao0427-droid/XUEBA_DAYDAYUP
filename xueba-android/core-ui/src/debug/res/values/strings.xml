@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gallery_states">通用状态</string>
+    <string name="gallery_controls">交互组件</string>
+    <string name="gallery_saved">已保存</string>
+    <string name="gallery_parent">家长验证</string>
+    <string name="gallery_dialog">弹窗</string>
+    <string name="gallery_confirm">确定</string>
+    <string name="gallery_hint">提示气泡</string>
+    <string name="gallery_switch">开关</string>
+    <string name="gallery_progress">进度 %1$d%%</string>
+    <string name="gallery_parent_ok">验证通过</string>
+    <string name="gallery_option">选项%1$s</string>
+</resources>

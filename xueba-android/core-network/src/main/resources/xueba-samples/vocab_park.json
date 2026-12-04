@@ -1,0 +1,109 @@
+{
+  "unitId": "park",
+  "wordCount": 10,
+  "words": [
+    {
+      "wordId": "park-bench",
+      "english": "bench",
+      "chinese": "长椅",
+      "phonetic": "/bentʃ/",
+      "imagePath": "example/park/words/bench.png",
+      "audioPath": "example/park/words/bench.mp3",
+      "phrase": "a green bench",
+      "phraseChinese": "一把绿色的长椅"
+    },
+    {
+      "wordId": "park-bike",
+      "english": "bike",
+      "chinese": "自行车",
+      "phonetic": "/baɪk/",
+      "imagePath": "example/park/words/bike.png",
+      "audioPath": "example/park/words/bike.mp3",
+      "phrase": "a blue bike",
+      "phraseChinese": "一辆蓝色的自行车"
+    },
+    {
+      "wordId": "park-boat",
+      "english": "boat",
+      "chinese": "小船",
+      "phonetic": "/bəʊt/",
+      "imagePath": "example/park/words/boat.png",
+      "audioPath": "example/park/words/boat.mp3",
+      "phrase": "a paper boat",
+      "phraseChinese": "一只纸船"
+    },
+    {
+      "wordId": "park-bridge",
+      "english": "bridge",
+      "chinese": "桥",
+      "phonetic": "/brɪdʒ/",
+      "imagePath": "example/park/words/bridge.png",
+      "audioPath": "example/park/words/bridge.mp3",
+      "phrase": "a stone bridge",
+      "phraseChinese": "一座石桥"
+    },
+    {
+      "wordId": "park-gate",
+      "english": "gate",
+      "chinese": "大门",
+      "phonetic": "/ɡeɪt/",
+      "imagePath": "example/park/words/gate.png",
+      "audioPath": "example/park/words/gate.mp3",
+      "phrase": "a wooden gate",
+      "phraseChinese": "一扇木制大门"
+    },
+    {
+      "wordId": "park-hill",
+      "english": "hill",
+      "chinese": "小山",
+      "phonetic": "/hɪl/",
+      "imagePath": "example/park/words/hill.png",
+      "audioPath": "example/park/words/hill.mp3",
+      "phrase": "a grassy hill",
+      "phraseChinese": "一座长满草的小山"
+    },
+    {
+      "wordId": "park-house",
+      "english": "house",
+      "chinese": "房子",
+      "phonetic": "/haʊs/",
+      "imagePath": "example/park/words/house.png",
+      "audioPath": "example/park/words/house.mp3",
+      "phrase": "a little house",
+      "phraseChinese": "一座小房子"
+    },
+    {
+      "wordId": "park-pond",
+      "english": "pond",
+      "chinese": "池塘",
+      "phonetic": "/pɒnd/",
+      "imagePath": "example/park/words/pond.png",
+      "audioPath": "example/park/words/pond.mp3",
+      "phrase": "a round pond",
+      "phraseChinese": "一个圆形的池塘"
+    },
+    {
+      "wordId": "park-road",
+      "english": "road",
+      "chinese": "道路",
+      "phonetic": "/rəʊd/",
+      "imagePath": "example/park/words/road.png",
+      "audioPath": "example/park/words/road.mp3",
+      "phrase": "a quiet road",
+      "phraseChinese": "一条安静的路"
+    },
+    {
+      "wordId": "park-tree",
+      "english": "tree",
+      "chinese": "树",
+      "phonetic": "/triː/",
+      "imagePath": "example/park/words/tree.png",
+      "audioPath": "example/park/words/tree.mp3",
+      "phrase": "a tall tree",
+      "phraseChinese": "一棵高大的树"
+    }
+  ],
+  "completedLevels": 0,
+  "totalLevels": 5,
+  "unitCompleted": false
+}

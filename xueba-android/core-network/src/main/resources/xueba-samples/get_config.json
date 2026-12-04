@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "contentVersion": 1,
+  "rewards": {
+    "dailyPk": {
+      "xp": 100,
+      "advancedBalls": 2,
+      "dailyLimit": 1
+    },
+    "replayPk": {
+      "xp": 40,
+      "advancedBalls": 0,
+      "dailyLimit": 2
+    },
+    "vocabulary": {
+      "xp": 60,
+      "advancedBalls": 1,
+      "dailyLimit": 1
+    },
+    "onboardingXp": 30
+  },
+  "dailyXpCap": 500,
+  "capture": {
+    "base": {
+      "R": 0.45,
+      "SR": 0.3,
+      "SSR": 0.15
+    },
+    "ballMultiplier": {
+      "normal": 1,
+      "advanced": 1.5,
+      "master": 2.5
+    },
+    "minProbability": 0.05,
+    "maxProbability": 0.95,
+    "pityMisses": 10
+  },
+  "exchangeRatio": {
+    "R": 3,
+    "SR": 4,
+    "SSR": 5
+  },
+  "milestones": [
+    {
+      "day": 3,
+      "advancedBalls": 3,
+      "masterBalls": 0,
+      "cardNo": 0
+    },
+    {
+      "day": 7,
+      "advancedBalls": 5,
+      "masterBalls": 0,
+      "cardNo": 205
+    },
+    {
+      "day": 14,
+      "advancedBalls": 8,
+      "masterBalls": 0,
+      "cardNo": 0
+    },
+    {
+      "day": 30,
+      "advancedBalls": 0,
+      "masterBalls": 1,
+      "cardNo": 243
+    }
+  ],
+  "starterCards": [
+    129,
+    130,
+    132
+  ],
+  "onboardingAdvancedBalls": 2,
+  "parentOptions": {
+    "learningModes": [
+      "free",
+      "weekdayStudy",
+      "custom"
+    ],
+    "funDailyMinutes": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "separateWeekend": [
+      false,
+      true
+    ],
+    "studyBeforePlay": [
+      false,
+      true
+    ],
+    "appDailyMinutes": [
+      0,
+      30,
+      60,
+      90,
+      120
+    ],
+    "extensionMinutes": [
+      15,
+      30
+    ]
+  },
+  "promotion": {
+    "visible": false
+  },
+  "heartbeatSeconds": 60
+}

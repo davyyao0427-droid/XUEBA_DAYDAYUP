@@ -1,0 +1,28 @@
+<resources>
+    <string name="hub_title">学习总览</string>
+    <string name="hub_retry_plan">计划未刷新 · 重试</string>
+    <string name="hub_back">返回主页</string>
+    <string name="hub_arrow">←</string>
+    <string name="hub_free">限时免费体验</string>
+    <string name="hub_parent">家长中心</string>
+    <string name="hub_basic">基础练习</string>
+    <string name="hub_school">校内提分</string>
+    <string name="hub_advanced">校外拔高</string>
+    <string name="hub_soon">即将上线</string>
+    <string name="hub_school_preview">练真题　·　模拟考　·　精准练错题</string>
+    <string name="hub_advanced_preview">进阶课程　·　语法　·　语音　·　句型点拨</string>
+    <string name="hub_vocab">背单词</string>
+    <string name="hub_review">单词复习</string>
+    <string name="hub_lesson">单词讲解课</string>
+    <string name="hub_read">读课文</string>
+    <string name="hub_level_count">%1$d/%2$d 关</string>
+    <string name="hub_word_count">本单元 %1$d 个单词</string>
+    <string name="hub_unit_done">本单元已完成</string>
+    <string name="hub_plan_blocked">完成今日学习计划才能开启哦</string>
+    <string name="hub_guide_new">今天的计划还没开始，加油！</string>
+    <string name="hub_guide_progress">接着做今天的学习 PK 吧！</string>
+    <string name="hub_guide_done">今天的计划完成啦，去背单词吧！</string>
+    <string name="hub_guide_book_done">这本教材学完啦，换本教材吧！</string>
+    <string name="hub_guide_near">出战精灵快升级啦，加油！</string>
+    <string name="hub_guide_max">出战精灵已满级，换一只来培养吧！</string>
+</resources>

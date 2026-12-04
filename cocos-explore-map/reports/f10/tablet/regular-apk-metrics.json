@@ -1,0 +1,11 @@
+{
+  "coldActivityMs": 999,
+  "tapToDetectedFirstForestFrameMs": 5473,
+  "heartbeatIntervalsSeconds": [
+    2.046084500000001,
+    2.036568375
+  ],
+  "nativeResumeSeconds": 0.06575633399999958,
+  "forestResumeSeconds": 0.09133262499999972,
+  "gameExit": "settled"
+}

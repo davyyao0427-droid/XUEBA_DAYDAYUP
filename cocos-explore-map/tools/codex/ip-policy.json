@@ -1,0 +1,52 @@
+{
+  "_note": "IP 边界的机器可读版本，由 tools/codex/check.mjs 和 import_assets.py 使用。说明见 docs/CODEX_执行手册.md 第 4 节。新增条目要在报告中说明理由。",
+  "forbiddenAssetFiles": [
+    "assets/resources/models/ball.glb",
+    "assets/resources/models/chest.glb",
+    "assets/resources/models/freechest.glb",
+    "assets/resources/models/cursedchest.glb",
+    "assets/resources/models/porygon.glb",
+    "assets/resources/models/billpc.glb",
+    "assets/resources/models/tower_gengar_grave.glb",
+    "assets/resources/models/tower_marowak_shrine.glb",
+    "assets/resources/ui/icons/map-ball.png",
+    "assets/resources/ui/icons/map-freeball.png",
+    "assets/resources/ui/icons/map-cursedball.png",
+    "assets/resources/ui/icons/map-unown.png",
+    "assets/resources/ui/icons/map-bill.png",
+    "assets/resources/ui/icons/shiny-charm.png"
+  ],
+  "forbiddenAtlasSprites": {
+    "assets/resources/textures/common/atlas.json": ["chest", "freechest"]
+  },
+  "needsRework": {
+    "assets/resources/models/altar.glb": "材质 unown_* 是未知图腾字形，换成原创符文贴图后才能使用"
+  },
+  "forestModelWhitelist": [
+    "altar.glb", "boss.glb", "portal.glb", "goldrock.glb", "cage.glb",
+    "challenge.glb", "greed.glb", "cursed.glb", "bounceshroom.glb", "totem.glb"
+  ],
+  "typeIconWhitelist": ["water.png", "ground.png", "normal.png", "electric.png", "steel.png"],
+  "retainedUiIcons": {
+    "note": "2026-11-27 用户确认以下 UI 图标直接沿用素材包原图，后期自行替换。文件位于 assets/resources/ui/icons/。",
+    "files": ["clan.png", "invite.png", "news.png", "pause.png", "r-gg.png", "research.png", "friend-add.png", "friends.png", "egg.png"]
+  },
+  "retainedCompanionSkillNames": {
+    "note": "2026-11-30 用户确认以下 17 只自有精灵沿用素材包内的同名技能。每项例外仅限相应编号的 skillName。",
+    "byCompanion": {
+      "136": "岩石打磨", "139": "烟幕", "141": "落石", "154": "三旋击",
+      "160": "大声咆哮", "166": "大地神力", "171": "充电光束", "187": "水枪",
+      "190": "泡沫", "191": "蟹钳锤", "193": "羽毛舞", "196": "冰砾",
+      "205": "水流环", "208": "潮旋", "212": "泥巴射击", "234": "回声", "241": "吹飞"
+    }
+  },
+  "forbiddenTextPatterns": [
+    "宝可梦", "精灵球", "大师球", "神奇宝贝", "口袋妖怪", "未知图腾", "橙橙果", "神奇糖果",
+    "皮卡丘", "妙蛙", "小火龙", "杰尼龟", "耿鬼", "鬼斯", "喵喵", "超梦", "大针蜂", "飞天螳螂",
+    "pok[eé]mon", "pok[eé] ?ball", "pokebonk", "\\bunown\\b", "oran-berry", "rare-candy",
+    "pikachu", "gengar", "haunter", "gastly", "scyther", "raichu", "golduck", "mewtwo"
+  ],
+  "scanTextDirs": ["assets/scripts", "assets/resources", "assets/effects", "assets/scenes", "assets/bundles"],
+  "scanTextExtensions": [".ts", ".js", ".mjs", ".json", ".effect", ".scene", ".prefab", ".txt", ".md", ".html", ".css"],
+  "scanSkipFiles": ["assets/resources/textures/common/atlas.json"]
+}

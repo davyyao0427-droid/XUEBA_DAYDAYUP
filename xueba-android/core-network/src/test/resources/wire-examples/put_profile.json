@@ -1,0 +1,16 @@
+{
+  "newUser": false,
+  "profile": {
+    "role": "student",
+    "grade": null,
+    "bookId": null,
+    "trainerId": null,
+    "skinId": null,
+    "nickname": "小禾",
+    "onboardingStep": 0,
+    "experimentGroup": "full",
+    "membershipTier": null,
+    "membershipExpiresAt": null,
+    "activeSprite": null
+  }
+}

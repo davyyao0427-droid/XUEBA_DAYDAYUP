@@ -1,0 +1,28 @@
+<resources>
+    <string name="debug_open">打开调试菜单</string>
+    <string name="debug_network">网络调试</string>
+    <string name="debug_fake">假数据</string>
+    <string name="debug_live">本机服务</string>
+    <string name="debug_url">本机服务地址</string>
+    <string name="debug_bad_url">请输入本机服务地址和有效端口</string>
+    <string name="debug_new">新用户</string>
+    <string name="debug_returning">老用户</string>
+    <string name="debug_limited">家长限制</string>
+    <string name="debug_apply">应用并读取配置</string>
+    <string name="debug_success">配置版本 %1$d</string>
+    <string name="debug_invalid_response">配置数据格式异常</string>
+    <string name="debug_offline">本机服务连接失败</string>
+    <string name="debug_close">返回</string>
+    <string name="debug_gallery">组件展示</string>
+    <string name="debug_actor_129">金角甲</string>
+    <string name="debug_actor_130">齿轮蛙</string>
+    <string name="debug_actor_132">铁甲熊</string>
+    <string name="debug_idle">待机</string>
+    <string name="debug_happy">开心</string>
+    <string name="debug_encourage">鼓励</string>
+    <string name="debug_user">测试用户编号</string>
+    <string name="debug_group">实验分组</string>
+    <string name="debug_full_group">full</string>
+    <string name="debug_control_group">control</string>
+    <string name="debug_signin">登录</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pk_onboarding_complete">第一次练习完成</string>
+    <string name="pk_onboarding_continue">继续</string>
+    <string name="pk_exit_confirm">确定退出吗？</string>
+    <string name="pk_kept">进度会保留，下次可以接着做</string>
+    <string name="pk_continue">继续学习</string>
+    <string name="pk_exit">退出</string>
+    <string name="pk_home">返回</string>
+    <string name="pk_pending">结果稍后同步</string>
+    <string name="pk_win">胜利！</string>
+    <string name="pk_complete">完成！</string>
+    <string name="pk_invalid_title">再认真一点</string>
+    <string name="pk_accuracy_time">正确率 %1$d%%　用时 %2$d 分 %3$d 秒</string>
+    <string name="pk_upgrade">升级！ Lv.%1$d → Lv.%2$d</string>
+    <string name="pk_xp">+%1$d 经验</string>
+    <string name="pk_level_xp">Lv.%1$d　%2$d 经验</string>
+    <string name="pk_invalid">认真作答才有奖励哦</string>
+    <string name="pk_cap">今日经验已达上限</string>
+    <string name="pk_max">它已经满级啦，换一只精灵来培养吧</string>
+    <string name="pk_max_badge">MAX</string>
+    <string name="pk_unavailable">出战精灵无效，去卡册看看吧</string>
+    <string name="pk_reward">获得奖励</string>
+    <string name="pk_balls">高级球 ×%1$d</string>
+    <string name="pk_no_reward">这次没有奖励</string>
+    <string name="pk_tomorrow">明天继续加油</string>
+    <string name="pk_change">更换出战</string>
+    <string name="pk_album">去卡册</string>
+    <string name="pk_again">再来一局</string>
+    <string name="pk_retry">重新来一次</string>
+</resources>

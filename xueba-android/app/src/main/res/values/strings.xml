@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">学霸天天练</string>
+    <string name="start_home">主页</string>
+    <string name="start_onboarding">首登引导</string>
+    <string name="start_loading">正在加载…</string>
+    <string name="start_retry">重试</string>
+    <string name="start_offline">网络不太好</string>
+    <string name="start_invalid_response">数据格式异常</string>
+    <string name="start_login_unavailable">登录服务暂不可用</string>
+    <string name="start_request_id">请求编号 %1$s</string>
+    <string name="f04_fun">趣味练</string>
+    <string name="f04_study">学习总览</string>
+    <string name="f04_album">精灵卡册</string>
+    <string name="f04_parent">家长中心</string>
+    <string name="f04_textbook">切换教材</string>
+    <string name="f04_settings">设置</string>
+    <string name="f04_promotion">活动</string>
+    <string name="f04_return">返回主页</string>
+    <string name="f09_account_security">账号与安全</string>
+    <string name="f09_sdk_unavailable">账号与安全服务暂未接入</string>
+</resources>

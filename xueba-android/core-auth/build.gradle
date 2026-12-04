@@ -1,0 +1,6 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+kotlin { jvmToolchain(17) }
+dependencies { implementation project(':core-network') }

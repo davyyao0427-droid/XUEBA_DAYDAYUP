@@ -1,0 +1,14 @@
+{
+  "textbooks": [
+    {
+      "bookId": "example-walk-and-lunch",
+      "name": "示例教材",
+      "grade": 4,
+      "semester": "上学期",
+      "coverPath": "example/cover.png",
+      "wordCount": 20,
+      "open": true,
+      "current": true
+    }
+  ]
+}

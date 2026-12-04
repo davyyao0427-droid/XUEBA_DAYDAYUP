@@ -1,0 +1,22 @@
+<resources>
+    <string name="plan_title">今日学习计划</string>
+    <string name="plan_book">%1$s　%2$d年级%3$s</string>
+    <string name="plan_unit">Unit %1$d · %2$s</string>
+    <string name="plan_today">今日</string>
+    <string name="plan_day">Day%1$d</string>
+    <string name="plan_words_today">今日核心词汇</string>
+    <string name="plan_sentences_today">今日核心句</string>
+    <string name="plan_words">核心词汇</string>
+    <string name="plan_sentences">核心句</string>
+    <string name="plan_earned">完成可得</string>
+    <string name="plan_xp">+%1$d</string>
+    <string name="plan_balls">×%1$d</string>
+    <string name="plan_xp_description">精灵经验</string>
+    <string name="plan_ball_description">高级球</string>
+    <string name="plan_go">去学习 PK</string>
+    <string name="plan_replay">再来一局 PK</string>
+    <string name="plan_preview">仅供预览</string>
+    <string name="plan_completed">今日已完成</string>
+    <string name="plan_finished">本册已学完</string>
+    <string name="plan_switch_book">切换教材</string>
+</resources>

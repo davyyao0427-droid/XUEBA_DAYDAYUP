@@ -1,0 +1,19 @@
+{
+  "unitId": "park",
+  "wordCount": 10,
+  "words": [
+    {
+      "wordId": "park-boat",
+      "english": "boat",
+      "chinese": "小船",
+      "phonetic": "/bəʊt/",
+      "imagePath": "example/park/words/boat.png",
+      "audioPath": "example/park/words/boat.mp3",
+      "phrase": "a paper boat",
+      "phraseChinese": "一只纸船"
+    }
+  ],
+  "completedLevels": 1,
+  "totalLevels": 5,
+  "unitCompleted": false
+}

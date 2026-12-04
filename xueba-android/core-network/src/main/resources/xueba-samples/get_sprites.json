@@ -1,0 +1,21 @@
+{
+  "sprites": [
+    {
+      "spriteId": "bb000000000000000000000000000001",
+      "speciesNo": 129,
+      "level": 1,
+      "xp": 30,
+      "questions": 3,
+      "sourceType": "starter",
+      "obtainedAt": "2026-12-04T02:00:00Z",
+      "active": true,
+      "name": "金角甲",
+      "rarity": "R",
+      "attribute": "钢",
+      "skillName": "金属利刃",
+      "introduction": "尖锐刃面在近处迅速闪动，交错金属锋光伴着短促清鸣掠出。",
+      "xpToNextLevel": 100,
+      "levelMultiplier": 1
+    }
+  ]
+}

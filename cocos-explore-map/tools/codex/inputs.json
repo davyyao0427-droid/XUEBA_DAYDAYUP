@@ -1,0 +1,39 @@
+{
+  "_note": "外部输入仅用于历史素材导入和地图再导出。已提交的素材支持直接构建。相对路径以工程根目录为基准。",
+  "appPublic": {
+    "path": "../perfect-sync/app/public",
+    "fallbackZip": "../external-inputs/app-reference.zip",
+    "zipInnerPath": "perfect-sync-codex-1.0.16/app/public",
+    "zipSha256": "0d6b6c46eb5952844096667ef2443adaff11005928b4281621b691c150940c65",
+    "usedBy": [
+      "M02 地图导出",
+      "M05–M08 查原版代码"
+    ],
+    "readOnly": true
+  },
+  "trainersZip": {
+    "path": "../external-inputs/trainers.zip",
+    "sha256": "228d7d98ebb7db35cee7cd3f62746bd4a7468be662fd570afe574a41388967a8",
+    "usedBy": [
+      "M01 补导入训练家头像 portraits/"
+    ],
+    "readOnly": true
+  },
+  "companionsZip": {
+    "path": "../external-inputs/companions.zip",
+    "sha256": "8c7936cb8547c2b09eccc4e3f8c7527e2a002e59446a6ea4164f76623cb59b92",
+    "usedBy": [
+      "已导入 96 只；只有重新导入时才需要（1.4 GB）"
+    ],
+    "readOnly": true
+  },
+  "playwright": {
+    "path": "./node_modules/playwright",
+    "note": "浏览器验收时执行 npm install --no-save playwright 并安装 Chromium。"
+  },
+  "cocosCreator": {
+    "path": "/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator",
+    "expectedVersion": "3.8.8",
+    "note": "其他 Creator 安装路径可设置 COCOS_CREATOR 或修改本条目。"
+  }
+}

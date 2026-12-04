@@ -1,0 +1,21 @@
+<resources>
+    <string name="fun_prepare">森林探险</string>
+    <string name="fun_subtitle">打败守卫，抓到新精灵</string>
+    <string name="fun_balls">我的球</string>
+    <string name="fun_normal">普通球</string>
+    <string name="fun_advanced">高级球</string>
+    <string name="fun_master">大师球</string>
+    <string name="fun_unlimited">不限</string>
+    <string name="fun_ball_count">×%1$d</string>
+    <string name="fun_unknown_count">—</string>
+    <string name="fun_start">开始</string>
+    <string name="fun_change">更换</string>
+    <string name="fun_return">返回</string>
+    <string name="fun_back_arrow">←</string>
+    <string name="fun_active">出战精灵</string>
+    <string name="fun_level">Lv.%1$d</string>
+    <string name="fun_offline">网络不太好，这一局不能捕获精灵</string>
+    <string name="fun_interrupted">森林关卡已中断</string>
+    <string name="fun_launch_error">森林关卡暂时无法启动</string>
+    <string name="fun_home">返回主页</string>
+</resources>

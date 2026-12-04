@@ -1,0 +1,46 @@
+<resources>
+    <string name="home_title">主页</string>
+    <string name="home_trainer">训练家</string>
+    <string name="home_total">累计学习 %1$d 天</string>
+    <string name="home_level">Lv.%1$d</string>
+    <string name="home_xp">%1$d / %2$d</string>
+    <string name="home_max_level">MAX</string>
+    <string name="home_questions">陪我做了 %1$d 道题</string>
+    <string name="home_sprite">出战精灵：%1$s</string>
+    <string name="home_choose_sprite">选择出战：%1$s</string>
+    <string name="home_reward_owner">经验归属：%1$s</string>
+    <string name="home_current">出战中</string>
+    <string name="home_sprite_card">出战精灵</string>
+    <string name="home_change_sprite">更换出战</string>
+    <string name="home_details">查看详情</string>
+    <string name="home_no_sprites">还没有精灵</string>
+    <string name="home_parent">家长中心</string>
+    <string name="home_textbook">切换教材</string>
+    <string name="home_album">精灵卡册</string>
+    <string name="home_more">更多</string>
+    <string name="home_settings">设置</string>
+    <string name="home_learn_soon">学习　即将上线</string>
+    <string name="home_preview">题型预览</string>
+    <string name="home_study">学习总览</string>
+    <string name="home_vertical_study">学\n习\n总\n览</string>
+    <string name="home_fun">趣味练</string>
+    <string name="home_fun_locked">现在还不能玩哦</string>
+    <string name="home_modify_mode">修改学习模式</string>
+    <string name="home_go_study">去学习</string>
+    <string name="home_promotion">活动</string>
+    <string name="home_streak">连学打卡</string>
+    <string name="home_consecutive">连续 %1$d 天</string>
+    <string name="home_rank">段位赛　敬请期待</string>
+    <string name="home_checked">已打卡</string>
+    <string name="home_unchecked">未打卡</string>
+    <string name="home_day_status">%1$s，%2$s</string>
+    <string-array name="home_weekdays">
+        <item>一</item><item>二</item><item>三</item><item>四</item><item>五</item><item>六</item><item>日</item>
+    </string-array>
+    <string name="home_gesture">👇 点这里开始学习 PK</string>
+    <string name="home_retry_refresh">计划未刷新 · 重试</string>
+    <string name="home_offline_fun">联网后才能确认是否可以进入趣味练</string>
+    <string name="home_lock">🔒</string>
+    <string name="home_understand">我知道了</string>
+    <string name="home_parent_hint">在这里进入家长中心，查看报告和设置学习模式</string>
+</resources>

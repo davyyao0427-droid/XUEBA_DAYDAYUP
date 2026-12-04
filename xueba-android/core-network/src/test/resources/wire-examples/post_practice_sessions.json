@@ -1,0 +1,34 @@
+{
+  "sessionId": "aa000000000000000000000000000001",
+  "type": "onboarding",
+  "bookId": "example-walk-and-lunch",
+  "unitId": "park",
+  "dayNo": 1,
+  "completedSteps": 0,
+  "nextStepNo": 1,
+  "questions": [
+    {
+      "questionId": "aa000000000000000000000000000001-1",
+      "type": "PK-T2",
+      "itemId": "park-bridge",
+      "word": {
+        "wordId": "park-bridge",
+        "english": "bridge",
+        "chinese": "桥",
+        "phonetic": "/brɪdʒ/",
+        "imagePath": "example/park/words/bridge.png",
+        "audioPath": "example/park/words/bridge.mp3",
+        "phrase": "a stone bridge",
+        "phraseChinese": "一座石桥"
+      },
+      "options": [
+        "example/park/words/boat.png",
+        "example/park/words/bridge.png",
+        "example/park/words/tree.png"
+      ],
+      "answer": [
+        "example/park/words/bridge.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.9.2'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.1.21'
+        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.1.21'
+        classpath 'org.jetbrains.kotlin:compose-compiler-gradle-plugin:2.1.21'
+    }
+}
+
+ext.codeNamespace = 'cn.xueba.client'
+ext.designDirectory = file(providers.gradleProperty('designDir').getOrElse('../cocos-explore-map/design'))
+subprojects { project ->
+    plugins.withId('com.android.library') {
+        android {
+            namespace = rootProject.codeNamespace + '.' + project.name.replace('-', '.')
+            compileSdk = 35
+            defaultConfig { minSdk = 26 }
+            compileOptions {
+                sourceCompatibility = JavaVersion.VERSION_17
+                targetCompatibility = JavaVersion.VERSION_17
+            }
+        }
+    }
+}

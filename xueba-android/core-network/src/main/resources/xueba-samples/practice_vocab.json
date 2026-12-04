@@ -1,0 +1,753 @@
+{
+  "sessionId": "c6329c7caf2483fa28ad6948c849b953",
+  "type": "vocab",
+  "bookId": "example-walk-and-lunch",
+  "unitId": "park",
+  "levelNo": 1,
+  "completedSteps": 0,
+  "nextStepNo": 1,
+  "questions": [
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-1",
+      "type": "PK-T2",
+      "itemId": "park-bike",
+      "word": {
+        "wordId": "park-bike",
+        "english": "bike",
+        "chinese": "自行车",
+        "phonetic": "/baɪk/",
+        "imagePath": "example/park/words/bike.png",
+        "audioPath": "example/park/words/bike.mp3",
+        "phrase": "a blue bike",
+        "phraseChinese": "一辆蓝色的自行车"
+      },
+      "options": [
+        "example/park/words/bike.png",
+        "example/park/words/hill.png",
+        "example/park/words/road.png"
+      ],
+      "answer": [
+        "example/park/words/bike.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-2",
+      "type": "PK-T4",
+      "itemId": "park-house",
+      "word": {
+        "wordId": "park-house",
+        "english": "house",
+        "chinese": "房子",
+        "phonetic": "/haʊs/",
+        "imagePath": "example/park/words/house.png",
+        "audioPath": "example/park/words/house.mp3",
+        "phrase": "a little house",
+        "phraseChinese": "一座小房子"
+      },
+      "options": [
+        "house",
+        "bridge",
+        "bench",
+        "gate"
+      ],
+      "answer": [
+        "house"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-3",
+      "type": "PK-T5",
+      "itemId": "park-pond",
+      "word": {
+        "wordId": "park-pond",
+        "english": "pond",
+        "chinese": "池塘",
+        "phonetic": "/pɒnd/",
+        "imagePath": "example/park/words/pond.png",
+        "audioPath": "example/park/words/pond.mp3",
+        "phrase": "a round pond",
+        "phraseChinese": "一个圆形的池塘"
+      },
+      "left": [
+        "pond",
+        "bridge",
+        "gate"
+      ],
+      "options": [
+        "池塘",
+        "大门",
+        "桥"
+      ],
+      "answer": [
+        "池塘",
+        "桥",
+        "大门"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-4",
+      "type": "PK-T2",
+      "itemId": "park-tree",
+      "word": {
+        "wordId": "park-tree",
+        "english": "tree",
+        "chinese": "树",
+        "phonetic": "/triː/",
+        "imagePath": "example/park/words/tree.png",
+        "audioPath": "example/park/words/tree.mp3",
+        "phrase": "a tall tree",
+        "phraseChinese": "一棵高大的树"
+      },
+      "options": [
+        "example/park/words/tree.png",
+        "example/park/words/bike.png",
+        "example/park/words/road.png"
+      ],
+      "answer": [
+        "example/park/words/tree.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-5",
+      "type": "PK-T2",
+      "itemId": "park-gate",
+      "word": {
+        "wordId": "park-gate",
+        "english": "gate",
+        "chinese": "大门",
+        "phonetic": "/ɡeɪt/",
+        "imagePath": "example/park/words/gate.png",
+        "audioPath": "example/park/words/gate.mp3",
+        "phrase": "a wooden gate",
+        "phraseChinese": "一扇木制大门"
+      },
+      "options": [
+        "example/park/words/bench.png",
+        "example/park/words/gate.png",
+        "example/park/words/pond.png"
+      ],
+      "answer": [
+        "example/park/words/gate.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-6",
+      "type": "PK-T4",
+      "itemId": "park-boat",
+      "word": {
+        "wordId": "park-boat",
+        "english": "boat",
+        "chinese": "小船",
+        "phonetic": "/bəʊt/",
+        "imagePath": "example/park/words/boat.png",
+        "audioPath": "example/park/words/boat.mp3",
+        "phrase": "a paper boat",
+        "phraseChinese": "一只纸船"
+      },
+      "options": [
+        "hill",
+        "pond",
+        "road",
+        "boat"
+      ],
+      "answer": [
+        "boat"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-7",
+      "type": "PK-T4",
+      "itemId": "park-road",
+      "word": {
+        "wordId": "park-road",
+        "english": "road",
+        "chinese": "道路",
+        "phonetic": "/rəʊd/",
+        "imagePath": "example/park/words/road.png",
+        "audioPath": "example/park/words/road.mp3",
+        "phrase": "a quiet road",
+        "phraseChinese": "一条安静的路"
+      },
+      "options": [
+        "pond",
+        "bridge",
+        "gate",
+        "road"
+      ],
+      "answer": [
+        "road"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-8",
+      "type": "PK-T2",
+      "itemId": "park-bench",
+      "word": {
+        "wordId": "park-bench",
+        "english": "bench",
+        "chinese": "长椅",
+        "phonetic": "/bentʃ/",
+        "imagePath": "example/park/words/bench.png",
+        "audioPath": "example/park/words/bench.mp3",
+        "phrase": "a green bench",
+        "phraseChinese": "一把绿色的长椅"
+      },
+      "options": [
+        "example/park/words/road.png",
+        "example/park/words/bench.png",
+        "example/park/words/bike.png"
+      ],
+      "answer": [
+        "example/park/words/bench.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-9",
+      "type": "PK-T2",
+      "itemId": "park-bridge",
+      "word": {
+        "wordId": "park-bridge",
+        "english": "bridge",
+        "chinese": "桥",
+        "phonetic": "/brɪdʒ/",
+        "imagePath": "example/park/words/bridge.png",
+        "audioPath": "example/park/words/bridge.mp3",
+        "phrase": "a stone bridge",
+        "phraseChinese": "一座石桥"
+      },
+      "options": [
+        "example/park/words/hill.png",
+        "example/park/words/bridge.png",
+        "example/park/words/bench.png"
+      ],
+      "answer": [
+        "example/park/words/bridge.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-10",
+      "type": "PK-T4",
+      "itemId": "park-hill",
+      "word": {
+        "wordId": "park-hill",
+        "english": "hill",
+        "chinese": "小山",
+        "phonetic": "/hɪl/",
+        "imagePath": "example/park/words/hill.png",
+        "audioPath": "example/park/words/hill.mp3",
+        "phrase": "a grassy hill",
+        "phraseChinese": "一座长满草的小山"
+      },
+      "options": [
+        "hill",
+        "tree",
+        "pond",
+        "road"
+      ],
+      "answer": [
+        "hill"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-11",
+      "type": "PK-T2",
+      "itemId": "park-bike",
+      "word": {
+        "wordId": "park-bike",
+        "english": "bike",
+        "chinese": "自行车",
+        "phonetic": "/baɪk/",
+        "imagePath": "example/park/words/bike.png",
+        "audioPath": "example/park/words/bike.mp3",
+        "phrase": "a blue bike",
+        "phraseChinese": "一辆蓝色的自行车"
+      },
+      "options": [
+        "example/park/words/bike.png",
+        "example/park/words/pond.png",
+        "example/park/words/gate.png"
+      ],
+      "answer": [
+        "example/park/words/bike.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-12",
+      "type": "PK-T2",
+      "itemId": "park-house",
+      "word": {
+        "wordId": "park-house",
+        "english": "house",
+        "chinese": "房子",
+        "phonetic": "/haʊs/",
+        "imagePath": "example/park/words/house.png",
+        "audioPath": "example/park/words/house.mp3",
+        "phrase": "a little house",
+        "phraseChinese": "一座小房子"
+      },
+      "options": [
+        "example/park/words/hill.png",
+        "example/park/words/house.png",
+        "example/park/words/pond.png"
+      ],
+      "answer": [
+        "example/park/words/house.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-13",
+      "type": "PK-T2",
+      "itemId": "park-pond",
+      "word": {
+        "wordId": "park-pond",
+        "english": "pond",
+        "chinese": "池塘",
+        "phonetic": "/pɒnd/",
+        "imagePath": "example/park/words/pond.png",
+        "audioPath": "example/park/words/pond.mp3",
+        "phrase": "a round pond",
+        "phraseChinese": "一个圆形的池塘"
+      },
+      "options": [
+        "example/park/words/bike.png",
+        "example/park/words/pond.png",
+        "example/park/words/gate.png"
+      ],
+      "answer": [
+        "example/park/words/pond.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-14",
+      "type": "PK-T4",
+      "itemId": "park-tree",
+      "word": {
+        "wordId": "park-tree",
+        "english": "tree",
+        "chinese": "树",
+        "phonetic": "/triː/",
+        "imagePath": "example/park/words/tree.png",
+        "audioPath": "example/park/words/tree.mp3",
+        "phrase": "a tall tree",
+        "phraseChinese": "一棵高大的树"
+      },
+      "options": [
+        "bridge",
+        "bench",
+        "tree",
+        "boat"
+      ],
+      "answer": [
+        "tree"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-15",
+      "type": "PK-T2",
+      "itemId": "park-gate",
+      "word": {
+        "wordId": "park-gate",
+        "english": "gate",
+        "chinese": "大门",
+        "phonetic": "/ɡeɪt/",
+        "imagePath": "example/park/words/gate.png",
+        "audioPath": "example/park/words/gate.mp3",
+        "phrase": "a wooden gate",
+        "phraseChinese": "一扇木制大门"
+      },
+      "options": [
+        "example/park/words/gate.png",
+        "example/park/words/tree.png",
+        "example/park/words/house.png"
+      ],
+      "answer": [
+        "example/park/words/gate.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-16",
+      "type": "PK-T5",
+      "itemId": "park-boat",
+      "word": {
+        "wordId": "park-boat",
+        "english": "boat",
+        "chinese": "小船",
+        "phonetic": "/bəʊt/",
+        "imagePath": "example/park/words/boat.png",
+        "audioPath": "example/park/words/boat.mp3",
+        "phrase": "a paper boat",
+        "phraseChinese": "一只纸船"
+      },
+      "left": [
+        "tree",
+        "pond",
+        "boat"
+      ],
+      "options": [
+        "池塘",
+        "树",
+        "小船"
+      ],
+      "answer": [
+        "树",
+        "池塘",
+        "小船"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-17",
+      "type": "PK-T2",
+      "itemId": "park-road",
+      "word": {
+        "wordId": "park-road",
+        "english": "road",
+        "chinese": "道路",
+        "phonetic": "/rəʊd/",
+        "imagePath": "example/park/words/road.png",
+        "audioPath": "example/park/words/road.mp3",
+        "phrase": "a quiet road",
+        "phraseChinese": "一条安静的路"
+      },
+      "options": [
+        "example/park/words/house.png",
+        "example/park/words/road.png",
+        "example/park/words/bench.png"
+      ],
+      "answer": [
+        "example/park/words/road.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-18",
+      "type": "PK-T4",
+      "itemId": "park-bench",
+      "word": {
+        "wordId": "park-bench",
+        "english": "bench",
+        "chinese": "长椅",
+        "phonetic": "/bentʃ/",
+        "imagePath": "example/park/words/bench.png",
+        "audioPath": "example/park/words/bench.mp3",
+        "phrase": "a green bench",
+        "phraseChinese": "一把绿色的长椅"
+      },
+      "options": [
+        "hill",
+        "bike",
+        "tree",
+        "bench"
+      ],
+      "answer": [
+        "bench"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-19",
+      "type": "PK-T2",
+      "itemId": "park-bridge",
+      "word": {
+        "wordId": "park-bridge",
+        "english": "bridge",
+        "chinese": "桥",
+        "phonetic": "/brɪdʒ/",
+        "imagePath": "example/park/words/bridge.png",
+        "audioPath": "example/park/words/bridge.mp3",
+        "phrase": "a stone bridge",
+        "phraseChinese": "一座石桥"
+      },
+      "options": [
+        "example/park/words/boat.png",
+        "example/park/words/bridge.png",
+        "example/park/words/bench.png"
+      ],
+      "answer": [
+        "example/park/words/bridge.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-20",
+      "type": "PK-T5",
+      "itemId": "park-hill",
+      "word": {
+        "wordId": "park-hill",
+        "english": "hill",
+        "chinese": "小山",
+        "phonetic": "/hɪl/",
+        "imagePath": "example/park/words/hill.png",
+        "audioPath": "example/park/words/hill.mp3",
+        "phrase": "a grassy hill",
+        "phraseChinese": "一座长满草的小山"
+      },
+      "left": [
+        "boat",
+        "pond",
+        "hill"
+      ],
+      "options": [
+        "小山",
+        "小船",
+        "池塘"
+      ],
+      "answer": [
+        "小船",
+        "池塘",
+        "小山"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-21",
+      "type": "PK-T5",
+      "itemId": "park-bike",
+      "word": {
+        "wordId": "park-bike",
+        "english": "bike",
+        "chinese": "自行车",
+        "phonetic": "/baɪk/",
+        "imagePath": "example/park/words/bike.png",
+        "audioPath": "example/park/words/bike.mp3",
+        "phrase": "a blue bike",
+        "phraseChinese": "一辆蓝色的自行车"
+      },
+      "left": [
+        "pond",
+        "bike",
+        "road"
+      ],
+      "options": [
+        "自行车",
+        "池塘",
+        "道路"
+      ],
+      "answer": [
+        "池塘",
+        "自行车",
+        "道路"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-22",
+      "type": "PK-T4",
+      "itemId": "park-house",
+      "word": {
+        "wordId": "park-house",
+        "english": "house",
+        "chinese": "房子",
+        "phonetic": "/haʊs/",
+        "imagePath": "example/park/words/house.png",
+        "audioPath": "example/park/words/house.mp3",
+        "phrase": "a little house",
+        "phraseChinese": "一座小房子"
+      },
+      "options": [
+        "house",
+        "bench",
+        "road",
+        "boat"
+      ],
+      "answer": [
+        "house"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-23",
+      "type": "PK-T2",
+      "itemId": "park-pond",
+      "word": {
+        "wordId": "park-pond",
+        "english": "pond",
+        "chinese": "池塘",
+        "phonetic": "/pɒnd/",
+        "imagePath": "example/park/words/pond.png",
+        "audioPath": "example/park/words/pond.mp3",
+        "phrase": "a round pond",
+        "phraseChinese": "一个圆形的池塘"
+      },
+      "options": [
+        "example/park/words/pond.png",
+        "example/park/words/bench.png",
+        "example/park/words/hill.png"
+      ],
+      "answer": [
+        "example/park/words/pond.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-24",
+      "type": "PK-T4",
+      "itemId": "park-tree",
+      "word": {
+        "wordId": "park-tree",
+        "english": "tree",
+        "chinese": "树",
+        "phonetic": "/triː/",
+        "imagePath": "example/park/words/tree.png",
+        "audioPath": "example/park/words/tree.mp3",
+        "phrase": "a tall tree",
+        "phraseChinese": "一棵高大的树"
+      },
+      "options": [
+        "pond",
+        "bench",
+        "tree",
+        "gate"
+      ],
+      "answer": [
+        "tree"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-25",
+      "type": "PK-T5",
+      "itemId": "park-gate",
+      "word": {
+        "wordId": "park-gate",
+        "english": "gate",
+        "chinese": "大门",
+        "phonetic": "/ɡeɪt/",
+        "imagePath": "example/park/words/gate.png",
+        "audioPath": "example/park/words/gate.mp3",
+        "phrase": "a wooden gate",
+        "phraseChinese": "一扇木制大门"
+      },
+      "left": [
+        "gate",
+        "bike",
+        "hill"
+      ],
+      "options": [
+        "自行车",
+        "大门",
+        "小山"
+      ],
+      "answer": [
+        "大门",
+        "自行车",
+        "小山"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-26",
+      "type": "PK-T4",
+      "itemId": "park-boat",
+      "word": {
+        "wordId": "park-boat",
+        "english": "boat",
+        "chinese": "小船",
+        "phonetic": "/bəʊt/",
+        "imagePath": "example/park/words/boat.png",
+        "audioPath": "example/park/words/boat.mp3",
+        "phrase": "a paper boat",
+        "phraseChinese": "一只纸船"
+      },
+      "options": [
+        "bench",
+        "house",
+        "pond",
+        "boat"
+      ],
+      "answer": [
+        "boat"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-27",
+      "type": "PK-T2",
+      "itemId": "park-road",
+      "word": {
+        "wordId": "park-road",
+        "english": "road",
+        "chinese": "道路",
+        "phonetic": "/rəʊd/",
+        "imagePath": "example/park/words/road.png",
+        "audioPath": "example/park/words/road.mp3",
+        "phrase": "a quiet road",
+        "phraseChinese": "一条安静的路"
+      },
+      "options": [
+        "example/park/words/road.png",
+        "example/park/words/house.png",
+        "example/park/words/hill.png"
+      ],
+      "answer": [
+        "example/park/words/road.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-28",
+      "type": "PK-T4",
+      "itemId": "park-bench",
+      "word": {
+        "wordId": "park-bench",
+        "english": "bench",
+        "chinese": "长椅",
+        "phonetic": "/bentʃ/",
+        "imagePath": "example/park/words/bench.png",
+        "audioPath": "example/park/words/bench.mp3",
+        "phrase": "a green bench",
+        "phraseChinese": "一把绿色的长椅"
+      },
+      "options": [
+        "bench",
+        "boat",
+        "pond",
+        "bike"
+      ],
+      "answer": [
+        "bench"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-29",
+      "type": "PK-T2",
+      "itemId": "park-bridge",
+      "word": {
+        "wordId": "park-bridge",
+        "english": "bridge",
+        "chinese": "桥",
+        "phonetic": "/brɪdʒ/",
+        "imagePath": "example/park/words/bridge.png",
+        "audioPath": "example/park/words/bridge.mp3",
+        "phrase": "a stone bridge",
+        "phraseChinese": "一座石桥"
+      },
+      "options": [
+        "example/park/words/gate.png",
+        "example/park/words/bridge.png",
+        "example/park/words/pond.png"
+      ],
+      "answer": [
+        "example/park/words/bridge.png"
+      ]
+    },
+    {
+      "questionId": "c6329c7caf2483fa28ad6948c849b953-30",
+      "type": "PK-T5",
+      "itemId": "park-hill",
+      "word": {
+        "wordId": "park-hill",
+        "english": "hill",
+        "chinese": "小山",
+        "phonetic": "/hɪl/",
+        "imagePath": "example/park/words/hill.png",
+        "audioPath": "example/park/words/hill.mp3",
+        "phrase": "a grassy hill",
+        "phraseChinese": "一座长满草的小山"
+      },
+      "left": [
+        "hill",
+        "road",
+        "house"
+      ],
+      "options": [
+        "道路",
+        "小山",
+        "房子"
+      ],
+      "answer": [
+        "小山",
+        "道路",
+        "房子"
+      ]
+    }
+  ]
+}

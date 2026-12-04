@@ -1,0 +1,60 @@
+plugins {
+    id 'com.android.library'
+    id 'org.jetbrains.kotlin.android'
+}
+kotlin { jvmToolchain(17) }
+
+def exportDir = gradle.ext.forestExport
+def props = new Properties()
+def propFile = new File(exportDir, 'proj/gradle.properties')
+if (propFile.isFile()) propFile.withInputStream { props.load(it) }
+def enginePath = providers.gradleProperty('cocosEngine').getOrElse(props.getProperty('COCOS_ENGINE_PATH', ''))
+if (!enginePath || !new File(enginePath, 'cocos/platform/android/java/src').isDirectory()) {
+    throw new GradleException('Export the forest with Creator 3.8.8 or pass -PcocosEngine=<engine/native>')
+}
+def platform = new File(enginePath, 'cocos/platform/android')
+def nativeOut = layout.buildDirectory.dir('generated/forest/jniLibs')
+def apkOverride = providers.gradleProperty('forestApk')
+def apks = apkOverride.isPresent() ? files(rootProject.file(apkOverride.get())) :
+        fileTree(new File(exportDir, 'proj/build')) { include '**/outputs/apk/debug/*.apk' }
+
+def extractNative = tasks.register('extractForestLibraries', Sync) {
+    inputs.files(apks)
+    inputs.file(new File(exportDir, 'data/main.js'))
+    from({
+        if (apks.files.size() != 1 || !apks.singleFile.isFile()) {
+            throw new GradleException('Build the standalone forest APK first or pass -PforestApk=<APK>.')
+        }
+        def apk = apks.singleFile
+        new java.util.zip.ZipFile(apk).withCloseable { zip ->
+            if (!zip.getEntry('lib/arm64-v8a/libcocos.so')) {
+                throw new GradleException('The standalone APK is missing lib/arm64-v8a/libcocos.so.')
+            }
+        }
+        zipTree(apk)
+    }) {
+        include 'lib/*/*.so'
+        eachFile { path = path.substring('lib/'.length()) }
+        includeEmptyDirs = false
+    }
+    into nativeOut
+}
+android {
+    // The exported Java sources use com.cocos.lib.R and BuildConfig.
+    namespace = 'com.cocos.lib'
+    buildFeatures { buildConfig = true }
+    sourceSets.main {
+        java.srcDir new File(platform, 'java/src')
+        res.srcDir new File(platform, 'libcocos2dx/src/main/res')
+        assets.srcDir new File(exportDir, 'data')
+        jniLibs.srcDir nativeOut
+    }
+    defaultConfig { consumerProguardFiles 'consumer-rules.pro' }
+}
+tasks.matching { it.name ==~ /merge.*JniLibFolders/ }.configureEach { dependsOn extractNative }
+dependencies {
+    implementation fileTree(dir: new File(platform, 'java/libs'), include: ['*.jar'])
+    implementation project(':feature-fun')
+    implementation project(':core-assets')
+    implementation project(':core-ui')
+}

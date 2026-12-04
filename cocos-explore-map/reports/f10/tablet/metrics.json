@@ -1,0 +1,9 @@
+{
+  "role": "tablet",
+  "coldStartActivityMs": 3029,
+  "preparationTapToForestFrameMs": 15059,
+  "todayQuestions": 54,
+  "completedPlanDays": 1,
+  "studyMs": 281126,
+  "funMs": 48177
+}

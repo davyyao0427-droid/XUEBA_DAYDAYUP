@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice_exit">←　退出</string>
+    <string name="practice_me">我</string>
+    <string name="practice_opponent">对手</string>
+    <string name="practice_sprite">出战精灵</string>
+    <string name="practice_audio">播放发音</string>
+    <string name="practice_progress">%1$d / %2$d</string>
+    <string name="practice_flip">点一下翻开卡片</string>
+    <string name="practice_flip_card">词卡 %1$d</string>
+    <string name="practice_listen">听一听，选出正确的图片</string>
+    <string name="practice_match_image">把图片和单词连起来</string>
+    <string name="practice_name_image">这是什么？</string>
+    <string name="practice_match_words">把单词和意思连起来</string>
+    <string name="practice_translate">这句话是什么意思？</string>
+    <string name="practice_sort">把词块排成正确的句子</string>
+    <string name="practice_undo">撤销</string>
+    <string name="practice_image_option">图片 %1$d，%2$s</string>
+    <string name="practice_correct">✓　%1$s</string>
+    <string name="practice_incorrect">正确答案是 %1$s</string>
+    <string name="practice_wrong_revisit">正确答案是 %1$s，待会儿再试一次</string>
+    <string name="practice_empty_slot">···</string>
+</resources>

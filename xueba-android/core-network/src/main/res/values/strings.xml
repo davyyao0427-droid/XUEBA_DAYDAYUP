@@ -1,0 +1,24 @@
+<resources>
+    <string name="network_sign_in">登录已失效，请重新登录</string>
+    <string name="network_banned">账号已被禁用</string>
+    <string name="network_feature_unavailable">当前账号暂未开放此功能</string>
+    <string name="network_strict_day">今天是学习日，周末再来玩吧</string>
+    <string name="network_out_of_window">当前不在允许的趣味练时段</string>
+    <string name="network_fun_time_used_up">今天的趣味练时间已用完</string>
+    <string name="network_study_first">先完成今天的学习计划吧</string>
+    <string name="network_plan_not_done">请先完成今日计划</string>
+    <string name="network_exchange_conflict">请刷新卡册，重新确认兑换</string>
+    <string name="network_unknown">请求失败，请稍后再试</string>
+    <string name="network_service_unavailable">服务暂不可用，请重试</string>
+    <string name="network_material_not_owned">你没有这只材料精灵</string>
+    <string name="network_material_consumed">这只材料精灵已经被消耗</string>
+    <string name="network_material_level">只有一级精灵可以用作材料</string>
+    <string name="network_material_xp">材料精灵的经验必须为零</string>
+    <string name="network_material_active">请先替换出战中的材料精灵</string>
+    <string name="network_material_rarity">请选择相同稀有度的材料</string>
+    <string name="network_material_count">材料数量与兑换要求不符</string>
+    <string name="network_material_last_copy">每个材料卡种至少要留一只</string>
+    <string name="network_target_rarity">目标精灵与材料稀有度不同</string>
+    <string name="network_target_unseen">请先在趣味练中遇见目标精灵</string>
+    <string name="network_target_owned">你已经拥有目标精灵</string>
+</resources>

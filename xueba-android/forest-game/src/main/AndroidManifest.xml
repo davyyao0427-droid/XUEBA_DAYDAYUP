@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <application>
+        <meta-data android:name="android.app.lib_name" android:value="cocos" />
+        <activity android:name="cn.xueba.client.game.ForestActivity"
+            android:enableOnBackInvokedCallback="true" android:process=":game"
+            android:exported="false" android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize"
+            android:theme="@android:style/Theme.NoTitleBar.Fullscreen" />
+        <activity android:name="com.cocos.lib.CocosEditBoxActivity" android:process=":game"
+            android:exported="false" android:screenOrientation="behind"
+            android:configChanges="orientation|keyboardHidden|screenSize|screenLayout|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
+    </application>
+</manifest>

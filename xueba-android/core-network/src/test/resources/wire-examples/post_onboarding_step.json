@@ -1,0 +1,16 @@
+{
+  "newUser": false,
+  "profile": {
+    "role": "student",
+    "grade": 4,
+    "bookId": null,
+    "trainerId": null,
+    "skinId": null,
+    "nickname": null,
+    "onboardingStep": 1,
+    "experimentGroup": "full",
+    "membershipTier": null,
+    "membershipExpiresAt": null,
+    "activeSprite": null
+  }
+}
