@@ -1,0 +1,128 @@
+
+> cocos-explore-map@0.1.0 test
+> node --import ./tests/_loader.mjs --test tests/*.test.ts
+
+TAP version 13
+# (node:14934) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<home>/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/assets.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <workspace>/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: companion catalog has 96 entries with 5 attributes
+ok 1 - companion catalog has 96 entries with 5 attributes
+  ---
+  duration_ms: 2.884333
+  type: 'test'
+  ...
+# Subtest: every companion has a 1024x512 atlas and animations.json
+ok 2 - every companion has a 1024x512 atlas and animations.json
+  ---
+  duration_ms: 119.726584
+  type: 'test'
+  ...
+# Subtest: trainers: 2 skins x 4 atlases (1536x1024) + manifest
+ok 3 - trainers: 2 skins x 4 atlases (1536x1024) + manifest
+  ---
+  duration_ms: 20.27825
+  type: 'test'
+  ...
+# Subtest: each trainer manifest resolves to four distinct PNG portraits
+ok 4 - each trainer manifest resolves to four distinct PNG portraits
+  ---
+  duration_ms: 3.665125
+  type: 'test'
+  ...
+# Subtest: forest textures and music present
+ok 5 - forest textures and music present
+  ---
+  duration_ms: 0.298916
+  type: 'test'
+  ...
+# Subtest: the five companion attributes have usable icons and VFX shapes
+ok 6 - the five companion attributes have usable icons and VFX shapes
+  ---
+  duration_ms: 2.888
+  type: 'test'
+  ...
+# Subtest: the shared atlas excludes restricted sprites and the altar embeds four replacement textures
+ok 7 - the shared atlas excludes restricted sprites and the altar embeds four replacement textures
+  ---
+  duration_ms: 1.061208
+  type: 'test'
+  ...
+# (node:14935) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<home>/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/camera.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <workspace>/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: default camera follows the original orbit above and behind the spawn
+ok 8 - default camera follows the original orbit above and behind the spawn
+  ---
+  duration_ms: 0.501333
+  type: 'test'
+  ...
+# Subtest: follow converges at the horizontal and vertical rates regardless of tick frequency
+ok 9 - follow converges at the horizontal and vertical rates regardless of tick frequency
+  ---
+  duration_ms: 0.183708
+  type: 'test'
+  ...
+# Subtest: drag and wheel clamp pitch and orbit distance
+ok 10 - drag and wheel clamp pitch and orbit distance
+  ---
+  duration_ms: 0.098916
+  type: 'test'
+  ...
+# Subtest: an intervening ridge lifts the camera and the lift relaxes after clearing it
+ok 11 - an intervening ridge lifts the camera and the lift relaxes after clearing it
+  ---
+  duration_ms: 0.100583
+  type: 'test'
+  ...
+# (node:14936) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file://<home>/Documents/%E4%B9%B1%E4%B8%83%E5%85%AB%E7%B3%9F%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BB%BB%E5%8A%A1Codex/cocos-explore-map/tests/terrain.test.ts is not specified and it doesn't parse as CommonJS.
+# Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+# To eliminate this warning, add "type": "module" to <workspace>/cocos-explore-map/package.json.
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: the 192 m crop at spawn contains the three routes and three complete ponds
+ok 12 - the 192 m crop at spawn contains the three routes and three complete ponds
+  ---
+  duration_ms: 8.37875
+  type: 'test'
+  ...
+# Subtest: the ridge maps noise monotonically to 18–26 m, with the original smoothstep transition
+ok 13 - the ridge maps noise monotonically to 18–26 m, with the original smoothstep transition
+  ---
+  duration_ms: 8.81975
+  type: 'test'
+  ...
+# Subtest: serialized ridge vertices preserve the measured seed relief at the low, middle and high points
+ok 14 - serialized ridge vertices preserve the measured seed relief at the low, middle and high points
+  ---
+  duration_ms: 3.877875
+  type: 'test'
+  ...
+# Subtest: crop translation is the nearest feasible point and respects the 30 m cap
+ok 15 - crop translation is the nearest feasible point and respects the 30 m cap
+  ---
+  duration_ms: 0.537834
+  type: 'test'
+  ...
+# Subtest: the exported height field reaches the repaired plateau and all three route nodes
+ok 16 - the exported height field reaches the repaired plateau and all three route nodes
+  ---
+  duration_ms: 19.172375
+  type: 'test'
+  ...
+# Subtest: every prop uses its instance height and every active collider shares the exported top
+ok 17 - every prop uses its instance height and every active collider shares the exported top
+  ---
+  duration_ms: 16.3385
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 239.509958

@@ -1,0 +1,9 @@
+POPULATION {"boss":1,"altar":10,"greed":1,"challenge":2,"cursed":1,"freechest":4,"cursedchest":4,"cage":2,"berry":4,"chest":26,"rock":11,"shroom":7}
+CHEST_OPEN {"phase":"reward","gold":0,"hp":100,"position":[-37.655104291450215,18.43986131867883,61.115769306776365],"site":29,"kind":"open","used":true,"stars":24,"lidDegrees":-109,"flightHeight":-0.0642431346360226,"cooldown":0}
+CHEST_REWARD {"offered":["ring-stone","thorn-plate","hearth-seed"],"chosen":"ring-stone","wrongRequeued":true,"notes":[784,988,1175,1568]}
+GOLD_ALTAR ["blessing-attackSpeed","blessing-area"]
+ROCK {"phase":"play","gold":10,"hp":100,"position":[90.5863321442129,13.827409995929276,15.43765712579579],"site":55,"kind":"smash","used":true,"stars":14,"flightHeight":0.04270944569494972,"cooldown":0}
+BERRY {"phase":"play","gold":10,"hp":80,"position":[-40.56223049007583,13.746625066243306,42.68167193829053],"site":25,"kind":"heal","used":true,"stars":16,"flightHeight":-0.08727023630544473,"cooldown":0}
+SHROOM {"phase":"play","gold":10,"hp":80,"position":[48.20490305482229,18.573218410664982,-38.427448412906294],"site":66,"kind":"pad","used":false,"stars":16,"flightHeight":4.6724688592857255,"cooldown":24.81739999997615}
+LANDING_ERROR_METRES 0
+RESULT {"research":[[165,25]],"difficulty":1.35,"events":[{"type":"altar-wave","count":6,"roster":true},{"type":"challenge","count":11,"roster":true},{"type":"ambush","count":6,"tint":"#9a65ff","roster":true}],"challengeChest":{"added":1,"kind":"freechest","dx":2.5,"dz":2.5},"errors":[],"external":[]}

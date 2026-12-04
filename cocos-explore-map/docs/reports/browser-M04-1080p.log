@@ -1,0 +1,9 @@
+CANVAS [ 1280, 960 ]
+WARNING Unexpected screen orientation: 13
+RENDERER [
+  1920,
+  1080,
+  'ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)'
+]
+FPS {"seconds":10.012400000035763,"frames":601,"moving":600,"fps":60.02556829509941,"medianMs":16.69999998807907,"p95Ms":18.30000001192093}
+RESULT {"errors":[],"external":[],"warnings":1}

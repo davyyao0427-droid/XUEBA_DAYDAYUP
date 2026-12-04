@@ -1,0 +1,1430 @@
+init **** success
+Arguments:
+  /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator: true
+  no-sandbox: true
+  project: <workspace>/cocos-explore-map
+  build: platform=web-desktop;debug=true;outputName=web-desktop
+  dev: false
+  home: <home>/.CocosCreator
+ 
+[Package] metrics@1.0.0 enable
+[Package] menu@1.0.0 enable
+[Package] profile@1.0.0 enable
+[Package] project@1.0.6 enable
+[Package] messages@1.0.0 enable
+[Package] utils@1.0.0 enable
+[Package] program@1.0.4 enable
+[Package] tester@1.0.0 enable
+Failed to connect to login server: connect EPERM 124.174.95.120:443 - Local (0.0.0.0:0)
+Failed to connect to login server: connect EPERM 124.174.95.120:443 - Local (0.0.0.0:0)
+[Package] information@1.0.1 enable
+[Package] preferences@1.0.0 enable
+[EditorQuickCompiler]Version information looks good.
+Note, quick compiler does not get launched.
+engine:compile-builtin-engine-success (71ms)
+Load engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine
+Register native engine in /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine/native
+[Package] engine@1.0.12 enable
+[Package] programming@1.0.0 enable
+[Package] window@1.0.0 enable
+Request namespace: device-list
+[Package] device@1.0.1 enable
+[Package] ui-kit@1.0.1 enable
+[Package] asset-db@1.0.0 enable
+[Package] scene@1.0.3 enable
+[Package] server@1.0.0 enable
+[Package] preview@1.0.1 enable
+Preview import map: {
+  "imports": {
+    "cc": "cce:/internal/x/cc",
+    "cc/env": "cc/editor/populate-internal-constants",
+    "cce.env": "cc/editor/populate-internal-constants",
+    "cc/userland/macro": "./userland/macro"
+  }
+}
+[Package] animator@1.0.0 enable
+[Build] internalRegister pkg(scene) in android platform success!
+[Package] builder@1.3.9 enable
+[Build] internalRegister pkg(scene) in google-play platform success!
+[Build] internalRegister pkg(scene) in ohos platform success!
+[Build] internalRegister pkg(scene) in harmonyos-next platform success!
+[Build] internalRegister pkg(scene) in huawei-agc platform success!
+[Build] internalRegister pkg(scene) in ios platform success!
+[Build] internalRegister pkg(scene) in windows platform success!
+[Build] internalRegister pkg(scene) in mac platform success!
+平台 linux 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(scene) in openpaas platform success!
+[Build] internalRegister pkg(scene) in gi-bytedance platform success!
+[Build] internalRegister pkg(scene) in gi-yalla platform success!
+[Build] internalRegister pkg(scene) in playable platform success!
+[Build] internalRegister pkg(scene) in alipay-mini-game platform success!
+平台 taobao-creative-app 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(scene) in taobao-mini-game platform success!
+[Build] internalRegister pkg(scene) in bytedance-mini-game platform success!
+[Build] internalRegister pkg(scene) in oppo-mini-game platform success!
+[Build] internalRegister pkg(scene) in huawei-quick-game platform success!
+[Build] internalRegister pkg(scene) in migu-mini-game platform success!
+[Build] internalRegister pkg(scene) in honor-mini-game platform success!
+[Build] internalRegister pkg(scene) in vivo-mini-game platform success!
+[Build] internalRegister pkg(scene) in xiaomi-quick-game platform success!
+平台 baidu-mini-game 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(scene) in wechatgame platform success!
+平台 wechatprogram 不存在，不支持向该平台注册任何内容
+平台 link-sure 不存在，不支持向该平台注册任何内容
+平台 qtt 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(scene) in fb-instant-games platform success!
+[Build] internalRegister pkg(scene) in web-desktop platform success!
+[Build] internalRegister pkg(scene) in web-mobile platform success!
+[Build] internalRegister pkg(scene) in cocos-runtime platform success!
+[Build] internalRegister pkg(scene) in platform-example platform success!
+[Build] internalRegister pkg(scene) in online platform success!
+[Build] internalRegister pkg(scene) in xr-meta platform success!
+[Build] internalRegister pkg(scene) in xr-huaweivr platform success!
+[Build] internalRegister pkg(scene) in xr-pico platform success!
+[Build] internalRegister pkg(scene) in xr-rokid platform success!
+[Build] internalRegister pkg(scene) in xr-monado platform success!
+[Build] internalRegister pkg(scene) in xr-spaces platform success!
+[Build] internalRegister pkg(scene) in xr-seed platform success!
+[Build] internalRegister pkg(scene) in ar-android platform success!
+[Build] internalRegister pkg(scene) in ar-ios platform success!
+[Build] internalRegister pkg(scene) in xr-gsxr platform success!
+[Build] internalRegister pkg(scene) in xr-yvr platform success!
+[Build] internalRegister pkg(scene) in xr-htc platform success!
+[Build] internalRegister pkg(scene) in xr-iqiyi platform success!
+[Build] internalRegister pkg(scene) in xr-skyworth platform success!
+[Build] internalRegister pkg(scene) in xr-ffalcon platform success!
+[Build] internalRegister pkg(scene) in xr-nreal platform success!
+[Build] internalRegister pkg(scene) in xr-inmo platform success!
+[Build] internalRegister pkg(scene) in xr-lenovo platform success!
+平台 android-hmi 不存在，不支持向该平台注册任何内容
+[Build-plugin] register pkg scene: 19ms
+Builder PluginManager init: 20ms
+[Package] shortcuts@1.0.1 enable
+[Package] animation-graph@1.0.0 enable
+[Package] about@1.0.0 enable
+[Package] assets@1.0.0 enable
+[Package] console@1.0.0 enable
+[Package] crash-reporter@1.0.0 enable
+[Package] extension@3.1.4 enable
+[Package] feedback@1.0.0 enable
+[Package] hierarchy@1.0.0 enable
+[Package] inspector@1.0.0 enable
+[Package] light-probe@1.0.4 enable
+[Package] lightmap@1.0.4 enable
+[Package] node-library@1.0.1 enable
+[Package] package-asset@1.0.3 enable
+[Package] process@1.0.0 enable
+[Package] reference-image@1.0.0 enable
+[Package] reflection-probe@1.0.4 enable
+[Package] engine-extends@1.0.0 enable
+[Package] adsense-h5g-plugin@1.0.1 enable
+[Build] internalRegister pkg(adsense-h5g-plugin) in android platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in google-play platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in ohos platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in harmonyos-next platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in huawei-agc platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in ios platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in windows platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in mac platform success!
+平台 linux 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(adsense-h5g-plugin) in openpaas platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in gi-bytedance platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in gi-yalla platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in playable platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in alipay-mini-game platform success!
+平台 taobao-creative-app 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(adsense-h5g-plugin) in taobao-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in bytedance-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in oppo-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in huawei-quick-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in migu-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in honor-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in vivo-mini-game platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xiaomi-quick-game platform success!
+平台 baidu-mini-game 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(adsense-h5g-plugin) in wechatgame platform success!
+平台 wechatprogram 不存在，不支持向该平台注册任何内容
+平台 link-sure 不存在，不支持向该平台注册任何内容
+平台 qtt 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(adsense-h5g-plugin) in fb-instant-games platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in web-desktop platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in web-mobile platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in cocos-runtime platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in platform-example platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in online platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-meta platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-huaweivr platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-pico platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-rokid platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-monado platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-spaces platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-seed platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in ar-android platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in ar-ios platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-gsxr platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-yvr platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-htc platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-iqiyi platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-skyworth platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-ffalcon platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-nreal platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-inmo platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in xr-lenovo platform success!
+平台 android-hmi 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(adsense-h5g-plugin) in web-desktop platform success!
+[Build] internalRegister pkg(adsense-h5g-plugin) in web-mobile platform success!
+[Build-plugin] register pkg adsense-h5g-plugin: 4ms
+[Package] alipay-mini-game@1.0.2 enable
+[Build] internalRegister pkg(alipay-mini-game) in alipay-mini-game platform success!
+[Build-plugin] register pkg alipay-mini-game: 2ms
+[Package] android@1.0.1 enable
+[Build] internalRegister pkg(android) in android platform success!
+[Build] internalRegister pkg(android) in huawei-agc platform success!
+[Build-plugin] register pkg android: 4ms
+[Package] bytedance-mini-game@1.0.3 enable
+[Build] internalRegister pkg(bytedance-mini-game) in bytedance-mini-game platform success!
+[Build-plugin] register pkg bytedance-mini-game: 3ms
+[Package] certificate@1.0.0 enable
+[Package] channel-upload-tools@1.0.0 enable
+[Package] fb-instant-games@1.0.0 enable
+[Build] internalRegister pkg(fb-instant-games) in fb-instant-games platform success!
+[Build-plugin] register pkg fb-instant-games: 3ms
+[Package] google-play@1.0.1 enable
+[Build] internalRegister pkg(google-play) in google-play platform success!
+[Build-plugin] register pkg google-play: 2ms
+[Package] harmonyos-next@1.0.0 enable
+[Build] internalRegister pkg(harmonyos-next) in harmonyos-next platform success!
+[Build-plugin] register pkg harmonyos-next: 3ms
+[Package] honor-mini-game@1.0.0 enable
+[Build] internalRegister pkg(honor-mini-game) in honor-mini-game platform success!
+[Build-plugin] register pkg honor-mini-game: 2ms
+[Package] huawei-agc@1.0.0 enable
+[Build] internalRegister pkg(huawei-agc) in huawei-agc platform success!
+[Build-plugin] register pkg huawei-agc: 1ms
+[Package] huawei-quick-game@1.0.3 enable
+[Build] internalRegister pkg(huawei-quick-game) in huawei-quick-game platform success!
+[Build-plugin] register pkg huawei-quick-game: 5ms
+[Package] ios@1.0.1 enable
+[Build] internalRegister pkg(ios) in ios platform success!
+[Build-plugin] register pkg ios: 2ms
+[Package] linux@1.0.0 enable
+平台 linux 不存在，无法添加该平台
+[Package] mac@1.0.0 enable
+[Build] internalRegister pkg(mac) in mac platform success!
+[Build-plugin] register pkg mac: 3ms
+[Package] migu-mini-game@1.0.0 enable
+[Build] internalRegister pkg(migu-mini-game) in migu-mini-game platform success!
+[Build-plugin] register pkg migu-mini-game: 2ms
+[33431:1130/151543.903824:ERROR:system_services.cc(34)] SetApplicationIsDaemon: Error Domain=NSOSStatusErrorDomain Code=-50 "paramErr: error in user parameter list" (-50)
+[Package] native@1.0.2 enable
+[Build] internalRegister pkg(native) in ios platform success!
+[Build] internalRegister pkg(native) in android platform success!
+[Build] internalRegister pkg(native) in huawei-agc platform success!
+[Build] internalRegister pkg(native) in windows platform success!
+[Build] internalRegister pkg(native) in mac platform success!
+[Build] internalRegister pkg(native) in google-play platform success!
+[Build] internalRegister pkg(native) in ohos platform success!
+[Build] internalRegister pkg(native) in harmonyos-next platform success!
+平台 linux 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(native) in xr-huaweivr platform success!
+[Build] internalRegister pkg(native) in xr-meta platform success!
+[Build] internalRegister pkg(native) in xr-pico platform success!
+[Build] internalRegister pkg(native) in xr-rokid platform success!
+[Build] internalRegister pkg(native) in xr-monado platform success!
+[Build] internalRegister pkg(native) in ar-android platform success!
+[Build] internalRegister pkg(native) in ar-ios platform success!
+[Build] internalRegister pkg(native) in xr-spaces platform success!
+[Build] internalRegister pkg(native) in xr-seed platform success!
+[Build] internalRegister pkg(native) in xr-gsxr platform success!
+[Build] internalRegister pkg(native) in xr-yvr platform success!
+[Build] internalRegister pkg(native) in xr-htc platform success!
+[Build] internalRegister pkg(native) in xr-iqiyi platform success!
+[Build] internalRegister pkg(native) in xr-skyworth platform success!
+[Build] internalRegister pkg(native) in xr-ffalcon platform success!
+[Build] internalRegister pkg(native) in xr-nreal platform success!
+[Build] internalRegister pkg(native) in xr-inmo platform success!
+[Build] internalRegister pkg(native) in xr-lenovo platform success!
+[Build-plugin] register pkg native: 3ms
+[Package] ohos@1.0.0 enable
+[Build] internalRegister pkg(ohos) in ohos platform success!
+[Build-plugin] register pkg ohos: 1ms
+init builder manager success
+[Package] oppo-mini-game@1.0.3 enable
+[Build] internalRegister pkg(oppo-mini-game) in oppo-mini-game platform success!
+[Build-plugin] register pkg oppo-mini-game: 2ms
+[Package] runtime-dev-tools@1.0.0 enable
+[Package] taobao-mini-game@1.0.1 enable
+[Build] internalRegister pkg(taobao-mini-game) in taobao-mini-game platform success!
+[Build-plugin] register pkg taobao-mini-game: 3ms
+[Package] vivo-mini-game@1.0.3 enable
+[Build] internalRegister pkg(vivo-mini-game) in vivo-mini-game platform success!
+[Build-plugin] register pkg vivo-mini-game: 4ms
+[Package] web-desktop@1.0.1 enable
+[Build] internalRegister pkg(web-desktop) in web-desktop platform success!
+[Build-plugin] register pkg web-desktop: 2ms
+[Package] web-mobile@1.0.1 enable
+[Build] internalRegister pkg(web-mobile) in web-mobile platform success!
+[Build-plugin] register pkg web-mobile: 2ms
+[Package] wechatgame@1.0.4 enable
+[Build] internalRegister pkg(wechatgame) in wechatgame platform success!
+[Build-plugin] register pkg wechatgame: 4ms
+[Package] wechatprogram@1.0.2 enable
+平台 wechatprogram 不存在，无法添加该平台
+[Package] windows@1.0.1 enable
+[Build-plugin] register pkg windows: 3ms
+[Package] xiaomi-quick-game@1.0.2 enable
+[Build] internalRegister pkg(xiaomi-quick-game) in xiaomi-quick-game platform success!
+[Build-plugin] register pkg xiaomi-quick-game: 3ms
+[RB] extension loaded v0.1.17 sha256=2b29a44cdea974847be961a22b003fbf17f92c42f0a20d16cda76b9eab7a88a1 path=<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge
+[Package] runtime-bridge@0.1.17 enable
+[Build] internalRegister pkg(runtime-bridge) in android platform success!
+[Build] internalRegister pkg(runtime-bridge) in google-play platform success!
+[Build] internalRegister pkg(runtime-bridge) in ohos platform success!
+[Build] internalRegister pkg(runtime-bridge) in harmonyos-next platform success!
+[Build] internalRegister pkg(runtime-bridge) in huawei-agc platform success!
+[Build] internalRegister pkg(runtime-bridge) in ios platform success!
+[Build] internalRegister pkg(runtime-bridge) in windows platform success!
+[Build] internalRegister pkg(runtime-bridge) in mac platform success!
+平台 linux 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(runtime-bridge) in openpaas platform success!
+[Build] internalRegister pkg(runtime-bridge) in gi-bytedance platform success!
+[Build] internalRegister pkg(runtime-bridge) in gi-yalla platform success!
+[Build] internalRegister pkg(runtime-bridge) in playable platform success!
+[Build] internalRegister pkg(runtime-bridge) in alipay-mini-game platform success!
+平台 taobao-creative-app 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(runtime-bridge) in taobao-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in bytedance-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in oppo-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in huawei-quick-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in migu-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in honor-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in vivo-mini-game platform success!
+[Build] internalRegister pkg(runtime-bridge) in xiaomi-quick-game platform success!
+平台 baidu-mini-game 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(runtime-bridge) in wechatgame platform success!
+平台 wechatprogram 不存在，不支持向该平台注册任何内容
+平台 link-sure 不存在，不支持向该平台注册任何内容
+平台 qtt 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(runtime-bridge) in fb-instant-games platform success!
+[Build] internalRegister pkg(runtime-bridge) in web-desktop platform success!
+[Build] internalRegister pkg(runtime-bridge) in web-mobile platform success!
+[Build] internalRegister pkg(runtime-bridge) in cocos-runtime platform success!
+[Build] internalRegister pkg(runtime-bridge) in platform-example platform success!
+[Build] internalRegister pkg(runtime-bridge) in online platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-meta platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-huaweivr platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-pico platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-rokid platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-monado platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-spaces platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-seed platform success!
+[Build] internalRegister pkg(runtime-bridge) in ar-android platform success!
+[Build] internalRegister pkg(runtime-bridge) in ar-ios platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-gsxr platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-yvr platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-htc platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-iqiyi platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-skyworth platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-ffalcon platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-nreal platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-inmo platform success!
+[Build] internalRegister pkg(runtime-bridge) in xr-lenovo platform success!
+平台 android-hmi 不存在，不支持向该平台注册任何内容
+[Build-plugin] register pkg runtime-bridge: 6ms
+[builder-ui] card-page 本地服务已启动: http://127.0.0.1:52727/builder-home/
+[builder-ui][ota] {"stage":"schedule","status":"started","env":"prod","intervalMs":3600000,"id":1,"at":"2026-11-30T15:15:44.616+08:00"}
+[Package] builder-ui@1.1.64 enable
+[Package] cocos-service@3.0.9 enable
+[Build] internalRegister pkg(cocos-service) in android platform success!
+[Build] internalRegister pkg(cocos-service) in google-play platform success!
+[Build] internalRegister pkg(cocos-service) in ohos platform success!
+[Build] internalRegister pkg(cocos-service) in harmonyos-next platform success!
+[Build] internalRegister pkg(cocos-service) in huawei-agc platform success!
+[Build] internalRegister pkg(cocos-service) in ios platform success!
+[Build] internalRegister pkg(cocos-service) in windows platform success!
+[Build] internalRegister pkg(cocos-service) in mac platform success!
+平台 linux 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(cocos-service) in openpaas platform success!
+[Build] internalRegister pkg(cocos-service) in gi-bytedance platform success!
+[Build] internalRegister pkg(cocos-service) in gi-yalla platform success!
+[Build] internalRegister pkg(cocos-service) in playable platform success!
+[Build] internalRegister pkg(cocos-service) in alipay-mini-game platform success!
+平台 taobao-creative-app 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(cocos-service) in taobao-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in bytedance-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in oppo-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in huawei-quick-game platform success!
+[Build] internalRegister pkg(cocos-service) in migu-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in honor-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in vivo-mini-game platform success!
+[Build] internalRegister pkg(cocos-service) in xiaomi-quick-game platform success!
+平台 baidu-mini-game 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(cocos-service) in wechatgame platform success!
+平台 wechatprogram 不存在，不支持向该平台注册任何内容
+平台 link-sure 不存在，不支持向该平台注册任何内容
+平台 qtt 不存在，不支持向该平台注册任何内容
+[Build] internalRegister pkg(cocos-service) in fb-instant-games platform success!
+[Build] internalRegister pkg(cocos-service) in web-desktop platform success!
+[Build] internalRegister pkg(cocos-service) in web-mobile platform success!
+[Build] internalRegister pkg(cocos-service) in cocos-runtime platform success!
+[Build] internalRegister pkg(cocos-service) in platform-example platform success!
+[Build] internalRegister pkg(cocos-service) in online platform success!
+[Build] internalRegister pkg(cocos-service) in xr-meta platform success!
+[Build] internalRegister pkg(cocos-service) in xr-huaweivr platform success!
+[Build] internalRegister pkg(cocos-service) in xr-pico platform success!
+[Build] internalRegister pkg(cocos-service) in xr-rokid platform success!
+[Build] internalRegister pkg(cocos-service) in xr-monado platform success!
+[Build] internalRegister pkg(cocos-service) in xr-spaces platform success!
+[Build] internalRegister pkg(cocos-service) in xr-seed platform success!
+[Build] internalRegister pkg(cocos-service) in ar-android platform success!
+[Build] internalRegister pkg(cocos-service) in ar-ios platform success!
+[Build] internalRegister pkg(cocos-service) in xr-gsxr platform success!
+[Build] internalRegister pkg(cocos-service) in xr-yvr platform success!
+[Build] internalRegister pkg(cocos-service) in xr-htc platform success!
+[Build] internalRegister pkg(cocos-service) in xr-iqiyi platform success!
+[Build] internalRegister pkg(cocos-service) in xr-skyworth platform success!
+[Build] internalRegister pkg(cocos-service) in xr-ffalcon platform success!
+[Build] internalRegister pkg(cocos-service) in xr-nreal platform success!
+[Build] internalRegister pkg(cocos-service) in xr-inmo platform success!
+[Build] internalRegister pkg(cocos-service) in xr-lenovo platform success!
+平台 android-hmi 不存在，不支持向该平台注册任何内容
+[Build-plugin] register pkg cocos-service: 1ms
+[RB] Policy refresh retained: request unavailable
+[builder-ui][ota] {"stage":"check","status":"started","env":"prod","dataEnvironment":"prod","dataVersion":"R023","reason":"data-check","id":2,"at":"2026-11-30T15:15:44.812+08:00"}
+[Package] gi-bytedance@1.0.1 enable
+[Build] internalRegister pkg(gi-bytedance) in gi-bytedance platform success!
+[Build-plugin] register pkg gi-bytedance: 4ms
+[Package] gi-yalla@1.0.1 enable
+[Build] internalRegister pkg(gi-yalla) in gi-yalla platform success!
+[Build-plugin] register pkg gi-yalla: 2ms
+[Package] im-plugin@3.0.14 enable
+[Package] openpaas@1.0.1 enable
+[Build] internalRegister pkg(openpaas) in openpaas platform success!
+[Build-plugin] register pkg openpaas: 6ms
+[openpaas-debugger] runtime {"adapter":"electron31-chromium126","electron":"31.3.1","chromium":"126.0.6478.185","node":"20.15.1","devToolsBundle":"modern91","verification":"pending-creator-verification"}
+[Package] openpaas-debugger@0.1.6 enable
+[Package] placeholder@1.0.0 enable
+Start enter command build with options {"platform":"web-desktop","debug":"true","outputName":"web-desktop"}
+Failed to connect to login server: connect EPERM 124.174.95.120:443 - Local (0.0.0.0:0)
+Failed to connect to login server: connect EPERM 124.174.95.120:443 - Local (0.0.0.0:0)
+Failed to connect to login server: connect EPERM 124.174.95.120:443 - Local (0.0.0.0:0)
+[builder-ui][ota] {"stage":"check","status":"failure","errorCode":"NETWORK_REQUEST_FAILED","durationMs":575,"id":3,"at":"2026-11-30T15:15:45.192+08:00"}
+[[Facet.reload]], before lock, count: 1
+[[Facet.reload]], after lock, count: 1
+[[Facet.reload]], before unlock, count: 1
+[[Facet.reload]], after unlock, count: 1
+trackTimeEnd failed! Can not find the track time asset-db:worker-startup-database[internal] start
+auto refresh because script compiled or scene changed
+trackTimeEnd failed! Can not find the track time asset-db:worker-startup-database[assets] start
+asset-db is ready!
+Check and complete build options {
+  platform: 'web-desktop',
+  debug: 'true',
+  outputName: 'web-desktop',
+  taskName: 'web-desktop',
+  buildMode: 'normal'
+}
+构建参数 mainBundleCompressionType (merge_dep) 校验失败,  compression type(undefined) is invalid for this platform!, 将会使用默认值 "merge_dep"
+start preview settings manager
+构建参数 debug ("true") 校验失败, typeof debug should be boolean but get true, 将会使用默认值 true
+2026-11-30 15:15:48 - debug: =================================== build Task (web-desktop) Start ================================
+
+2026-11-30 15:15:48 - debug: Start build task, options:{"platform":"web-desktop","debug":true,"outputName":"web-desktop","taskName":"web-desktop","buildMode":"normal","mainBundleCompressionType":"merge_dep","packages":{"adsense-h5g-plugin":{"enableAdsense":false,"enableTestAd":false},"web-desktop":{"useWebGPU":false,"resolution":{"designWidth":1280,"designHeight":960}}},"name":"cocos-explore-map","server":"","engineModulesConfigKey":"defaultConfig","buildPath":"project://build","mangleProperties":false,"md5Cache":false,"skipCompressTexture":false,"sourceMaps":false,"overwriteProjectSettings":{"includeModules":{"gfx-webgl2":"on","physics":"inherit-project-setting","physics-2d":"inherit-project-setting"},"macroConfig":{"cleanupImageCache":"inherit-project-setting"}},"nativeCodeBundleMode":"both","polyfills":{"asyncFunctions":true},"experimentalEraseModules":false,"startSceneAssetBundle":false,"bundleConfigs":[],"inlineEnum":true,"useBuiltinServer":false,"md5CacheOptions":{"excludes":[],"includes":[],"replaceOnly":[],"handleTemplateMd5Link":true},"mainBundleIsRemote":false,"useSplashScreen":true,"bundleCommonChunk":false,"packAutoAtlas":true,"startScene":"a1616ca1-36b3-4cb4-b7ff-48201795f48a","scenes":[{"url":"db://assets/scenes/Explore.scene","uuid":"a1616ca1-36b3-4cb4-b7ff-48201795f48a"}],"wasmCompressionMode":false,"binGroupConfig":{"threshold":16,"enable":false},"logDest":"project://temp/builder/log/web-desktop11-30-2026 15-15.log"}
+
+2026-11-30 15:15:48 - debug: Build with Cocos Creator 3.8.8
+
+[[Facet.reload]], before lock, count: 2
+[[Facet.reload]], after lock, count: 2
+[[Facet.reload]], before unlock, count: 2
+[[Facet.reload]], after unlock, count: 2
+Warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-2-of-3 reason=transport type=Error sdk=514:33
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 (<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at <home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9333
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-11-30 15:15:48 - debug: cocos-service:(onBeforeBuild) start..., progress: 0%
+
+2026-11-30 15:15:48 - debug: // ---- build task cocos-service：onBeforeBuild ----
+
+2026-11-30 15:15:48 - debug: // ---- build task cocos-service：onBeforeBuild ---- (2ms)
+
+2026-11-30 15:15:48 - debug: cocos-service:(onBeforeBuild) in 2 ms ✓, progress: 2%
+
+2026-11-30 15:15:48 - debug: scene:(onBeforeBuild) start..., progress: 2%
+
+2026-11-30 15:15:48 - debug: // ---- build task scene：onBeforeBuild ----
+
+2026-11-30 15:15:48 - debug: // ---- build task scene：onBeforeBuild ---- (1ms)
+
+2026-11-30 15:15:48 - debug: scene:(onBeforeBuild) in 1 ms ✓, progress: 4%
+
+2026-11-30 15:15:48 - debug: runtime-bridge:(onBeforeBuild) start..., progress: 4%
+
+2026-11-30 15:15:48 - debug: // ---- build task runtime-bridge：onBeforeBuild ----
+
+2026-11-30 15:15:48 - debug: // ---- build task runtime-bridge：onBeforeBuild ---- (38ms)
+
+2026-11-30 15:15:48 - debug: runtime-bridge:(onBeforeBuild) in 38 ms ✓, progress: 5%
+
+2026-11-30 15:15:48 - debug: Start lock asset db..., progress: 5%
+
+2026-11-30 15:15:48 - log: Asset DB is paused with build!
+
+2026-11-30 15:15:48 - debug: Query all assets info in project
+
+2026-11-30 15:15:48 - warn: [RB] Build statistics diagnostic. stage=init-retry-2-of-3 reason=transport type=Error sdk=514:33
+
+2026-11-30 15:15:48 - debug: init custom config: keepNodeUuid: false, useCache: true
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterInit) start..., progress: 5%
+
+2026-11-30 15:15:48 - debug: // ---- build task web-desktop：onAfterInit ----
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterInit) in 0 ms ✓, progress: 7%
+
+2026-11-30 15:15:48 - debug: cocos-service:(onAfterInit) start..., progress: 7%
+
+2026-11-30 15:15:48 - debug: // ---- build task cocos-service：onAfterInit ----
+
+2026-11-30 15:15:48 - debug: cocos-service:(onAfterInit) in 0 ms ✓, progress: 9%
+
+2026-11-30 15:15:48 - debug: Skip compress image, progress: 0%
+
+2026-11-30 15:15:48 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 9%
+
+2026-11-30 15:15:48 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 0%
+
+2026-11-30 15:15:48 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ----
+
+2026-11-30 15:15:48 - debug: [adsense-h5g-plugin] remove script success
+
+2026-11-30 15:15:48 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 0 ms ✓, progress: 9%
+
+2026-11-30 15:15:48 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 0 ms ✓, progress: 7%
+
+2026-11-30 15:15:48 - debug: Init all bundles start..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Init all bundles start..., progress: 7%
+
+2026-11-30 15:15:48 - debug: Num of bundles: 5..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Num of bundles: 5..., progress: 7%
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterBundleInit) start..., progress: 9%
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterBundleInit) start..., progress: 7%
+
+2026-11-30 15:15:48 - debug: // ---- build task web-desktop：onAfterBundleInit ----
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterBundleInit) in 0 ms ✓, progress: 9%
+
+2026-11-30 15:15:48 - debug: web-desktop:(onAfterBundleInit) in 0 ms ✓, progress: 13%
+
+2026-11-30 15:15:48 - debug: 查询 Asset Bundle start, progress: 9%
+
+2026-11-30 15:15:48 - debug: // ---- build task 查询 Asset Bundle ----
+
+2026-11-30 15:15:48 - debug: Init bundle root assets start..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Init bundle root assets start..., progress: 13%
+
+2026-11-30 15:15:48 - debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,511d2633-09a7-4bdd-ac42-f778032124b3,5d45aa00-e064-4938-b314-4265f0c2258c,9361fd90-ba52-4f84-aa93-6e878fd576ca,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,d1346436-ac96-4271-b863-1f4fdead95b0,971bdb23-3ff6-43eb-b422-1c30165a3663,17debcc3-0a6b-4b8a-b00b-dc58b885581e,711ebe11-f673-4cd9-9a83-63c60ba54c5b,c0143906-9aed-447e-9436-2ae8512d1b6e,14da1725-c4c2-42b4-ab08-ee0aeb6898b3,081cab31-dccd-428e-8652-f2404cc81c47,78e0584a-4343-4727-8f37-e14e65c2a2db,ba21476f-2866-4f81-9c4d-6e359316e448,871c3b6c-7379-419d-bda3-794b239ab90d,1d08ef62-a503-4ce2-8b9a-46c90873f7d3,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1,5c601d96-e4c7-4698-991b-7ee674b11079
+
+2026-11-30 15:15:48 - debug:   Number of all scenes: 1
+
+2026-11-30 15:15:48 - debug:   Number of all scripts: 57
+
+2026-11-30 15:15:48 - debug:   Number of other assets: 1039
+
+2026-11-30 15:15:48 - debug: Init bundle root assets success..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Init bundle root assets success..., progress: 13%
+
+2026-11-30 15:15:48 - debug: reload all scripts.
+
+2026-11-30 15:15:48 - log: creating executor ...
+
+2026-11-30 15:15:48 - debug: [[Executor]] reload before lock
+
+2026-11-30 15:15:48 - debug: Set detail map pack:///resolution-detail-map.json: {}
+
+2026-11-30 15:15:48 - groupCollapsed: Invalidate all modules
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting-2d" loaded.
+
+auto refresh because script compiled or scene changed
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting-2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+
+2026-11-30 15:15:48 - debug: Invalidating 'pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js'
+
+2026-11-30 15:15:48 - groupEnd: Invalidate all modules
+
+2026-11-30 15:15:48 - groupCollapsed: Imports all modules
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/3a/3af2b99d9d250d0c94e80c615712be1d07b4cf47.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/3a/3af2b99d9d250d0c94e80c615712be1d07b4cf47.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/4f/4fd3d121a4e148a0cab634e8b8fe61cad0fda6b5.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/4f/4fd3d121a4e148a0cab634e8b8fe61cad0fda6b5.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/87/87c4b5d58115ee6102b02680ea6b39d34083b342.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/87/87c4b5d58115ee6102b02680ea6b39d34083b342.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/86/86b8638a66ab4c727e439f4d8cdd7595bd7cb611.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/86/86b8638a66ab4c727e439f4d8cdd7595bd7cb611.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/13/13619a4d60fbb6416edf8ba7ec0b195f2fcda55a.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/13/13619a4d60fbb6416edf8ba7ec0b195f2fcda55a.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/13/13619a4d60fbb6416edf8ba7ec0b195f2fcda55a.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register BuiltinPipelineSettings
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/87/87c4b5d58115ee6102b02680ea6b39d34083b342.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/86/86b8638a66ab4c727e439f4d8cdd7595bd7cb611.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register BuiltinPipelinePassBuilder
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/4f/4fd3d121a4e148a0cab634e8b8fe61cad0fda6b5.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register BuiltinDepthOfFieldPass
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/3a/3af2b99d9d250d0c94e80c615712be1d07b4cf47.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/9c/9c8e4ae02cd522e18faba9e72e8803c8bdb97382.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/9c/9c8e4ae02cd522e18faba9e72e8803c8bdb97382.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register DebugViewRuntimeControl
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/9c/9c8e4ae02cd522e18faba9e72e8803c8bdb97382.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/73/735814d60e848f3c71331b10886eb974bf19c058.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/73/735814d60e848f3c71331b10886eb974bf19c058.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f6762b1236ad8b47f7cbf3b870f88ff4153d829d.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f6762b1236ad8b47f7cbf3b870f88ff4153d829d.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/f6/f6762b1236ad8b47f7cbf3b870f88ff4153d829d.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/73/735814d60e848f3c71331b10886eb974bf19c058.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e7/e75f96911bdecd210980f42a246c65a49ae9b14b.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e7/e75f96911bdecd210980f42a246c65a49ae9b14b.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/e7/e75f96911bdecd210980f42a246c65a49ae9b14b.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/7f/7fb1cf54868a688dce1c57e5d4de116e6cc59aca.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/7f/7fb1cf54868a688dce1c57e5d4de116e6cc59aca.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/8c/8c5c1764371349c367f696e699b7fb0932e54c58.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/8c/8c5c1764371349c367f696e699b7fb0932e54c58.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/8c/8c5c1764371349c367f696e699b7fb0932e54c58.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/7f/7fb1cf54868a688dce1c57e5d4de116e6cc59aca.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a3/a3f34cda68c157fb216cd2a7079bee5dfe601da5.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a3/a3f34cda68c157fb216cd2a7079bee5dfe601da5.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/a3/a3f34cda68c157fb216cd2a7079bee5dfe601da5.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/35/3524bafdb9434edbd7b4c0337396347cfe34f7df.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/35/3524bafdb9434edbd7b4c0337396347cfe34f7df.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/35/3524bafdb9434edbd7b4c0337396347cfe34f7df.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f64046bbe5b522ce17544aa00d8712f012f6660e.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f64046bbe5b522ce17544aa00d8712f012f6660e.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e3/e3cb6c7c932c31825757c7c0f48b0d48561f4da8.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e3/e3cb6c7c932c31825757c7c0f48b0d48561f4da8.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/e3/e3cb6c7c932c31825757c7c0f48b0d48561f4da8.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/f6/f64046bbe5b522ce17544aa00d8712f012f6660e.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/5c/5ca101ee9dcdcfeb63a23bbfc9480008620899b6.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/5c/5ca101ee9dcdcfeb63a23bbfc9480008620899b6.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/5c/5ca101ee9dcdcfeb63a23bbfc9480008620899b6.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/2d/2d3d2953fb420d17245138574153019933a5618d.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/2d/2d3d2953fb420d17245138574153019933a5618d.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d3/d39d1899fe3b7ed7ad584338a71138b1fe114aac.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d3/d39d1899fe3b7ed7ad584338a71138b1fe114aac.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/d3/d39d1899fe3b7ed7ad584338a71138b1fe114aac.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/2d/2d3d2953fb420d17245138574153019933a5618d.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e2/e2efc1cc5265dfb073780c4d8013e27addbf3475.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e2/e2efc1cc5265dfb073780c4d8013e27addbf3475.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/e2/e2efc1cc5265dfb073780c4d8013e27addbf3475.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a1/a1b7395a165a027d711bcd8701b3b9fbfa05bcc2.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a1/a1b7395a165a027d711bcd8701b3b9fbfa05bcc2.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/a1/a1b7395a165a027d711bcd8701b3b9fbfa05bcc2.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/27/27dd1d5bbc98d1745d6565d50aeb25078b7fee8f.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/27/27dd1d5bbc98d1745d6565d50aeb25078b7fee8f.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c6/c6a14bd9b0de123f489cdc2260dd389cc71ed95c.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c6/c6a14bd9b0de123f489cdc2260dd389cc71ed95c.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/fb/fbf17ddde046d30671c8bd7462ba8c7dd1f3b667.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/fb/fbf17ddde046d30671c8bd7462ba8c7dd1f3b667.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/fb/fbf17ddde046d30671c8bd7462ba8c7dd1f3b667.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/c6/c6a14bd9b0de123f489cdc2260dd389cc71ed95c.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/27/27dd1d5bbc98d1745d6565d50aeb25078b7fee8f.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/50/50f6da4a99053d9f6f21991e02b22c8962607d09.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/50/50f6da4a99053d9f6f21991e02b22c8962607d09.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/20/20a44856bf818528dfa3f7eb147b3f8cbeb9e869.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/20/20a44856bf818528dfa3f7eb147b3f8cbeb9e869.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/20/20a44856bf818528dfa3f7eb147b3f8cbeb9e869.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/50/50f6da4a99053d9f6f21991e02b22c8962607d09.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d6/d643894c793552577e5d35fa50d3100e83598856.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d6/d643894c793552577e5d35fa50d3100e83598856.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/d6/d643894c793552577e5d35fa50d3100e83598856.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/86/861971f19a2727896ef31ff36eaae7ce46265aae.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/86/861971f19a2727896ef31ff36eaae7ce46265aae.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/86/861971f19a2727896ef31ff36eaae7ce46265aae.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/db/db9802f4343511d844d312cbe984f40abb7a5ccb.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/db/db9802f4343511d844d312cbe984f40abb7a5ccb.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/db/db9802f4343511d844d312cbe984f40abb7a5ccb.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/b7/b788a67d3bf376b3472a16e845fefa4df731ec97.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/b7/b788a67d3bf376b3472a16e845fefa4df731ec97.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/62/6266b9af62a32cf073a692233588f813bd949d1e.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/62/6266b9af62a32cf073a692233588f813bd949d1e.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register ForestMeshView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/62/6266b9af62a32cf073a692233588f813bd949d1e.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register ActorBillboard
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/b7/b788a67d3bf376b3472a16e845fefa4df731ec97.js" loaded.
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/5b/5b1e428505a3169c1f5bc912c2c70bf36fb30627.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/5b/5b1e428505a3169c1f5bc912c2c70bf36fb30627.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/79/791b1cda2cbdfb9640350c4c27f92c7f3eee4bad.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/79/791b1cda2cbdfb9640350c4c27f92c7f3eee4bad.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/df/df383fe4f9681bce0d648203cb0eb296a399cfd1.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/df/df383fe4f9681bce0d648203cb0eb296a399cfd1.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/01/01e327cfa0cf9209a74e3cae85bc3ab37e1d0ea9.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/01/01e327cfa0cf9209a74e3cae85bc3ab37e1d0ea9.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a1/a18b98950b87cf7c970ef3fb8fd17e7a8e7c410d.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/a1/a18b98950b87cf7c970ef3fb8fd17e7a8e7c410d.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/72/727688febe8712c2762b08e04323723e40426a86.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/72/727688febe8712c2762b08e04323723e40426a86.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f61949a41d8333db4a4adb0d289213da2498b25f.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f6/f61949a41d8333db4a4adb0d289213da2498b25f.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f2/f2cbe274f8aae6b94a62bef91ee6473eced8e0e4.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f2/f2cbe274f8aae6b94a62bef91ee6473eced8e0e4.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/1d/1d4ba3c0e63cf0876387244e6c28071159d4caa2.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/1d/1d4ba3c0e63cf0876387244e6c28071159d4caa2.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6d/6d9b5d7bcc89309b468d5f3345312de0b2c67d1d.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/6d/6d9b5d7bcc89309b468d5f3345312de0b2c67d1d.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f5/f51e07552aaf0e428fa37a9f525d5d24fede9c1a.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/f5/f51e07552aaf0e428fa37a9f525d5d24fede9c1a.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c9/c968b53d2c4bd331a7685d024b8f9cdbe416d6c0.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c9/c968b53d2c4bd331a7685d024b8f9cdbe416d6c0.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/42/428e1a3ea7fff624609f00ac38ee0b26bf92d33a.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/42/428e1a3ea7fff624609f00ac38ee0b26bf92d33a.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/13/13dc045516d9dbdfd5f6bb528322912d368ef35b.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/13/13dc045516d9dbdfd5f6bb528322912d368ef35b.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/cf/cf478a9f469fe32e4d551abd60b9530b7ccfc4b1.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/cf/cf478a9f469fe32e4d551abd60b9530b7ccfc4b1.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/37/3755d2e15886f6d43baedb7aad9b3d0b77129152.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/37/3755d2e15886f6d43baedb7aad9b3d0b77129152.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/39/39e702e6aebae5056aae8d1ddacc112100a395da.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/39/39e702e6aebae5056aae8d1ddacc112100a395da.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c9/c9cc6a3ed8e598a0b4ce475900146e13aa54a4c6.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/c9/c9cc6a3ed8e598a0b4ce475900146e13aa54a4c6.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e2/e27111ca94a8d5b66b4758fa503f386e9cfdfb0a.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/e2/e27111ca94a8d5b66b4758fa503f386e9cfdfb0a.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/9a/9a1cf408f0cd3d99e94133759a3d0462f8b1ce10.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/9a/9a1cf408f0cd3d99e94133759a3d0462f8b1ce10.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/7c/7c905a6419f66b652a562524dc038a27c188f9d4.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/7c/7c905a6419f66b652a562524dc038a27c188f9d4.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/1e/1e260cbaaa3b09165ad97cd4f153a926b3b5f2dd.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/1e/1e260cbaaa3b09165ad97cd4f153a926b3b5f2dd.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/3a/3a5a5efcf99ac5a20b8599cc2347996b04d91055.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/3a/3a5a5efcf99ac5a20b8599cc2347996b04d91055.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d6/d63c10e4d7a2d9978a8e2d3ba3ce4b5c9963b1da.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/d6/d63c10e4d7a2d9978a8e2d3ba3ce4b5c9963b1da.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/bb/bb35f9d561aaf1cb07750f3efea916e6fecf5572.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/bb/bb35f9d561aaf1cb07750f3efea916e6fecf5572.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/4f/4f77155df419083217c06e81e40093dcfdb9d949.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/4f/4f77155df419083217c06e81e40093dcfdb9d949.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/70/709b9a4cff5a124f2c63c70a4979b0afbd4a93e1.js resolved to <workspace>/cocos-explore-map/temp/programming/packer-driver/targets/editor/chunks/70/709b9a4cff5a124f2c63c70a4979b0afbd4a93e1.js is not in module cache!
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register FollowCamera
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/df/df383fe4f9681bce0d648203cb0eb296a399cfd1.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register CompanionController
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/6d/6d9b5d7bcc89309b468d5f3345312de0b2c67d1d.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register EnemyController
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/01/01e327cfa0cf9209a74e3cae85bc3ab37e1d0ea9.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register BossController
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/79/791b1cda2cbdfb9640350c4c27f92c7f3eee4bad.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register EnemyView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/72/727688febe8712c2762b08e04323723e40426a86.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/f5/f51e07552aaf0e428fa37a9f525d5d24fede9c1a.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/3a/3a5a5efcf99ac5a20b8599cc2347996b04d91055.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/c9/c9cc6a3ed8e598a0b4ce475900146e13aa54a4c6.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/70/709b9a4cff5a124f2c63c70a4979b0afbd4a93e1.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/e2/e27111ca94a8d5b66b4758fa503f386e9cfdfb0a.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/9a/9a1cf408f0cd3d99e94133759a3d0462f8b1ce10.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/7c/7c905a6419f66b652a562524dc038a27c188f9d4.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/1e/1e260cbaaa3b09165ad97cd4f153a926b3b5f2dd.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/d6/d63c10e4d7a2d9978a8e2d3ba3ce4b5c9963b1da.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/4f/4f77155df419083217c06e81e40093dcfdb9d949.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/bb/bb35f9d561aaf1cb07750f3efea916e6fecf5572.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register CombatVfxView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/f2/f2cbe274f8aae6b94a62bef91ee6473eced8e0e4.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register InputState
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/1d/1d4ba3c0e63cf0876387244e6c28071159d4caa2.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/39/39e702e6aebae5056aae8d1ddacc112100a395da.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register Interactables
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/a1/a18b98950b87cf7c970ef3fb8fd17e7a8e7c410d.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register InteractionUI
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/f6/f61949a41d8333db4a4adb0d289213da2498b25f.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register InteractionView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/42/428e1a3ea7fff624609f00ac38ee0b26bf92d33a.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register PlayerController
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/cf/cf478a9f469fe32e4d551abd60b9530b7ccfc4b1.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register PropsView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/13/13dc045516d9dbdfd5f6bb528322912d368ef35b.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register TerrainView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/c9/c968b53d2c4bd331a7685d024b8f9cdbe416d6c0.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register WaterView
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/37/3755d2e15886f6d43baedb7aad9b3d0b77129152.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Register Bootstrap
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/5b/5b1e428505a3169c1f5bc912c2c70bf36fb30627.js" loaded.
+
+2026-11-30 15:15:48 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+
+2026-11-30 15:15:48 - groupEnd: Imports all modules
+
+2026-11-30 15:15:48 - debug: [[Executor]] after unlock
+
+2026-11-30 15:15:48 - debug: Incremental keys: regeneratorRuntime,b2jsb
+
+2026-11-30 15:15:48 - debug: Init bundle share assets start..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Init bundle share assets start..., progress: 13%
+
+2026-11-30 15:15:48 - debug: Init bundle share assets success..., progress: 9%
+
+2026-11-30 15:15:48 - debug: Init bundle share assets success..., progress: 13%
+
+2026-11-30 15:15:48 - debug: handle json group in bundle internal
+
+2026-11-30 15:15:48 - debug: handle json group in bundle internal success
+
+2026-11-30 15:15:48 - debug: handle json group in bundle resources
+
+2026-11-30 15:15:48 - debug: handle json group in bundle main
+
+2026-11-30 15:15:48 - debug: handle json group in bundle companions
+
+2026-11-30 15:15:48 - debug: handle json group in bundle trainers
+
+2026-11-30 15:15:48 - debug: init image compress task 0 in bundle internal
+
+2026-11-30 15:15:48 - debug: handle json group in bundle trainers success
+
+2026-11-30 15:15:48 - debug: init image compress task 0 in bundle trainers
+
+2026-11-30 15:15:48 - debug: handle json group in bundle main success
+
+2026-11-30 15:15:48 - debug: init image compress task 0 in bundle main
+
+2026-11-30 15:15:48 - debug: handle json group in bundle companions success
+
+2026-11-30 15:15:48 - debug: init image compress task 0 in bundle companions
+
+2026-11-30 15:15:48 - debug: handle json group in bundle resources success
+
+2026-11-30 15:15:48 - debug: init image compress task 0 in bundle resources
+
+2026-11-30 15:15:48 - debug: // ---- build task 查询 Asset Bundle ---- (125ms)
+
+2026-11-30 15:15:48 - log: run build task 查询 Asset Bundle success in 125 ms√, progress: 14%
+
+2026-11-30 15:15:48 - debug: [Build Memory track]: 查询 Asset Bundle start:228.92MB, end 233.67MB, increase: 4.75MB
+
+2026-11-30 15:15:48 - debug: 查询 Asset Bundle start, progress: 14%
+
+2026-11-30 15:15:48 - debug: // ---- build task 查询 Asset Bundle ----
+
+2026-11-30 15:15:48 - debug: // ---- build task 查询 Asset Bundle ---- (2ms)
+
+2026-11-30 15:15:48 - log: run build task 查询 Asset Bundle success in 2 ms√, progress: 19%
+
+2026-11-30 15:15:48 - debug: [Build Memory track]: 查询 Asset Bundle start:233.70MB, end 233.95MB, increase: 252.62KB
+
+2026-11-30 15:15:48 - debug: 打包脚本 start, progress: 19%
+
+2026-11-30 15:15:48 - debug: // ---- build task 打包脚本 ----
+
+2026-11-30 15:15:49 - log: [buildPolyfillsCommand]enter sub process 33462, 9229, see: chrome://inspect/#devices
+
+Warn: [Assets] [RB] Build statistics diagnostic. stage=init-retry-3-of-3 reason=transport type=Error sdk=514:33
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 (<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at <home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9333
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-11-30 15:15:49 - warn: [RB] Build statistics diagnostic. stage=init-retry-3-of-3 reason=transport type=Error sdk=514:33
+
+Warn: [Assets] [RB] Build statistics diagnostic. stage=init reason=transport type=Error sdk=514:33
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at _0x1e4186 (<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:5530)
+    at <home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:9739
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-11-30 15:15:50 - warn: [RB] Build statistics diagnostic. stage=init reason=transport type=Error sdk=514:33
+
+2026-11-30 15:15:50 - debug: execute-script-end with buildPolyfillsCommand 1589ms
+
+2026-11-30 15:15:50 - debug: Generate systemJs..., progress: 19%
+
+2026-11-30 15:15:51 - debug: execute-script-end with buildSystemJsCommand 510ms
+
+2026-11-30 15:15:51 - debug: 构建项目脚本 start..., progress: 19%
+
+2026-11-30 15:15:51 - debug: 构建项目脚本 start..., progress: 13%
+
+2026-11-30 15:15:52 - log: [buildScriptCommand]Number of non-entry chunks: 5
+
+2026-11-30 15:15:52 - debug: execute-script-end with buildScriptCommand 1583ms
+
+2026-11-30 15:15:52 - debug: Copy externalScripts success!
+
+2026-11-30 15:15:52 - debug: 构建项目脚本 in (1592 ms) √, progress: 19%
+
+2026-11-30 15:15:52 - debug: 构建项目脚本 in (1592 ms) √, progress: 13%
+
+2026-11-30 15:15:52 - debug: 构建引擎脚本 start..., progress: 19%
+
+2026-11-30 15:15:52 - debug: mangleProperties is enabled, found engine-mangle-config.json, use it
+
+2026-11-30 15:15:52 - debug: Error: Exit process with code:null, signal:SIGTERM in task build-script    at ChildProcess.<anonymous> (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/worker-pools/sub-process-manager.ccc:1:2409)    at ChildProcess.emit (node:events:519:28)    at Process.ChildProcess._handle.onexit (node:internal/child_process:294:12)
+
+2026-11-30 15:15:52 - debug: Use cache engine: {link(/tmp/CocosCreator/3.8.8/builder/engine/501ba151cbd0f6e39c098155a4ee2026)}
+
+2026-11-30 15:15:52 - debug: Use cache, md5String: debug=true,sourceMaps=false,includeModules=["2d","3d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","gfx-webgl","graphics","intersection-2d","light-probe","marionette","mask","particle","particle-2d","physics-2d-box2d","physics-ammo","primitive","profiler","rich-text","skeletal-animation","spine-3.8","terrain","tiled-map","tween","ui","ui-skew","video","websocket","webview","gfx-webgl2","custom-pipeline-builtin-scripts"],engineVersion="3.8.8",platformType="HTML5",split=undefined,nativeCodeBundleMode="both",targets=undefined,entry="/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine",noDeprecatedFeatures=undefined,loose=true,assetURLFormat="runtime-resolved",flags={"DEBUG":true,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false,"WEBGPU":false},preserveType=undefined,wasmCompressionMode=false,enableNamedRegisterForSystemJSModuleFormat=undefined,mangleProperties=false,inlineEnum=true,
+
+2026-11-30 15:15:52 - debug: Use cache, options: {  "entry": "/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/resources/3d/engine",  "debug": true,  "mangleProperties": false,  "inlineEnum": true,  "sourceMaps": false,  "includeModules": [    "2d",    "3d",    "affine-transform",    "animation",    "audio",    "base",    "custom-pipeline",    "dragon-bones",    "gfx-webgl",    "graphics",    "intersection-2d",    "light-probe",    "marionette",    "mask",    "particle",    "particle-2d",    "physics-2d-box2d",    "physics-ammo",    "primitive",    "profiler",    "rich-text",    "skeletal-animation",    "spine-3.8",    "terrain",    "tiled-map",    "tween",    "ui",    "ui-skew",    "video",    "websocket",    "webview",    "gfx-webgl2",    "custom-pipeline-builtin-scripts"  ],  "engineVersion": "3.8.8",  "md5Map": [],  "engineName": "cocos-js",  "output": "<workspace>/cocos-explore-map/build/web-desktop/cocos-js",  "platformType": "HTML5",  "useCache": true,  "nativeCodeBundleMode": "both",  "wasmCompressionMode": false,  "assetURLFormat": "runtime-resolved",  "flags": {    "DEBUG": true,    "LOAD_BULLET_MANUALLY": false,    "LOAD_SPINE_MANUALLY": false,    "WEBGPU": false  }}
+
+2026-11-30 15:15:52 - debug: 构建引擎脚本 in (57 ms) √, progress: 19%
+
+2026-11-30 15:15:52 - debug: Copy plugin script ..., progress: 19%
+
+2026-11-30 15:15:52 - debug: Generate import-map..., progress: 19%
+
+2026-11-30 15:15:52 - debug: // ---- build task 打包脚本 ---- (3753ms)
+
+2026-11-30 15:15:52 - log: run build task 打包脚本 success in 3 s√, progress: 24%
+
+2026-11-30 15:15:52 - debug: [Build Memory track]: 打包脚本 start:234.10MB, end 233.91MB, increase: -192.97KB
+
+2026-11-30 15:15:52 - debug: Build Assets start, progress: 24%
+
+2026-11-30 15:15:52 - debug: // ---- build task Build Assets ----
+
+2026-11-30 15:15:52 - debug: Build bundles..., progress: 24%
+
+2026-11-30 15:15:52 - debug: Pack Images start, progress: 24%
+
+2026-11-30 15:15:52 - debug: Pack Images start, progress: 13%
+
+2026-11-30 15:15:52 - debug: Number of pac assets: 1
+
+2026-11-30 15:15:52 - debug: No pack results
+
+2026-11-30 15:15:52 - debug: Compress image start..., progress: 24%
+
+2026-11-30 15:15:52 - debug: Compress image start..., progress: 13%
+
+2026-11-30 15:15:52 - group: Compress image...
+
+2026-11-30 15:15:52 - debug: sort compress task {}
+
+2026-11-30 15:15:52 - debug: Num of all image compress task 0, really: 0, configTasks: 0
+
+2026-11-30 15:15:52 - debug: No image need to compress
+
+2026-11-30 15:15:52 - groupEnd: Compress image...
+
+2026-11-30 15:15:52 - debug: Compress image success..., progress: 24%
+
+2026-11-30 15:15:52 - debug: Compress image success..., progress: 13%
+
+2026-11-30 15:15:52 - debug: Output asset in bundles start, progress: 24%
+
+2026-11-30 15:15:52 - debug: Output asset in bundles start, progress: 13%
+
+2026-11-30 15:15:52 - debug: Handle all json groups in bundle internal
+
+2026-11-30 15:15:52 - debug: handle json group
+
+2026-11-30 15:15:52 - debug: Handle all json groups in bundle resources
+
+2026-11-30 15:15:52 - debug: handle json group
+
+2026-11-30 15:15:52 - debug: Handle all json groups in bundle main
+
+2026-11-30 15:15:52 - debug: handle json group
+
+2026-11-30 15:15:52 - debug: Handle all json groups in bundle companions
+
+2026-11-30 15:15:52 - debug: handle json group
+
+2026-11-30 15:15:52 - debug: Handle all json groups in bundle trainers
+
+2026-11-30 15:15:52 - debug: handle json group
+
+2026-11-30 15:15:52 - debug(2): handle single json
+
+2026-11-30 15:15:52 - debug: Json group(09501259b) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0699aaa4c) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(09e93dc32) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: handle single json
+
+2026-11-30 15:15:52 - debug: Json group(027809e99) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(07d3aae9f) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: handle single json
+
+2026-11-30 15:15:52 - debug: Json group(0193c9f33) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0d74dbe87) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0fd1818fa) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0a585ebc0) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0e29871b6) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0ad2c2bdf) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(03ec64373) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0a936855c) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: Json group(0db2cd6f4) compile success，json number: 6
+
+2026-11-30 15:15:52 - debug: handle single json
+
+2026-11-30 15:15:53 - debug: Output asset in bundles success, progress: 24%
+
+2026-11-30 15:15:53 - debug: Output asset in bundles success, progress: 13%
+
+Warn: [Assets] [RB] Policy refresh retained: request unavailable
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at warn (<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:36:6082)
+    at Object.Fjttg (<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:44:7072)
+    at <home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/policy-remote.cjs:44:14038
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+Warn: [Assets] [RB] Build statistics unconfirmed. Continuing build. build_flow_id=54c892ad369bbbe146369a2cfb2f3483
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/asset-db/dist/worker/console.ccc:1:1637)
+    at NewConsole.warn (/Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/Resources/app.asar/builtin/builder/dist/worker/console.ccc:1:2358)
+    at <home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge/build-tracker.cjs:1:18324
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-11-30 15:15:53 - debug: Output asset in bundles start, progress: 24%
+
+2026-11-30 15:15:53 - debug: Output asset in bundles start, progress: 13%
+
+2026-11-30 15:15:53 - debug: output config of bundle internal
+
+2026-11-30 15:15:53 - debug: output config of bundle internal success
+
+2026-11-30 15:15:53 - debug: output config of bundle resources
+
+2026-11-30 15:15:53 - debug: output config of bundle resources success
+
+2026-11-30 15:15:53 - debug: output config of bundle main
+
+2026-11-30 15:15:53 - debug: output config of bundle main success
+
+2026-11-30 15:15:53 - debug: output config of bundle companions
+
+2026-11-30 15:15:53 - debug: output config of bundle companions success
+
+2026-11-30 15:15:53 - debug: output config of bundle trainers
+
+2026-11-30 15:15:53 - debug: output config of bundle trainers success
+
+2026-11-30 15:15:53 - debug: Output asset in bundles success, progress: 24%
+
+2026-11-30 15:15:53 - debug: Output asset in bundles success, progress: 13%
+
+2026-11-30 15:15:53 - debug: // ---- build task Build Assets ---- (752ms)
+
+2026-11-30 15:15:53 - log: run build task Build Assets success in 752 ms√, progress: 29%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: Build Assets start:233.95MB, end 240.10MB, increase: 6.15MB
+
+2026-11-30 15:15:53 - debug: 整理部分构建选项内数据到 settings.json start, progress: 29%
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (1ms)
+
+2026-11-30 15:15:53 - log: run build task 整理部分构建选项内数据到 settings.json success in 1 ms√, progress: 31%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:240.21MB, end 240.24MB, increase: 36.91KB
+
+2026-11-30 15:15:53 - debug: 填充脚本数据到 settings.json start, progress: 31%
+
+2026-11-30 15:15:53 - debug: // ---- build task 填充脚本数据到 settings.json ----
+
+2026-11-30 15:15:53 - log: run build task 填充脚本数据到 settings.json success in √, progress: 32%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: 填充脚本数据到 settings.json start:240.28MB, end 240.30MB, increase: 23.35KB
+
+2026-11-30 15:15:53 - debug: 整理部分构建选项内数据到 settings.json start, progress: 32%
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (4ms)
+
+2026-11-30 15:15:53 - log: run build task 整理部分构建选项内数据到 settings.json success in 4 ms√, progress: 34%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:240.34MB, end 240.49MB, increase: 152.23KB
+
+2026-11-30 15:15:53 - debug: web-desktop:(onBeforeCompressSettings) start..., progress: 34%
+
+2026-11-30 15:15:53 - debug: // ---- build task web-desktop：onBeforeCompressSettings ----
+
+2026-11-30 15:15:53 - debug: web-desktop:(onBeforeCompressSettings) in 0 ms ✓, progress: 36%
+
+2026-11-30 15:15:53 - debug: cocos-service:(onBeforeCompressSettings) start..., progress: 36%
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onBeforeCompressSettings ----
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onBeforeCompressSettings ---- (1ms)
+
+2026-11-30 15:15:53 - debug: cocos-service:(onBeforeCompressSettings) in 1 ms ✓, progress: 38%
+
+2026-11-30 15:15:53 - debug: 整理静态模板文件 start, progress: 38%
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理静态模板文件 ----
+
+2026-11-30 15:15:53 - debug: // ---- build task 整理静态模板文件 ---- (32ms)
+
+2026-11-30 15:15:53 - log: run build task 整理静态模板文件 success in 32 ms√, progress: 43%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: 整理静态模板文件 start:240.68MB, end 243.21MB, increase: 2.53MB
+
+2026-11-30 15:15:53 - debug: cocos-service:(onAfterCompressSettings) start..., progress: 43%
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onAfterCompressSettings ----
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onAfterCompressSettings ---- (1ms)
+
+2026-11-30 15:15:53 - debug: cocos-service:(onAfterCompressSettings) in 1 ms ✓, progress: 45%
+
+2026-11-30 15:15:53 - debug: web-desktop:(onBeforeCopyBuildTemplate) start..., progress: 45%
+
+2026-11-30 15:15:53 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ----
+
+2026-11-30 15:15:53 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ---- (9ms)
+
+2026-11-30 15:15:53 - debug: web-desktop:(onBeforeCopyBuildTemplate) in 9 ms ✓, progress: 46%
+
+2026-11-30 15:15:53 - debug: 给所有的资源加上 MD5 后缀 start, progress: 46%
+
+2026-11-30 15:15:53 - debug: // ---- build task 给所有的资源加上 MD5 后缀 ----
+
+2026-11-30 15:15:53 - log: run build task 给所有的资源加上 MD5 后缀 success in √, progress: 56%
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: 给所有的资源加上 MD5 后缀 start:246.09MB, end 246.11MB, increase: 20.19KB
+
+2026-11-30 15:15:53 - debug: web-desktop:(onAfterBuild) start..., progress: 56%
+
+2026-11-30 15:15:53 - debug: // ---- build task web-desktop：onAfterBuild ----
+
+2026-11-30 15:15:53 - debug: // ---- build task web-desktop：onAfterBuild ---- (1ms)
+
+2026-11-30 15:15:53 - debug: web-desktop:(onAfterBuild) in 1 ms ✓, progress: 58%
+
+2026-11-30 15:15:53 - debug: cocos-service:(onAfterBuild) start..., progress: 58%
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onAfterBuild ----
+
+2026-11-30 15:15:53 - debug: // ---- build task cocos-service：onAfterBuild ---- (1ms)
+
+2026-11-30 15:15:53 - debug: cocos-service:(onAfterBuild) in 1 ms ✓, progress: 60%
+
+2026-11-30 15:15:53 - debug: adsense-h5g-plugin:(onAfterBuild) start..., progress: 60%
+
+2026-11-30 15:15:53 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ----
+
+2026-11-30 15:15:53 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ---- (1ms)
+
+2026-11-30 15:15:53 - debug: adsense-h5g-plugin:(onAfterBuild) in 1 ms ✓, progress: 62%
+
+2026-11-30 15:15:53 - debug: runtime-bridge:(onAfterBuild) start..., progress: 62%
+
+2026-11-30 15:15:53 - debug: // ---- build task runtime-bridge：onAfterBuild ----
+
+2026-11-30 15:15:53 - warn: [RB] Policy refresh retained: request unavailable
+
+2026-11-30 15:15:53 - log: [RB] active core v0.1.17 sha256=2b29a44cdea974847be961a22b003fbf17f92c42f0a20d16cda76b9eab7a88a1 path=<home>/.CocosCreator/builtin-extensions/3.8.8/runtime-bridge
+
+2026-11-30 15:15:53 - warn: [RB] Build statistics unconfirmed. Continuing build. build_flow_id=54c892ad369bbbe146369a2cfb2f3483
+
+2026-11-30 15:15:53 - debug: // ---- build task runtime-bridge：onAfterBuild ---- (174ms)
+
+2026-11-30 15:15:53 - debug: runtime-bridge:(onAfterBuild) in 174 ms ✓, progress: 64%
+
+2026-11-30 15:15:53 - log: Asset DB is resume!
+
+2026-11-30 15:15:53 - debug: builder:build-project-total (5221ms)
+
+2026-11-30 15:15:53 - debug: build task(web-desktop) in 5221!
+
+2026-11-30 15:15:53 - debug: [Build Memory track]: builder:build-project-total start:309.05MB, end 251.58MB, increase: -58856.40KB
+
+2026-11-30 15:15:53 - debug: ================================ build Task (web-desktop) Finished in (5 s)ms ================================
+

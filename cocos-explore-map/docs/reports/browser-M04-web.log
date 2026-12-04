@@ -1,0 +1,14 @@
+CANVAS [ 1280, 960 ]
+BINDINGS {"scene":"Explore","art":[{"size":[1536,1024],"nearest":true,"noMip":true,"effect":"sprite-billboard"},{"size":[1024,512],"nearest":true,"noMip":true,"effect":"sprite-billboard"}]}
+SPAWN {"p":[0,4.6,0],"speed":0,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0,1],"pet":[1.772,4.597,-1.902],"petSpeed":0,"mode":"idle","petDistance":2.6,"frame":[0,0,128,128],"petFrame":[0,0,64,64],"yaw":0,"zoom":9,"paused":false}
+RUN {"p":[1.75,4.692,2.004],"speed":9.6,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0.86,0.51],"pet":[-1.078,4.514,-1.813],"petSpeed":8.257,"mode":"follow","petDistance":4.75,"frame":[1152,128,128,128],"petFrame":[448,64,64,64],"yaw":0.25,"zoom":9,"paused":false}
+LOG {"p":[59.944,15.769,5.866],"speed":9.6,"vertical":2.48,"grounded":false,"water":"dry","shadowRadius":0.278,"fxz":[1,0],"pet":[57.412,13.861,3.837],"petSpeed":2.148,"mode":"follow","petDistance":3.245,"frame":[768,256,128,128],"petFrame":[256,128,64,64],"yaw":0,"zoom":9,"paused":false}
+LOG CROSSING {"before":[58.905,13.855,5.866],"after":[64.428,13.74,5.866],"top":15.309,"radius":0.897}
+TREE {"p":[21.495,15.009,20.911],"speed":0,"vertical":6.506,"grounded":false,"water":"dry","shadowRadius":0.327,"fxz":[0.707,-0.707],"pet":[18.506,13.86,21.054],"petSpeed":0,"mode":"idle","petDistance":2.993,"frame":[768,384,128,128],"petFrame":[0,128,64,64],"yaw":0,"zoom":9,"paused":false}
+TREE CONTACT {"treeX":22.342,"radius":0.698,"before":[21.495,13.698,20.911],"after":[21.495,13.698,20.911]}
+WATER {"p":[0.923,13.117,-33.558],"speed":5.1,"vertical":0,"grounded":true,"water":"shallow","shadowRadius":0.52,"fxz":[0,-1],"pet":[-0.961,13.776,-30.438],"petSpeed":3.875,"mode":"follow","petDistance":3.645,"frame":[1280,512,128,128],"petFrame":[256,256,64,64],"yaw":0,"zoom":9,"paused":false}
+FOLLOW {"p":[-0.928,4.524,-1.851],"speed":6,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0.939,-0.343],"pet":[-4.956,4.552,-2.071],"petSpeed":5.736,"mode":"follow","petDistance":4.034,"frame":[512,256,128,128],"petFrame":[384,128,64,64],"yaw":0.35,"zoom":9,"paused":false}
+WANDER {"p":[0,4.642,1.41],"speed":0,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0,1],"pet":[1.587,4.629,-0.483],"petSpeed":1.5,"mode":"wander","petDistance":2.47,"frame":[0,0,128,128],"petFrame":[320,64,64,64],"yaw":0,"zoom":9,"paused":false}
+WANDER REST {"p":[0,4.642,1.41],"speed":0,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0,1],"pet":[1.385,4.62,-0.587],"petSpeed":0,"mode":"idle","petDistance":2.431,"frame":[384,0,128,128],"petFrame":[0,128,64,64],"yaw":0,"zoom":9,"paused":false}
+INPUT {"E":-0.39,"Q":-0.061,"drag":-0.325,"zoom":10,"pausedStill":true,"interactions":1}
+RESULT {"errors":[],"external":[],"warnings":0}

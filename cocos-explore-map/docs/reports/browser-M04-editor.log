@@ -1,0 +1,6 @@
+CANVAS [ 1280, 720 ]
+BINDINGS {"scene":"Explore","art":[{"size":[1536,1024],"nearest":true,"noMip":true,"effect":"sprite-billboard"},{"size":[1024,512],"nearest":true,"noMip":true,"effect":"sprite-billboard"}]}
+SPAWN {"p":[0,4.6,0],"speed":0,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0,1],"pet":[1.772,4.597,-1.902],"petSpeed":0,"mode":"idle","petDistance":2.6,"frame":[384,0,128,128],"petFrame":[128,0,64,64],"yaw":0,"zoom":9,"paused":false}
+JUMP {"p":[0,5.304,1.6],"speed":0,"vertical":9.032,"grounded":false,"water":"dry","shadowRadius":0.401,"fxz":[0,1],"pet":[1.772,4.61,-1.192],"petSpeed":2.8,"mode":"follow","petDistance":3.307,"frame":[768,0,128,128],"petFrame":[384,0,64,64],"yaw":0,"zoom":9,"paused":false}
+ATTACK {"columns":[640,704,768,832,896,960],"elapsedMs":784.3000000119209,"next":0}
+RESULT {"errors":[],"external":[],"warnings":0}

@@ -1,0 +1,4 @@
+(node:39007) ExperimentalWarning: stripTypeScriptTypes is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+Synthesized 52 effects into 60 WAV files (PCM16 mono, 48000 Hz, 1632257 frames).
+<workspace>/cocos-explore-map/tools/vfx-bake/out/

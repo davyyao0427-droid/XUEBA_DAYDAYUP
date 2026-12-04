@@ -1,0 +1,14 @@
+MOVEMENT {"run":[9.59999999999999,4.178200797133562],"distance":2.6478373267768704,"jump":{"x":60.034942645890965,"foot":15.806905819980022,"top":15.309173967437172},"treeBefore":[21.495473558954735,20.91058379883335,13.6980331480453],"treeAfter":[21.495473558954735,20.91058379883335]}
+MOCK_QUERY {"trainer":"橙色女孩","skin":"knight","no":129,"skill":"金属利刃"}
+PANEL {"trainer":"绿色男孩","skin":"classic","no":187,"skill":"水枪"}
+ROSTER {"companions":[129,130,132,133,136,137,138,139,141,143,144,147,148,150,151,152,153,154,155,156,157,158,159,160,161,162,165,166,167,168,170,171,172,173,174,175,176,177,178,180,181,182,183,185,186,187,188,189,190,191,192,193,194,196,197,199,200,202,203,204,205,208,209,210,211,212,214,215,218,219,220,221,222,223,224,225,227,229,230,231,233,234,235,237,238,239,241,242,243,245,246,247,248,249,251,252],"outfits":["blue/classic","orange/classic","green/classic","purple/classic","blue/knight","orange/knight","green/knight","purple/knight"]}
+MOCK_TOOLS {"applied":[false,true],"no":174,"moved":1.2006000001430508,"spawned":true}
+SERVER {"scenario":"no-cookie","code":401,"identity":{"trainer":"蓝色男孩","skin":"classic","no":174,"skill":"蹭蹭发电"},"notice":"选择接口返回 HTTP 401，已使用默认搭档","warnings":["选择接口返回 HTTP 401，已使用默认搭档"],"debug":false}
+SERVER {"scenario":"normal","code":200,"identity":{"trainer":"紫色女孩","skin":"knight","no":187,"skill":"水枪"},"notice":"","warnings":[],"debug":false}
+SERVER {"scenario":"401","code":401,"identity":{"trainer":"蓝色男孩","skin":"classic","no":174,"skill":"蹭蹭发电"},"notice":"选择接口返回 HTTP 401，已使用默认搭档","warnings":["选择接口返回 HTTP 401，已使用默认搭档"],"debug":false}
+SERVER {"scenario":"500","code":500,"identity":{"trainer":"蓝色男孩","skin":"classic","no":174,"skill":"蹭蹭发电"},"notice":"选择接口返回 HTTP 500，已使用默认搭档","warnings":["选择接口返回 HTTP 500，已使用默认搭档"],"debug":false}
+SERVER {"scenario":"bad","code":200,"identity":{"trainer":"蓝色男孩","skin":"classic","no":174,"skill":"蹭蹭发电"},"notice":"选择数据格式错误，已使用默认搭档","warnings":["选择数据格式错误，已使用默认搭档"],"debug":false}
+SERVER {"scenario":"unknown","code":200,"identity":{"trainer":"蓝色男孩","skin":"classic","no":174,"skill":"蹭蹭发电"},"notice":"精灵编号不在本地目录中，已使用默认搭档","warnings":["精灵编号不在本地目录中，已使用默认搭档"],"debug":false}
+TRANSPORT {"fault":"truncated","notice":"选择接口返回了无效 JSON，已使用默认搭档"}
+TRANSPORT {"fault":"timeout","notice":"选择接口暂时无法连接，已使用默认搭档"}
+RESULT {"errors":[],"external":[],"loadoutRequests":8}

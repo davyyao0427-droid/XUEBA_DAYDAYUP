@@ -1,0 +1,467 @@
+{
+  "device": {
+    "model": "LENOVO TB376FC",
+    "android": "16",
+    "webview": "140.0.7339.207",
+    "soc": "SM8735P",
+    "panelLandscapePx": [
+      3504,
+      2190
+    ]
+  },
+  "interaction": {
+    "url": "http://127.0.0.1:18790/",
+    "userAgent": "Mozilla/5.0 (Linux; Android 16; TB376FC Build/BQ2A.250610.001-BP2A.250605.031.A3; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/140.0.7339.207 Safari/537.36",
+    "platform": "Android",
+    "screen": {
+      "width": 1558,
+      "height": 974
+    },
+    "viewport": {
+      "width": 1557,
+      "height": 973,
+      "dpr": 2.25
+    },
+    "visible": "visible",
+    "controls": true,
+    "mode": "server",
+    "points": 5,
+    "debug": false,
+    "layout": {
+      "viewport": [
+        1557,
+        973
+      ],
+      "checkedHud": 10,
+      "stickNameGap": 34.65290831424227
+    },
+    "walkSpeed": 6,
+    "runSpeed": 9.6,
+    "distance": 0.56,
+    "yawChange": -0.144,
+    "pitchChange": 0.034,
+    "jumpY": 4.75,
+    "interrupts": [
+      "touchCancel",
+      "blur",
+      "pagehide"
+    ],
+    "ultimateInputs": 1,
+    "inventoryClosed": true,
+    "oldTouchAfterModal": false,
+    "pauseResumed": true,
+    "chest": 29,
+    "questions": [
+      "forest-005",
+      "forest-073"
+    ],
+    "acquired": "ring-stone",
+    "screenshot": "docs/screens/M16_android.png",
+    "screenshotSource": "adb exec-out screencap -p",
+    "screenshotPackage": "org.perfectsync.forest.usbqa",
+    "preReloadErrors": 0,
+    "pageErrors": 0,
+    "singleTaps": {
+      "source": "adb shell input tap",
+      "count": 10,
+      "frame": {
+        "left": 0,
+        "top": 0,
+        "width": 3504,
+        "height": 2190,
+        "source": "focused WindowState.frame"
+      },
+      "last": {
+        "css": [
+          461.27890094121307,
+          549.9414496216965
+        ],
+        "system": [
+          1038,
+          1237
+        ]
+      }
+    },
+    "multiTouch": "CDP Input.dispatchTouchEvent"
+  },
+  "lifecycle": {
+    "adbTapPause": [
+      200,
+      1391
+    ],
+    "adbTapResume": [
+      2044,
+      1323
+    ],
+    "sameScene": true,
+    "backgroundMs": 4145,
+    "gameSecondsWhileHidden": 0.0,
+    "overlayAfterReturn": null,
+    "speedAfterReturn": 0,
+    "clockBefore": 0.9949000000059606,
+    "clockAfter": 1.1785666666726269
+  },
+  "performance": [
+    {
+      "label": "explore-still",
+      "event": "Director.EVENT_AFTER_DRAW",
+      "requestedSeconds": 12,
+      "requestedWindows": 1,
+      "gapSeconds": 3,
+      "samples": [
+        {
+          "window": 1,
+          "status": "complete",
+          "reason": null,
+          "startedAt": "2026-12-03T04:24:21.366Z",
+          "wallMs": 12019.100000023842,
+          "firstDrawWaitMs": 13,
+          "tailSinceDrawMs": 0.6000000238418579,
+          "minEnemies": 0,
+          "maxEnemies": 3,
+          "start": {
+            "gameSeconds": 0.8609999999999998,
+            "enemies": 0,
+            "visibleEnemies": 0,
+            "projectiles": 0,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "end": {
+            "gameSeconds": 12.879000000000019,
+            "enemies": 3,
+            "visibleEnemies": 3,
+            "projectiles": 0,
+            "bossState": "exploring",
+            "kills": 1,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "validFrameIntervals": 718,
+          "measuredMs": 12005.5,
+          "meanFps": 59.80592228561909,
+          "p50Ms": 16.69999998807907,
+          "p95Ms": 18.80000001192093,
+          "p99Ms": 20.299999982118607,
+          "over50ms": 0,
+          "over50msPercent": 0
+        }
+      ]
+    },
+    {
+      "label": "explore-move",
+      "event": "Director.EVENT_AFTER_DRAW",
+      "requestedSeconds": 12,
+      "requestedWindows": 1,
+      "gapSeconds": 3,
+      "samples": [
+        {
+          "window": 1,
+          "status": "complete",
+          "reason": null,
+          "startedAt": "2026-12-03T04:24:37.324Z",
+          "wallMs": 12024.5,
+          "firstDrawWaitMs": 6.799999982118607,
+          "tailSinceDrawMs": 0.20000001788139343,
+          "minEnemies": 0,
+          "maxEnemies": 4,
+          "start": {
+            "gameSeconds": 0.7510999999940393,
+            "enemies": 0,
+            "visibleEnemies": 0,
+            "projectiles": 0,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "end": {
+            "gameSeconds": 12.783900000005987,
+            "enemies": 4,
+            "visibleEnemies": 4,
+            "projectiles": 1,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "validFrameIntervals": 720,
+          "measuredMs": 12017.5,
+          "meanFps": 59.912627418348244,
+          "p50Ms": 16.600000023841858,
+          "p95Ms": 19.700000017881393,
+          "p99Ms": 22.099999994039536,
+          "over50ms": 0,
+          "over50msPercent": 0
+        }
+      ]
+    },
+    {
+      "label": "early-guardian",
+      "event": "Director.EVENT_AFTER_DRAW",
+      "requestedSeconds": 8,
+      "requestedWindows": 1,
+      "gapSeconds": 3,
+      "samples": [
+        {
+          "window": 1,
+          "status": "complete",
+          "reason": null,
+          "startedAt": "2026-12-03T04:25:15.855Z",
+          "wallMs": 8024,
+          "firstDrawWaitMs": 9.400000005960464,
+          "tailSinceDrawMs": 0.19999998807907104,
+          "minEnemies": 1,
+          "maxEnemies": 4,
+          "start": {
+            "gameSeconds": 1.0896999999880783,
+            "enemies": 1,
+            "visibleEnemies": 1,
+            "projectiles": 0,
+            "bossState": "fight",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "end": {
+            "gameSeconds": 9.121499999999996,
+            "enemies": 4,
+            "visibleEnemies": 4,
+            "projectiles": 0,
+            "bossState": "fight",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "validFrameIntervals": 481,
+          "measuredMs": 8014.4000000059605,
+          "meanFps": 60.0169694549364,
+          "p50Ms": 16.600000023841858,
+          "p95Ms": 20.399999976158142,
+          "p99Ms": 24.700000017881393,
+          "over50ms": 0,
+          "over50msPercent": 0
+        }
+      ]
+    },
+    {
+      "label": "M06-full-physics",
+      "event": "Director.EVENT_AFTER_DRAW",
+      "requestedSeconds": 10,
+      "requestedWindows": 2,
+      "gapSeconds": 1,
+      "samples": [
+        {
+          "window": 1,
+          "status": "complete",
+          "reason": null,
+          "startedAt": "2026-12-03T04:26:16.396Z",
+          "wallMs": 10037.59999999404,
+          "firstDrawWaitMs": 18.80000001192093,
+          "tailSinceDrawMs": 0.09999999403953552,
+          "minEnemies": 1400,
+          "maxEnemies": 1400,
+          "start": {
+            "gameSeconds": 1.8507999999821194,
+            "enemies": 1400,
+            "visibleEnemies": 1400,
+            "projectiles": 3000,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "end": {
+            "gameSeconds": 11.88119999998811,
+            "enemies": 1400,
+            "visibleEnemies": 1400,
+            "projectiles": 3000,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "validFrameIntervals": 533,
+          "measuredMs": 10018.699999988079,
+          "meanFps": 53.20051503694433,
+          "p50Ms": 18.80000001192093,
+          "p95Ms": 21.100000023841858,
+          "p99Ms": 29.099999994039536,
+          "over50ms": 0,
+          "over50msPercent": 0
+        },
+        {
+          "window": 2,
+          "status": "complete",
+          "reason": null,
+          "startedAt": "2026-12-03T04:26:27.458Z",
+          "wallMs": 10035.59999999404,
+          "firstDrawWaitMs": 18.5,
+          "tailSinceDrawMs": 0.20000001788139343,
+          "minEnemies": 1400,
+          "maxEnemies": 1400,
+          "start": {
+            "gameSeconds": 12.908199999988112,
+            "enemies": 1400,
+            "visibleEnemies": 1400,
+            "projectiles": 3000,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "end": {
+            "gameSeconds": 22.941799999982038,
+            "enemies": 1400,
+            "visibleEnemies": 1400,
+            "projectiles": 3000,
+            "bossState": "exploring",
+            "kills": 0,
+            "level": 1,
+            "targetFps": 60,
+            "dpr": 2.25,
+            "canvasCssPx": [
+              1557.3333740234375,
+              973.3333129882812
+            ],
+            "canvasBackingPx": [
+              3114,
+              1946
+            ],
+            "drawingBufferPx": [
+              3114,
+              1946
+            ]
+          },
+          "validFrameIntervals": 540,
+          "measuredMs": 10016.899999976158,
+          "meanFps": 53.908893969320374,
+          "p50Ms": 18.400000005960464,
+          "p95Ms": 20.099999994039536,
+          "p99Ms": 24.600000023841858,
+          "over50ms": 0,
+          "over50msPercent": 0
+        }
+      ]
+    }
+  ]
+}

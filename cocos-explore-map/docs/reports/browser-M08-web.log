@@ -1,0 +1,17 @@
+FIELD_MUSIC {"track":"ingame1","loopStart":79.93,"loopEnd":148.46133333333333,"volumes":{"master":0.8,"music":0.5,"sfx":0.7},"compressor":{"threshold":-14,"ratio":4}}
+MAP {"follow":{"yaw":1.0200600000858309,"north":false,"terrain":-58.445132855032504,"arrow":0,"icons":6},"north":{"yaw":1.0200600000858309,"north":true,"terrain":0,"arrow":58.445132855032504,"icons":6}}
+SETTINGS {"fov":80,"master":0.5,"music":0,"sfx":0.5,"showMinimap":true,"mapNorthUp":true,"fovApplied":80,"mix":{"master":0.5,"music":0,"sfx":0.2750000059604645,"track":0.75}}
+CHOICES {"chest":["刺纹片","暖心籽","晨露盏"],"altar":["锐眼","求知","共鸣"],"skillLevel":2}
+ULTIMATE {"charge":0,"remaining":2.527800000011921,"hpBefore":68.07313152250447,"hpAfter":23.073131522504468}
+MUSIC [{"from":null,"to":"ingame1","at":0.8266666666666667,"loopStart":79.93,"loopEnd":148.46133333333333,"fadeOut":0,"fadeIn":0.8},{"from":"ingame1","to":"boss","at":9.546666666666667,"loopStart":8.96,"loopEnd":74.46133333333333,"fadeOut":0.6,"fadeIn":0.8},{"from":"boss","to":"ingame1","at":13.450666666666667,"loopStart":79.93,"loopEnd":148.46133333333333,"fadeOut":0.6,"fadeIn":0.8},{"from":"ingame1","to":"menu","at":13.706666666666667,"loopStart":70.18,"loopEnd":144.61066666666667,"fadeOut":0.6,"fadeIn":0.8}]
+SFX ["deny","jump","land","boom","coin","heal","bell","chest","pop","power","click","levelUp","nova","hit","streak","bossStart","encounter","alarm","zap","jackpot","victory"]
+WEB_AUDIO {"loops":[{"loopStart":79.93,"loopEnd":148.46133333333333},{"loopStart":8.96,"loopEnd":74.46133333333333},{"loopStart":79.93,"loopEnd":148.46133333333333},{"loopStart":70.18,"loopEnd":144.61066666666667}],"oscillators":133}
+DEFEAT ["hurt","defeat"]
+TRACK {"name":"menu","loopStart":70.18,"loopEnd":144.61066666666667}
+TRACK {"name":"ingame1","loopStart":79.93,"loopEnd":148.46133333333333}
+TRACK {"name":"ingame2","loopStart":48.38,"loopEnd":146.29866666666666}
+TRACK {"name":"ingame3","loopStart":47.84,"loopEnd":101.736}
+TRACK {"name":"ingame4","loopStart":65.43,"loopEnd":119.472}
+TRACK {"name":"boss","loopStart":8.96,"loopEnd":74.46133333333333}
+FEEDBACK {"kills":3,"streak":3,"hp":68,"maxHp":100,"lag":1,"charge":0}
+RESULT {"errors":[],"external":[]}

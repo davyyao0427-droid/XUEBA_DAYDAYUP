@@ -1,0 +1,44 @@
+PASS [包结构] 00_给接手Codex先读.txt
+PASS [包结构] AGENTS.md
+PASS [包结构] package.json
+PASS [包结构] tsconfig.json
+PASS [包结构] .gitignore
+PASS [包结构] docs/PLAN.md
+PASS [包结构] docs/CODEX_执行手册.md
+PASS [包结构] docs/CODEX_现状与输入.md
+PASS [包结构] docs/PROGRESS.md
+PASS [包结构] docs/reference/README.md
+PASS [包结构] tools/codex/inputs.json
+PASS [包结构] tools/codex/ip-policy.json
+PASS [包结构] tools/asset-import/import_assets.py
+PASS [包结构] tools/map-export/serve.mjs
+PASS [包结构] tests/_loader.mjs
+PASS [包结构] 任务卡 9/9
+PASS [包结构] package.json creator.version = 3.8.8
+PASS [外部输入] App public: <workspace>/perfect-sync/app/public
+PASS [外部输入] 训练家压缩包 <home>/Desktop/天天练/output/trainer-assets/四位训练家角色素材包.zip
+PASS [外部输入] playwright <workspace>/node_modules/playwright
+PASS [外部输入] Cocos Creator /Applications/Cocos/Creator/3.8.8/CocosCreator.app/Contents/MacOS/CocosCreator
+PASS [素材] catalog 精灵 96/96
+PASS [素材] 96 只精灵图集 1024×512 + animations.json
+PASS [素材] 训练家 classic: 图集 4/4
+PASS [素材] 训练家 classic: 头像 4/4（M01 待办）
+PASS [素材] 训练家 knight: 图集 4/4
+PASS [素材] 训练家 knight: 头像 4/4（M01 待办）
+PASS [素材] 音乐 6 首
+PASS [素材] 森林贴图 5/5
+PASS [IP 素材] 禁用文件已全部移除
+PASS [IP 素材] 模型均在白名单内（10 个）
+PASS [IP 素材] 属性图标均在白名单内
+PASS [IP 素材] assets/resources/models/altar.glb 已处理
+PASS [IP 文案扫描] 扫描目录 assets/scripts, assets/resources, assets/effects, assets/scenes, assets/bundles
+PASS [M08] game/HUD.ts
+PASS [M08] game/Minimap.ts
+PASS [M08] game/Modals.ts
+PASS [M08] game/AudioBus.ts
+PASS [M08] strings.zh.json
+PASS [M08] tools/vfx-bake/bake_sfx.mjs
+PASS [M08] 截图 15/6
+PASS [M08] docs/reports/M08.md
+
+合计: 42 PASS, 0 WARN, 0 FAIL

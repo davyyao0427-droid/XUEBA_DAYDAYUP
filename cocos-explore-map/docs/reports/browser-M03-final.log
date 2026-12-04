@@ -1,0 +1,14 @@
+warning [.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels 
+warning [.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels 
+warning [.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels 
+warning [.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat) 
+SCENE {"scene":"Explore","roots":["Main Light","Main Camera","Bootstrap"],"p":[0,4.599999666213989,0],"eye":[0,10.61468947321506,8.104023921174091],"yaw":0,"pitch":0.45,"distance":9,"fov":70,"fog":[45,170],"meshes":[{"name":"Marker","vertices":169,"indices":864,"effect":"builtin-unlit"},{"name":"ForestTerrain","vertices":39204,"indices":232854,"effect":"terrain"},{"name":"ForestWater","vertices":1659,"indices":8712,"effect":"water"},{"name":"ForestProps","vertices":5728,"indices":8592,"effect":"billboard-props"}]}
+CANVAS {"x":80,"y":84.875,"width":1280,"height":960}
+SAMPLING {"data":[{"name":"ground","size":[128,128],"point":true,"noMip":true,"wrap":[0,0]},{"name":"cliff","size":[128,128],"point":true,"noMip":true,"wrap":[0,0]},{"name":"path","size":[128,128],"point":true,"noMip":true,"wrap":[0,0]},{"name":"atlas","size":[2048,128],"point":true,"noMip":true,"wrap":[2,2]}],"viewerTarget":"(0, 4.599999666213989, 0, 1)"}
+CONTROLS {"start":[0,4.599999666213989,0],"moved":[0,4.57339678340912,-0.8599499999999999],"qYaw":0.19511999995708468,"zoom":[4.5,26]}
+BUNDLES {"bundleNames":["companions","trainers"],"id":129,"size":[1024,512],"animationKeys":["character","name","source_number","attribute","skill_name","skill_description","status","pivot_note"]}
+TERRAIN CAMERA LIFT 3.0413023612947763
+spawn [0,4.599999666213989,0]
+pond [0.5,13.791543955604237,-30]
+ridge [-79,16.412486249738258,37]
+CONSOLE {"errors":[],"warnings":["[.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","[.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","[.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels","[.WebGL-0x10c00611e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"],"external":[]}

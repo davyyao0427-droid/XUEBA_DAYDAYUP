@@ -1,0 +1,28 @@
+WARNING [.WebGL-0x12c00463c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+WARNING [.WebGL-0x12c00463c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+WARNING [.WebGL-0x12c00463c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+WARNING [.WebGL-0x12c00463c00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+REQUEST FAILED net::ERR_SOCKET_NOT_CONNECTED http://127.0.0.1:8784/assets/main/native/d0/d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0@bb97f.png
+CONSOLE ERROR Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED
+CANVAS [ 1280, 960 ]
+BINDINGS {"scene":"Explore","art":[{"size":[1536,1024],"nearest":true,"noMip":true,"effect":"sprite-billboard"},{"size":[1024,512],"nearest":true,"noMip":true,"effect":"sprite-billboard"}]}
+SPAWN {"p":[0,4.6,0],"speed":0,"vertical":0,"grounded":true,"water":"dry","shadowRadius":0.52,"fxz":[0,1],"pet":[1.772,4.597,-1.902],"petSpeed":0,"mode":"idle","petDistance":2.6,"frame":[0,0,128,128],"petFrame":[0,0,64,64],"yaw":0,"zoom":9,"paused":false}
+JUMP {"p":[0,5.624,1.74],"speed":0,"vertical":7.91,"grounded":false,"water":"dry","shadowRadius":0.362,"fxz":[0,1],"pet":[1.772,4.622,-0.842],"petSpeed":2.212,"mode":"follow","petDistance":3.132,"frame":[768,0,128,128],"petFrame":[448,0,64,64],"yaw":0,"zoom":9,"paused":false}
+RESULT {"errors":["net::ERR_SOCKET_NOT_CONNECTED http://127.0.0.1:8784/assets/main/native/d0/d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0@bb97f.png","Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED"],"external":[],"warnings":4}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
++ [
++   'net::ERR_SOCKET_NOT_CONNECTED http://127.0.0.1:8784/assets/main/native/d0/d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0@bb97f.png',
++   'Failed to load resource: net::ERR_SOCKET_NOT_CONNECTED'
++ ]
+- []
+
+    at /private/tmp/cocos-m04.6HB7r8/qa.cjs:111:93 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

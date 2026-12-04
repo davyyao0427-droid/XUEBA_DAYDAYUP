@@ -1,0 +1,3 @@
+LIVE_FOREST {"time":603.6454999999951,"kills":102,"player":{"x":0.5193816599074355,"y":4.606907432521752,"z":-0.30666329378140705,"hp":315.87726228692355,"level":1},"boss":{"state":"portal","no":237,"name":"绒蒲眠兽","skill":"睡眠波动","phase":3,"hp":0,"maxHp":23270.270777476748,"enraged":true,"fightTime":3.6331999999880775,"introTime":2.6,"damageTaken":1,"move":"slams","x":0.7079844701935115,"y":4.62214106140032,"z":-0.006305525568876896},"portal":{"x":0.7079844701935115,"z":-0.006305525568876896,"used":false},"ambient":true,"peakEnemies":26,"casts":15,"hits":4,"guardians":1}
+LIVE_RESULT ["探索胜利","已通过森林传送门","探索用时","10:03","击败数","102","伙伴等级","Lv.1","重新探索"]
+RESULT {"errors":[],"external":[]}

@@ -1,0 +1,5 @@
+page.waitForFunction: Timeout 45000ms exceeded.
+    at /private/tmp/cocos-m04.6HB7r8/qa.cjs:38:16 {
+  log: [],
+  name: 'TimeoutError'
+}

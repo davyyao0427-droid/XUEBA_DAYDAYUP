@@ -1,0 +1,5 @@
+FIELD_MUSIC {"track":"ingame3","loopStart":47.84,"loopEnd":101.736,"volumes":{"master":0.8,"music":0.5,"sfx":0.7},"compressor":{"threshold":-14,"ratio":4}}
+MAP {"follow":{"yaw":1.0204200000643728,"north":false,"terrain":-58.46575933442775,"arrow":0,"icons":7},"north":{"yaw":1.0204200000643728,"north":true,"terrain":0,"arrow":58.46575933442775,"icons":7}}
+SETTINGS {"fov":80,"master":0.5,"music":0,"sfx":0.5,"showMinimap":true,"mapNorthUp":true,"fovApplied":80,"mix":{"master":0.5,"music":0,"sfx":0.2750000059604645,"track":0.75}}
+EDITOR {"music":[{"from":null,"to":"ingame3","at":1.296,"loopStart":47.84,"loopEnd":101.736,"fadeOut":0,"fadeIn":0.8},{"from":"ingame3","to":"boss","at":4.064,"loopStart":8.96,"loopEnd":74.46133333333333,"fadeOut":0.6,"fadeIn":0.8}],"map":{"yaw":2.3239136857908465,"north":true,"terrain":0,"arrow":133.1504461485068,"icons":6}}
+RESULT {"errors":[],"external":[]}
