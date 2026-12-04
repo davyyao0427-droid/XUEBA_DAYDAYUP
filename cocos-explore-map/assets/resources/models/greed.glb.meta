@@ -1,0 +1,331 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5",
+  "files": [],
+  "subMetas": {
+    "c244a": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@c244a",
+      "displayName": "",
+      "id": "c244a",
+      "name": "Cylinder.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe6ae": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@fe6ae",
+      "displayName": "",
+      "id": "fe6ae",
+      "name": "Cone.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3284b": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@3284b",
+      "displayName": "",
+      "id": "3284b",
+      "name": "Cone.001.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91ddc": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@91ddc",
+      "displayName": "",
+      "id": "91ddc",
+      "name": "Cone.002.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9aeeb": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@9aeeb",
+      "displayName": "",
+      "id": "9aeeb",
+      "name": "Cone.003.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "aea21": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@aea21",
+      "displayName": "",
+      "id": "aea21",
+      "name": "Cone.004.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7bf4c": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@7bf4c",
+      "displayName": "",
+      "id": "7bf4c",
+      "name": "Cone.005.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "db7af": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@db7af",
+      "displayName": "",
+      "id": "db7af",
+      "name": "Cone.006.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0b568": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@0b568",
+      "displayName": "",
+      "id": "0b568",
+      "name": "Cylinder.001.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e446": {
+      "importer": "gltf-mesh",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@1e446",
+      "displayName": "",
+      "id": "1e446",
+      "name": "Icosphere.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfc7e": {
+      "importer": "gltf-embeded-image",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@bfc7e",
+      "displayName": "",
+      "id": "bfc7e",
+      "name": "obsidian.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "e39f7": {
+      "importer": "texture",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@e39f7",
+      "displayName": "",
+      "id": "e39f7",
+      "name": "UnnamedTexture.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@bfc7e"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "5c545": {
+      "importer": "gltf-material",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@5c545",
+      "displayName": "",
+      "id": "5c545",
+      "name": "obsidian_12.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73ff6": {
+      "importer": "gltf-material",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@73ff6",
+      "displayName": "",
+      "id": "73ff6",
+      "name": "none_13.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "de38e": {
+      "importer": "gltf-scene",
+      "uuid": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@de38e",
+      "displayName": "",
+      "id": "de38e",
+      "name": "greed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "obsidian",
+        "uri": "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@bfc7e"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@c244a",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@fe6ae",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@3284b",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@91ddc",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@9aeeb",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@aea21",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@7bf4c",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@db7af",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@0b568",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@1e446"
+      ],
+      "skeletons": [],
+      "textures": [
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@e39f7"
+      ],
+      "materials": [
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@5c545",
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@73ff6"
+      ],
+      "scenes": [
+        "8b5047a8-9a27-4c31-91dd-faf1aaac35d5@de38e"
+      ]
+    }
+  }
+}

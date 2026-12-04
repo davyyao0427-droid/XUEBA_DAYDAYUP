@@ -1,0 +1,663 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c",
+  "files": [],
+  "subMetas": {
+    "42101": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@42101",
+      "displayName": "",
+      "id": "42101",
+      "name": "Icosphere.008.mesh",
+      "userData": {
+        "gltfIndex": 13,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "46481": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@46481",
+      "displayName": "",
+      "id": "46481",
+      "name": "Icosphere.010.mesh",
+      "userData": {
+        "gltfIndex": 15,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "60058": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@60058",
+      "displayName": "",
+      "id": "60058",
+      "name": "Icosphere.013.mesh",
+      "userData": {
+        "gltfIndex": 18,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c244a": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@c244a",
+      "displayName": "",
+      "id": "c244a",
+      "name": "Cylinder.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 68
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fe6ae": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@fe6ae",
+      "displayName": "",
+      "id": "fe6ae",
+      "name": "Cone.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "3284b": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@3284b",
+      "displayName": "",
+      "id": "3284b",
+      "name": "Cone.001.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91ddc": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@91ddc",
+      "displayName": "",
+      "id": "91ddc",
+      "name": "Cone.002.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9aeeb": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@9aeeb",
+      "displayName": "",
+      "id": "9aeeb",
+      "name": "Cone.003.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 12
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e446": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@1e446",
+      "displayName": "",
+      "id": "1e446",
+      "name": "Icosphere.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b206": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@6b206",
+      "displayName": "",
+      "id": "6b206",
+      "name": "Icosphere.001.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2efc5": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@2efc5",
+      "displayName": "",
+      "id": "2efc5",
+      "name": "Icosphere.002.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bcac8": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bcac8",
+      "displayName": "",
+      "id": "bcac8",
+      "name": "Icosphere.003.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd3a0": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@fd3a0",
+      "displayName": "",
+      "id": "fd3a0",
+      "name": "Icosphere.004.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a9170": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@a9170",
+      "displayName": "",
+      "id": "a9170",
+      "name": "Icosphere.005.mesh",
+      "userData": {
+        "gltfIndex": 10,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce5e7": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@ce5e7",
+      "displayName": "",
+      "id": "ce5e7",
+      "name": "Icosphere.006.mesh",
+      "userData": {
+        "gltfIndex": 11,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbb21": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@cbb21",
+      "displayName": "",
+      "id": "cbb21",
+      "name": "Icosphere.007.mesh",
+      "userData": {
+        "gltfIndex": 12,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e283d": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@e283d",
+      "displayName": "",
+      "id": "e283d",
+      "name": "Icosphere.009.mesh",
+      "userData": {
+        "gltfIndex": 14,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d8faa": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d8faa",
+      "displayName": "",
+      "id": "d8faa",
+      "name": "Icosphere.011.mesh",
+      "userData": {
+        "gltfIndex": 16,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "13b8f": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@13b8f",
+      "displayName": "",
+      "id": "13b8f",
+      "name": "Icosphere.012.mesh",
+      "userData": {
+        "gltfIndex": 17,
+        "triangleCount": 80
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b7ae": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@9b7ae",
+      "displayName": "",
+      "id": "9b7ae",
+      "name": "Icosphere.014.mesh",
+      "userData": {
+        "gltfIndex": 19,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "df31a": {
+      "importer": "gltf-mesh",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@df31a",
+      "displayName": "",
+      "id": "df31a",
+      "name": "Icosphere.015.mesh",
+      "userData": {
+        "gltfIndex": 20,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bfc7e": {
+      "importer": "gltf-embeded-image",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bfc7e",
+      "displayName": "",
+      "id": "bfc7e",
+      "name": "obsidian.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "01435": {
+      "importer": "gltf-embeded-image",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@01435",
+      "displayName": "",
+      "id": "01435",
+      "name": "bone.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bfc7e"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bfc7e"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "0089c": {
+      "importer": "texture",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@0089c",
+      "displayName": "",
+      "id": "0089c",
+      "name": "UnnamedTexture-2.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@01435"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "20cfa": {
+      "importer": "gltf-material",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@20cfa",
+      "displayName": "",
+      "id": "20cfa",
+      "name": "obsidian_0.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d0908": {
+      "importer": "gltf-material",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d0908",
+      "displayName": "",
+      "id": "d0908",
+      "name": "obsidian_1.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "12bf3": {
+      "importer": "gltf-material",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@12bf3",
+      "displayName": "",
+      "id": "12bf3",
+      "name": "bone_2.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c462c": {
+      "importer": "gltf-material",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@c462c",
+      "displayName": "",
+      "id": "c462c",
+      "name": "none_3.material",
+      "userData": {
+        "gltfIndex": 3
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "07133": {
+      "importer": "gltf-material",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@07133",
+      "displayName": "",
+      "id": "07133",
+      "name": "none_4.material",
+      "userData": {
+        "gltfIndex": 4
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "d4de4": {
+      "importer": "gltf-scene",
+      "uuid": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d4de4",
+      "displayName": "",
+      "id": "d4de4",
+      "name": "cursed.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "obsidian",
+        "uri": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bfc7e"
+      },
+      {
+        "name": "bone",
+        "uri": "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@01435"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@c244a",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@fe6ae",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@3284b",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@91ddc",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@9aeeb",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@1e446",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@6b206",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@2efc5",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@bcac8",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@fd3a0",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@a9170",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@ce5e7",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@cbb21",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@42101",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@e283d",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@46481",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d8faa",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@13b8f",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@60058",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@9b7ae",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@df31a"
+      ],
+      "skeletons": [],
+      "textures": [
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@3effa",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@221a5",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@0089c"
+      ],
+      "materials": [
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@20cfa",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d0908",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@12bf3",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@c462c",
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@07133"
+      ],
+      "scenes": [
+        "dbf293b9-3862-4ce9-bfcf-df2e85fe1a1c@d4de4"
+      ]
+    }
+  }
+}

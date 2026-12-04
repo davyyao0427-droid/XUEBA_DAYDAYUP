@@ -1,0 +1,16 @@
+{
+  "normal": "普通球", "advanced": "高级球", "master": "大师球", "unlimited": "不限", "base": "基础",
+  "owned": "已拥有", "unowned": "未拥有", "giveUp": "放弃", "pityRemaining": "再失败 {n} 次必定成功", "guarantee": "下次捕获必定成功",
+  "waiting": "正在投球", "confirming": "正在等待捕获结果…", "retryCapture": "还没有收到捕获结果", "retry": "重试",
+  "hit": "抓到了！", "pity": "保底成功", "miss": "差一点！", "stored": "已放入卡册", "continue": "继续",
+  "victory": "通关！", "defeat": "再接再厉", "weak": "它还不够强", "exit": "探索结束", "time": "用时 {m} 分 {s} 秒",
+  "caught": "这次抓到的精灵", "none": "本局没有捕获精灵", "study": "带它去学习，变强再来", "replay": "再来一局",
+  "return": "返回", "finishing": "正在结算…", "retryFinish": "结算暂未同步", "tutorial": "第一次森林探索",
+  "moveHint": "拖动左侧摇杆移动，右侧可以跳跃和奔跑。", "cageHint": "砸开金纹石收集金币，靠近笼子点「互动」。",
+  "firstHint": "第一只笼中精灵一定会被抓到！", "offline": "本局不能捕获", "offlineHint": "对局服务暂不可用，你仍然可以探索森林。",
+  "early": "开局满 30 秒后可以投球，还需 {n} 秒", "unlock": "开笼", "coins": "金币", "denied": "趣味练暂时上锁",
+  "STRICT_DAY": "今天是严肃学日", "OUT_OF_WINDOW": "现在不在允许的时段", "FUN_TIME_USED_UP": "今日趣味练时长已用完",
+  "STUDY_FIRST": "请先完成今日学习计划", "FEATURE_NOT_AVAILABLE": "当前账号未开通趣味练", "BANNED": "账号已被禁用",
+  "leaveWait": "放弃等待并返回", "leaving": "正在返回主页…", "runUnavailable": "本局已结束，请返回主页。",
+  "needLogin": "请返回主页重新登录", "ballError": "这个球暂时不能使用，请重新选择。"
+}

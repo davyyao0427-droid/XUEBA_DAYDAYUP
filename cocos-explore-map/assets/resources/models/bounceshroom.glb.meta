@@ -1,0 +1,298 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "3147b609-8215-4e22-8115-2b755b7905c0",
+  "files": [],
+  "subMetas": {
+    "8c05f": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@8c05f",
+      "displayName": "",
+      "id": "8c05f",
+      "name": "Stalk.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 96
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "825ed": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@825ed",
+      "displayName": "",
+      "id": "825ed",
+      "name": "Sphere.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 112
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "1e446": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@1e446",
+      "displayName": "",
+      "id": "1e446",
+      "name": "Icosphere.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "6b206": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@6b206",
+      "displayName": "",
+      "id": "6b206",
+      "name": "Icosphere.001.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2efc5": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@2efc5",
+      "displayName": "",
+      "id": "2efc5",
+      "name": "Icosphere.002.mesh",
+      "userData": {
+        "gltfIndex": 4,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "bcac8": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@bcac8",
+      "displayName": "",
+      "id": "bcac8",
+      "name": "Icosphere.003.mesh",
+      "userData": {
+        "gltfIndex": 5,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "fd3a0": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@fd3a0",
+      "displayName": "",
+      "id": "fd3a0",
+      "name": "Icosphere.004.mesh",
+      "userData": {
+        "gltfIndex": 6,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "a9170": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@a9170",
+      "displayName": "",
+      "id": "a9170",
+      "name": "Icosphere.005.mesh",
+      "userData": {
+        "gltfIndex": 7,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "ce5e7": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@ce5e7",
+      "displayName": "",
+      "id": "ce5e7",
+      "name": "Icosphere.006.mesh",
+      "userData": {
+        "gltfIndex": 8,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "cbb21": {
+      "importer": "gltf-mesh",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@cbb21",
+      "displayName": "",
+      "id": "cbb21",
+      "name": "Icosphere.007.mesh",
+      "userData": {
+        "gltfIndex": 9,
+        "triangleCount": 20
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b6e0": {
+      "importer": "gltf-material",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@9b6e0",
+      "displayName": "",
+      "id": "9b6e0",
+      "name": "none_0.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "160c8": {
+      "importer": "gltf-material",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@160c8",
+      "displayName": "",
+      "id": "160c8",
+      "name": "none_1.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b6b03": {
+      "importer": "gltf-material",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@b6b03",
+      "displayName": "",
+      "id": "b6b03",
+      "name": "none_2.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "7fb31": {
+      "importer": "gltf-scene",
+      "uuid": "3147b609-8215-4e22-8115-2b755b7905c0@7fb31",
+      "displayName": "",
+      "id": "7fb31",
+      "name": "bounceshroom.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "3147b609-8215-4e22-8115-2b755b7905c0@8c05f",
+        "3147b609-8215-4e22-8115-2b755b7905c0@825ed",
+        "3147b609-8215-4e22-8115-2b755b7905c0@1e446",
+        "3147b609-8215-4e22-8115-2b755b7905c0@6b206",
+        "3147b609-8215-4e22-8115-2b755b7905c0@2efc5",
+        "3147b609-8215-4e22-8115-2b755b7905c0@bcac8",
+        "3147b609-8215-4e22-8115-2b755b7905c0@fd3a0",
+        "3147b609-8215-4e22-8115-2b755b7905c0@a9170",
+        "3147b609-8215-4e22-8115-2b755b7905c0@ce5e7",
+        "3147b609-8215-4e22-8115-2b755b7905c0@cbb21"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "3147b609-8215-4e22-8115-2b755b7905c0@9b6e0",
+        "3147b609-8215-4e22-8115-2b755b7905c0@160c8",
+        "3147b609-8215-4e22-8115-2b755b7905c0@b6b03"
+      ],
+      "scenes": [
+        "3147b609-8215-4e22-8115-2b755b7905c0@7fb31"
+      ]
+    }
+  }
+}

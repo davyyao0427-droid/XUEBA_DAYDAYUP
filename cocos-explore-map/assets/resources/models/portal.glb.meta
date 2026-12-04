@@ -1,0 +1,263 @@
+{
+  "ver": "2.3.14",
+  "importer": "gltf",
+  "imported": true,
+  "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2",
+  "files": [],
+  "subMetas": {
+    "12b8b": {
+      "importer": "gltf-mesh",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@12b8b",
+      "displayName": "",
+      "id": "12b8b",
+      "name": "Torus.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 448
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "2feb1": {
+      "importer": "gltf-mesh",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@2feb1",
+      "displayName": "",
+      "id": "2feb1",
+      "name": "Circle.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 30
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "c244a": {
+      "importer": "gltf-mesh",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@c244a",
+      "displayName": "",
+      "id": "c244a",
+      "name": "Cylinder.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 116
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "88f5a": {
+      "importer": "gltf-embeded-image",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@88f5a",
+      "displayName": "",
+      "id": "88f5a",
+      "name": "runes_violet.image",
+      "userData": {
+        "gltfIndex": 0,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "a0a36": {
+      "importer": "gltf-embeded-image",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@a0a36",
+      "displayName": "",
+      "id": "a0a36",
+      "name": "mossy.image",
+      "userData": {
+        "gltfIndex": 1,
+        "fixAlphaTransparencyArtifacts": true,
+        "hasAlpha": false,
+        "type": "texture"
+      },
+      "ver": "1.0.3",
+      "imported": true,
+      "files": [
+        ".json",
+        ".png"
+      ],
+      "subMetas": {}
+    },
+    "3effa": {
+      "importer": "texture",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@3effa",
+      "displayName": "",
+      "id": "3effa",
+      "name": "UnnamedTexture-0.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "bf686506-2f3a-4fc8-9197-0a51e59883e2@88f5a"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "221a5": {
+      "importer": "texture",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@221a5",
+      "displayName": "",
+      "id": "221a5",
+      "name": "UnnamedTexture-1.texture",
+      "userData": {
+        "wrapModeS": "repeat",
+        "wrapModeT": "repeat",
+        "minfilter": "nearest",
+        "magfilter": "nearest",
+        "mipfilter": "nearest",
+        "anisotropy": 0,
+        "isUuid": true,
+        "imageUuidOrDatabaseUri": "bf686506-2f3a-4fc8-9197-0a51e59883e2@a0a36"
+      },
+      "ver": "1.0.22",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e453b": {
+      "importer": "gltf-material",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@e453b",
+      "displayName": "",
+      "id": "e453b",
+      "name": "runes_violet_19.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "831f0": {
+      "importer": "gltf-material",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@831f0",
+      "displayName": "",
+      "id": "831f0",
+      "name": "none_20.material",
+      "userData": {
+        "gltfIndex": 1
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9b42d": {
+      "importer": "gltf-material",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@9b42d",
+      "displayName": "",
+      "id": "9b42d",
+      "name": "mossy_5.material",
+      "userData": {
+        "gltfIndex": 2
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "91a14": {
+      "importer": "gltf-scene",
+      "uuid": "bf686506-2f3a-4fc8-9197-0a51e59883e2@91a14",
+      "displayName": "",
+      "id": "91a14",
+      "name": "portal.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [
+      {
+        "name": "runes_violet",
+        "uri": "bf686506-2f3a-4fc8-9197-0a51e59883e2@88f5a"
+      },
+      {
+        "name": "mossy",
+        "uri": "bf686506-2f3a-4fc8-9197-0a51e59883e2@a0a36"
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@12b8b",
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@2feb1",
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@c244a"
+      ],
+      "skeletons": [],
+      "textures": [
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@3effa",
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@221a5"
+      ],
+      "materials": [
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@e453b",
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@831f0",
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@9b42d"
+      ],
+      "scenes": [
+        "bf686506-2f3a-4fc8-9197-0a51e59883e2@91a14"
+      ]
+    }
+  }
+}

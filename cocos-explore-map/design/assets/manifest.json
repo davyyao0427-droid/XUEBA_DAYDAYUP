@@ -1,0 +1,459 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "avatar/opponent/0.png",
+      "width": 160,
+      "height": 160,
+      "source": "原型图.zip / 386b5d80-c08f-45d3-ac37-014e51d163c7.png，选人面板头像"
+    },
+    {
+      "path": "avatar/opponent/1.png",
+      "width": 160,
+      "height": 160,
+      "source": "原型图.zip / 386b5d80-c08f-45d3-ac37-014e51d163c7.png，选人面板头像"
+    },
+    {
+      "path": "avatar/opponent/2.png",
+      "width": 160,
+      "height": 160,
+      "source": "原型图.zip / 386b5d80-c08f-45d3-ac37-014e51d163c7.png，选人面板头像"
+    },
+    {
+      "path": "avatar/opponent/3.png",
+      "width": 160,
+      "height": 160,
+      "source": "原型图.zip / 386b5d80-c08f-45d3-ac37-014e51d163c7.png，选人面板头像"
+    },
+    {
+      "path": "avatar/opponent/4.png",
+      "width": 160,
+      "height": 160,
+      "source": "内置 ImageGen 原创学伴头像",
+      "prompt": "A square portrait avatar sticker for an original child-friendly educational app. A friendly original Chinese schoolchild with warm brown skin, short chestnut curly hair, teal round glasses and a lilac hoodie, smiling. Bust facing front, simple expressive portrait with dark ink outlines and round cheeks. Crop at chest. Isolated completely on transparent background. Flat clean cartoon linework; no text, branding, other objects, avatar frame, or background."
+    },
+    {
+      "path": "avatar/opponent/5.png",
+      "width": 160,
+      "height": 160,
+      "source": "内置 ImageGen 原创学伴头像",
+      "prompt": "A square portrait avatar sticker for an original child-friendly educational app. A friendly original East Asian schoolgirl with little black-brown twin buns, a tiny yellow hair ribbon, blue sweater, smiling inquisitively. Bust facing front, simple expressive portrait with dark ink outlines and round cheeks. Crop at chest. Isolated completely on transparent background. Flat clean cartoon linework; no text, branding, other objects, avatar frame, or background."
+    },
+    {
+      "path": "bg/album.png",
+      "width": 1600,
+      "height": 720,
+      "source": "内置 ImageGen 原创场景，按 P23 布局绘制独立背景层",
+      "prompt": "Full bleed landscape 20:9 empty illustrated background layer for a children’s educational mobile app. A blooming meadow with softly layered rows of green shrubs and pale grassy hills in the far distance, cyan summer sky, a rounded leafy tree only at the far left edge, distant hazy blue ridge. Light clear central field for a collection of cards. Crisp softly outlined cartoon storybook illustration. No words, letters, card panels, frames, characters, animals or logos. Simple uncluttered background. Original illustration."
+    },
+    {
+      "path": "bg/home.png",
+      "width": 1600,
+      "height": 720,
+      "source": "内置 ImageGen 原创场景，按 P07 布局绘制独立背景层",
+      "prompt": "Wide horizontal 20:9 background illustration for a Chinese children’s learning adventure mobile app. A sunlit flagstone courtyard of an original school training camp, a small domed pavilion, low wood fence and leafy trees far behind, clear morning sky and stone path leading to the entrance. Friendly place for a child to stand in the left foreground. Full-bleed scenery only, absolutely no text, logos, symbols, characters, faces, cards, progress bars or UI. Softly shaded clean hand-drawn cartoon illustration with rounded natural shapes and clear layers. All-original illustration. Gentle blue-green foliage, buttery golden light. Avoid visual clutter. Landscape format."
+    },
+    {
+      "path": "bg/loading.png",
+      "width": 1600,
+      "height": 720,
+      "source": "内置 ImageGen 原创场景，按 P28 布局绘制独立背景层",
+      "prompt": "Wide horizontal 20:9 background illustration for a Chinese children’s learning adventure mobile app. Deep woodland clearing at blue hour, richly layered arching tree silhouettes, hanging little leaves, luminous floating pollen, pale shaft of turquoise light in the middle of an empty path, small moss-covered stones and flowers. Bright enough to read as a children's illustration. Full-bleed scenery only, absolutely no text, logos, symbols, characters, faces, cards, progress bars or UI. Softly shaded clean hand-drawn cartoon illustration with rounded natural shapes and clear layers. All-original illustration. Gentle blue-green foliage, buttery golden light. Avoid visual clutter. Landscape format."
+    },
+    {
+      "path": "bg/parent.png",
+      "width": 1600,
+      "height": 720,
+      "source": "原型图.zip / 52fcf7c4-a820-4ac0-a5d8-9247b1db9650.png，无控件底色区域"
+    },
+    {
+      "path": "bg/prepare.png",
+      "width": 1600,
+      "height": 720,
+      "source": "内置 ImageGen 原创场景，按 P27 布局绘制独立背景层",
+      "prompt": "Wide horizontal 20:9 background illustration for a Chinese children’s learning adventure mobile app. A small wood-and-stone arch with two teal pennants at the entrance to a lush forest trail. Summer midday, vivid cyan sky, warm sunny white highlights, leafy canopy, little white and yellow wildflowers. Gentle storybook adventure. Full-bleed scenery only, absolutely no text, logos, symbols, characters, faces, cards, progress bars or UI. Softly shaded clean hand-drawn cartoon illustration with rounded natural shapes and clear layers. All-original illustration. Gentle blue-green foliage, buttery golden light. Avoid visual clutter. Landscape format."
+    },
+    {
+      "path": "bg/quiz.png",
+      "width": 1600,
+      "height": 720,
+      "source": "原型图.zip / 7e80d820-5882-44e7-9116-0d47974ac5b8.png，无控件底色区域"
+    },
+    {
+      "path": "bg/study.png",
+      "width": 1600,
+      "height": 720,
+      "source": "内置 ImageGen 原创场景，按 P10 布局绘制独立背景层",
+      "prompt": "Full bleed landscape 20:9 empty illustrated background layer for a children’s educational mobile app. Bright sky, two soft cumulus clouds and the smallest strip of green meadow along the very bottom edge, two groups of round bushes and tiny white flowers in lower corners. Very large simple blue sky behind lessons dashboard. Clean rounded children's adventure cartoon, cel shaded. No words, letters, card panels, frames, characters, animals or logos. Simple uncluttered background. Original illustration."
+    },
+    {
+      "path": "btn/disabled.png",
+      "width": 320,
+      "height": 80,
+      "source": "原型图.zip / 9fbe0ae9-5f56-452e-94ed-9c91083750b4.png，禁用色按钮"
+    },
+    {
+      "path": "btn/primary.png",
+      "width": 320,
+      "height": 80,
+      "source": "原型图.zip / 9fbe0ae9-5f56-452e-94ed-9c91083750b4.png，横向拼接按钮两端"
+    },
+    {
+      "path": "btn/secondary.png",
+      "width": 320,
+      "height": 80,
+      "source": "原型图.zip / 98a0b018-c575-427f-9ccf-91ada7663be1.png，横向拼接按钮两端"
+    },
+    {
+      "path": "card/back.png",
+      "width": 256,
+      "height": 288,
+      "source": "原型图.zip / 7e80d820-5882-44e7-9116-0d47974ac5b8.png，完整翻卡背面"
+    },
+    {
+      "path": "card/front.png",
+      "width": 256,
+      "height": 288,
+      "source": "原型图.zip / 7e80d820-5882-44e7-9116-0d47974ac5b8.png，白色正面底板；文字和插图由业务层叠加"
+    },
+    {
+      "path": "character/state/celebrate.png",
+      "width": 320,
+      "height": 256,
+      "source": "原型图.zip / 98a0b018-c575-427f-9ccf-91ada7663be1.png，从状态插画移除背景，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "character/state/empty.png",
+      "width": 320,
+      "height": 256,
+      "source": "原型图.zip / 70db2b92-36a9-44c5-86fa-50d7458bfb8b.png，左缘探头插画"
+    },
+    {
+      "path": "character/state/loading.png",
+      "width": 320,
+      "height": 256,
+      "source": "原型图.zip / 70db2b92-36a9-44c5-86fa-50d7458bfb8b.png，从状态插画移除背景，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "character/state/offline.png",
+      "width": 320,
+      "height": 256,
+      "source": "原型图.zip / 70db2b92-36a9-44c5-86fa-50d7458bfb8b.png，从状态插画移除背景，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "character/state/rest.png",
+      "width": 320,
+      "height": 256,
+      "source": "原型图.zip / ac8ced01-b5f5-489d-b985-4b14aa4b04cc.png，从状态插画移除背景，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "character/teacher/celebrate.png",
+      "width": 320,
+      "height": 384,
+      "source": "内置 ImageGen 原创占位，参照 原型图.zip / 35671320-f895-4dbe-a36e-bed1c59fb9ce.png 中虚拟老师",
+      "prompt": "Edit target: the reference is the original teacher from the user-supplied learning app mockup. Prepare a clean standalone waist-up sticker of this EXACT teacher, same brown ponytail, yellow tie, green vest, white shirt, yellow headband, green textbook and friendly cartoon linework. Pose: happy closed eyes and broad smile, holding her green book close with left arm and raising right hand in a friendly celebratory wave. Complete silhouette with both elbows and hem visible. Transparent background only and no plants, no UI border behind her, no text, extra icons, labels, sparkles, printed symbols or shadows. Center with space around the entire body. Vertically rectangular cutout."
+    },
+    {
+      "path": "character/teacher/encourage.png",
+      "width": 320,
+      "height": 384,
+      "source": "内置 ImageGen 原创占位，参照 原型图.zip / 35671320-f895-4dbe-a36e-bed1c59fb9ce.png 中虚拟老师",
+      "prompt": "Edit target: the reference is the original teacher from the user-supplied learning app mockup. Prepare a clean standalone waist-up sticker of this EXACT teacher, same brown ponytail, yellow tie, green vest, white shirt, yellow headband, green textbook and friendly cartoon linework. Pose: cheerful encouraging warm smile, left hand holding her green book, right elbow lifted in a small friendly fist pump. Complete silhouette with both elbows and hem visible. Transparent background only and no plants, no UI border behind her, no text, extra icons, labels, sparkles, printed symbols or shadows. Center with space around the entire body. Vertically rectangular cutout."
+    },
+    {
+      "path": "character/teacher/guide.png",
+      "width": 320,
+      "height": 384,
+      "source": "内置 ImageGen 原创占位，参照 原型图.zip / 35671320-f895-4dbe-a36e-bed1c59fb9ce.png 中虚拟老师",
+      "prompt": "Edit target: the reference is the original teacher from the user-supplied learning app mockup. Prepare a clean standalone waist-up sticker of this EXACT teacher, same brown ponytail, yellow tie, green vest, white shirt, yellow headband, green textbook and friendly cartoon linework. Pose: warm smile, upright posture, book hugged with left arm and right hand open and gently pointing toward the learning plan. Complete silhouette with both elbows and hem visible. Transparent background only and no plants, no UI border behind her, no text, extra icons, labels, sparkles, printed symbols or shadows. Center with space around the entire body. Vertically rectangular cutout."
+    },
+    {
+      "path": "cover/example.png",
+      "width": 240,
+      "height": 304,
+      "source": "原型图.zip / 86732cab-f601-40d2-afdc-e571d0daceae.png，保留教材插画，名称与词数由接口提供"
+    },
+    {
+      "path": "cover/upcoming.png",
+      "width": 240,
+      "height": 304,
+      "source": "原型图.zip / 86732cab-f601-40d2-afdc-e571d0daceae.png，待开放封面"
+    },
+    {
+      "path": "frame/r_base.png",
+      "width": 256,
+      "height": 96,
+      "source": "原型图.zip / 9cf39564-249e-4faf-bda7-f6ad37f43c05.png，保留底座灯条，补齐遮挡并换色"
+    },
+    {
+      "path": "frame/r_frame.png",
+      "width": 216,
+      "height": 216,
+      "source": "原型图.zip / σ╖▓τ▓ÿΦ┤┤ 2026-12-04 Σ╕ïσìê2.59.10.png，按稀有度抽取右上边角，镜像延伸"
+    },
+    {
+      "path": "frame/sr_base.png",
+      "width": 256,
+      "height": 96,
+      "source": "原型图.zip / 9cf39564-249e-4faf-bda7-f6ad37f43c05.png，保留底座灯条，补齐遮挡并换色"
+    },
+    {
+      "path": "frame/sr_frame.png",
+      "width": 216,
+      "height": 216,
+      "source": "原型图.zip / σ╖▓τ▓ÿΦ┤┤ 2026-12-04 Σ╕ïσìê2.59.10.png，按稀有度抽取右上边角，镜像延伸"
+    },
+    {
+      "path": "frame/ssr_base.png",
+      "width": 256,
+      "height": 96,
+      "source": "原型图.zip / 9cf39564-249e-4faf-bda7-f6ad37f43c05.png，保留底座灯条，补齐遮挡并换色"
+    },
+    {
+      "path": "frame/ssr_frame.png",
+      "width": 216,
+      "height": 216,
+      "source": "原型图.zip / σ╖▓τ▓ÿΦ┤┤ 2026-12-04 Σ╕ïσìê2.59.10.png，按稀有度抽取右上边角，镜像延伸"
+    },
+    {
+      "path": "icon/ball/advanced.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / 9fbe0ae9-5f56-452e-94ed-9c91083750b4.png，选用无横向分隔扣图样"
+    },
+    {
+      "path": "icon/ball/master.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / fec62d50-e2ea-4070-8aec-7513d2e56154.png，选用无横向分隔扣图样"
+    },
+    {
+      "path": "icon/ball/normal.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / fec62d50-e2ea-4070-8aec-7513d2e56154.png，选用无横向分隔扣图样"
+    },
+    {
+      "path": "icon/element/earth.png",
+      "width": 96,
+      "height": 96,
+      "source": "内置 ImageGen 原创占位",
+      "prompt": "Single standalone legible compact symbol for a child-friendly educational adventure mobile app. Two warm ochre angular little rocks, one slightly overlapping the other, shallow ridge etched into the larger rock. Simple silhouette, dark navy outline, clean cel shading. Icon fills the canvas with generous padding. No text, letters, circle backdrop, shadows, frame, branding or other objects. Transparent background."
+    },
+    {
+      "path": "icon/element/electric.png",
+      "width": 96,
+      "height": 96,
+      "source": "内置 ImageGen 原创占位",
+      "prompt": "Single standalone legible compact symbol for a child-friendly educational adventure mobile app. Single chunky angular lightning bolt with a white glint, colored warm golden yellow and honey amber. Simple silhouette, dark navy outline, clean cel shading. Icon fills the canvas with generous padding. No text, letters, circle backdrop, shadows, frame, branding or other objects. Transparent background."
+    },
+    {
+      "path": "icon/element/normal.png",
+      "width": 96,
+      "height": 96,
+      "source": "内置 ImageGen 原创占位",
+      "prompt": "Single standalone legible compact symbol for a child-friendly educational adventure mobile app. A single softly rounded four-point bright pearlescent star, pale beige and cream, forming a simple neutral-element emblem. One tiny highlight. Simple silhouette, dark navy outline, clean cel shading. Icon fills the canvas with generous padding. No text, letters, circle backdrop, shadows, frame, branding or other objects. Transparent background."
+    },
+    {
+      "path": "icon/element/steel.png",
+      "width": 96,
+      "height": 96,
+      "source": "内置 ImageGen 原创占位",
+      "prompt": "Single standalone legible compact symbol for a child-friendly educational adventure mobile app. A rounded hexagonal brushed steel nut, blue gray and silvery beveled facets, with a small hexagonal central hole. Simple silhouette, dark navy outline, clean cel shading. Icon fills the canvas with generous padding. No text, letters, circle backdrop, shadows, frame, branding or other objects. Transparent background."
+    },
+    {
+      "path": "icon/element/water.png",
+      "width": 96,
+      "height": 96,
+      "source": "原型图.zip / 9cf39564-249e-4faf-bda7-f6ad37f43c05.png，属性水滴"
+    },
+    {
+      "path": "icon/reward/advanced_ball.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / 9fbe0ae9-5f56-452e-94ed-9c91083750b4.png，奖励用双枚叠放"
+    },
+    {
+      "path": "icon/reward/master_ball.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / fec62d50-e2ea-4070-8aec-7513d2e56154.png，奖励用双枚叠放"
+    },
+    {
+      "path": "icon/reward/sprite_card.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，收藏卡，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "icon/reward/xp.png",
+      "width": 128,
+      "height": 128,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，经验箭头，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "icon/top/album.png",
+      "width": 96,
+      "height": 96,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，顶部对应图标，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "icon/top/more.png",
+      "width": 96,
+      "height": 96,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，顶部对应图标"
+    },
+    {
+      "path": "icon/top/parent.png",
+      "width": 96,
+      "height": 96,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，顶部对应图标，按轮廓去除外部界面像素并保留内部高光"
+    },
+    {
+      "path": "icon/top/textbook.png",
+      "width": 96,
+      "height": 96,
+      "source": "原型图.zip / 473d0b31-d74e-4bbb-936d-fb4c9cda4dae.png，顶部对应图标"
+    },
+    {
+      "path": "logo/app.png",
+      "width": 320,
+      "height": 320,
+      "source": "原型图.zip / 0e312694-98f4-4af0-a211-5b2837b1e9cd.png，启动页应用标题"
+    },
+    {
+      "path": "sfx/capture.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 440,
+      "source": "原创程序合成，正弦双泛音 / 784 Hz、622 Hz、784 Hz、988 Hz"
+    },
+    {
+      "path": "sfx/check_in.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 329,
+      "source": "原创程序合成，正弦双泛音 / 659 Hz、784 Hz、988 Hz"
+    },
+    {
+      "path": "sfx/correct.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 329,
+      "source": "原创程序合成，正弦双泛音 / 523 Hz、659 Hz、784 Hz"
+    },
+    {
+      "path": "sfx/flip.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 217,
+      "source": "原创程序合成，正弦双泛音 / 495 Hz、660 Hz"
+    },
+    {
+      "path": "sfx/incorrect.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 217,
+      "source": "原创程序合成，正弦双泛音 / 392 Hz、311 Hz"
+    },
+    {
+      "path": "sfx/level_up.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 552,
+      "source": "原创程序合成，正弦双泛音 / 392 Hz、523 Hz、659 Hz、784 Hz、1047 Hz"
+    },
+    {
+      "path": "sfx/reward.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 440,
+      "source": "原创程序合成，正弦双泛音 / 523 Hz、659 Hz、784 Hz、1047 Hz"
+    },
+    {
+      "path": "sfx/tap.wav",
+      "sampleRate": 22050,
+      "channels": 1,
+      "durationMs": 117,
+      "source": "原创程序合成，正弦双泛音 / 660 Hz、880 Hz"
+    },
+    {
+      "path": "sprite/129.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/companions/129/all_128.png，正面待机首帧 / 金角甲"
+    },
+    {
+      "path": "sprite/130.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/companions/130/all_128.png，正面待机首帧 / 齿轮蛙"
+    },
+    {
+      "path": "sprite/132.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/companions/132/all_128.png，正面待机首帧 / 铁甲熊"
+    },
+    {
+      "path": "sprite/205.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/companions/205/all_128.png，正面待机首帧 / 旋潮耳兽"
+    },
+    {
+      "path": "sprite/243.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/companions/243/all_128.png，正面待机首帧 / 回声巡蝠"
+    },
+    {
+      "path": "trainer/blue_classic.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/classic/portraits/trainer_blue.png"
+    },
+    {
+      "path": "trainer/blue_knight.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/knight/portraits/trainer_blue.png"
+    },
+    {
+      "path": "trainer/green_classic.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/classic/portraits/trainer_green.png"
+    },
+    {
+      "path": "trainer/green_knight.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/knight/portraits/trainer_green.png"
+    },
+    {
+      "path": "trainer/orange_classic.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/classic/portraits/trainer_orange.png"
+    },
+    {
+      "path": "trainer/orange_knight.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/knight/portraits/trainer_orange.png"
+    },
+    {
+      "path": "trainer/purple_classic.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/classic/portraits/trainer_purple.png"
+    },
+    {
+      "path": "trainer/purple_knight.png",
+      "width": 128,
+      "height": 128,
+      "source": "assets/bundles/trainers/knight/portraits/trainer_purple.png"
+    }
+  ]
+}

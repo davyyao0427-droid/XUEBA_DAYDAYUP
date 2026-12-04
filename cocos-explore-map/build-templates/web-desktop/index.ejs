@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN" data-explore-mode="<%= projectName === 'explore-mock' || projectName === 'cocos-explore-map' ? 'mock' : 'server' %>">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>森林探索</title>
+    <link rel="stylesheet" href="<%= cssUrl %>">
+    <link rel="icon" href="favicon.ico">
+    <style>
+      body { overflow: hidden; background: #28243a }
+      #GameDiv { width: 100vw; height: 100vh; border: 0; border-radius: 0; box-shadow: none }
+      #GameCanvas { display: block; touch-action: none }
+      #forest-touch {
+        --stick-size: clamp(98px, 23vmin, 140px);
+        --under: max(76px, 19vmin, env(safe-area-inset-bottom, 0px));
+        --left: max(14px, env(safe-area-inset-left, 0px));
+        --right: max(14px, env(safe-area-inset-right, 0px));
+        --key: clamp(48px, 11vmin, 64px);
+        position: fixed; z-index: 2; inset: 0; pointer-events: none;
+        font: 600 14px/1.2 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: #fff; -webkit-user-select: none; user-select: none;
+      }
+      #forest-touch[hidden] { display: none }
+      #forest-touch [data-control] { pointer-events: auto; touch-action: none; -webkit-tap-highlight-color: transparent }
+      #forest-touch button {
+        font: inherit; color: inherit; min-width: 44px; min-height: 44px; padding: 0 9px;
+        border: 1px solid #e6f4dbc4; border-radius: 14px; background: #263f36d9;
+        box-shadow: 0 2px 5px #1028207a; cursor: pointer;
+      }
+      #forest-touch button:focus-visible { outline: 3px solid #fff4b1; outline-offset: 2px }
+      #forest-touch button.pressed { background: #52785b; transform: translateY(1px) }
+      #forest-touch [data-control=look] {
+        position: absolute; inset: 16% 0 var(--under) 45%;
+      }
+      #forest-touch [data-control=look] span {
+        position: absolute; right: var(--right); bottom: calc(var(--key) + 10px);
+        color: #fff; font-size: 12px; text-shadow: 0 1px 3px #173426, 0 0 3px #173426;
+      }
+      #forest-touch [data-control=move] {
+        position: absolute; left: var(--left); bottom: var(--under); width: var(--stick-size); height: var(--stick-size);
+        box-sizing: border-box; border: 2px solid #eff7debf; border-radius: 50%; background: #29453780;
+        box-shadow: inset 0 0 0 6px #e5f3cf22, 0 2px 6px #17342666;
+      }
+      #forest-touch [data-control=move] i {
+        position: absolute; left: 50%; top: 50%; width: 34%; height: 34%; border-radius: 50%;
+        background: #e8f2ddea; box-shadow: 0 1px 5px #20372b99;
+        transform: translate(-50%, -50%) translate(var(--stick-x, 0px), var(--stick-y, 0px));
+      }
+      #forest-touch [data-control=move].running { border-color: #f3d77b }
+      #forest-touch [data-control=move].running i { background: #ffe8a6 }
+      #forest-touch [data-control=move] span {
+        position: absolute; left: 0; right: 0; bottom: 5px; text-align: center; white-space: nowrap;
+        font-size: 12px; text-shadow: 0 1px 3px #173426, 0 0 3px #173426;
+      }
+      .forest-actions, .forest-tools { position: absolute; display: flex; align-items: center; gap: 6px }
+      .forest-actions { right: var(--right); bottom: var(--under) }
+      #forest-touch .forest-actions button { width: var(--key); height: var(--key); padding: 0; border-radius: 50% }
+      #forest-touch [data-control=interact] { background: #f5da93; color: #392d15; border-color: #ffefc5 }
+      #forest-touch [data-control=ultimate] { background: #514766e0 }
+      .forest-tools { left: var(--left); bottom: calc(var(--under) + var(--stick-size) + 8px) }
+      #forest-touch .forest-tools button { font-size: 13px }
+      @media (max-height: 340px) {
+        #forest-touch { --stick-size: 84px; --under: max(66px, 19vmin, env(safe-area-inset-bottom, 0px)); --key: 44px }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="GameDiv" cc_exact_fit_screen="false">
+      <div id="Cocos3dGameContainer">
+        <canvas id="GameCanvas" width="<%= previewWidth %>" height="<%= previewHeight %>" tabindex="0" aria-label="森林探索"></canvas>
+      </div>
+    </div>
+    <div id="forest-touch" role="group" aria-label="森林触屏操作" hidden>
+      <div data-control="look" aria-label="拖动转动镜头"><span>滑动转向</span></div>
+      <div data-control="move" aria-label="移动摇杆，推远奔跑"><i></i><span>推远奔跑</span></div>
+      <div class="forest-tools">
+        <button type="button" data-control="inventory">背包</button>
+        <button type="button" data-control="pause">暂停</button>
+      </div>
+      <div class="forest-actions">
+        <button type="button" data-control="ultimate">大招</button>
+        <button type="button" data-control="interact">互动</button>
+        <button type="button" data-control="jump">跳跃</button>
+      </div>
+    </div>
+    <%- include(cocosTemplate, {}) %>
+  </body>
+</html>
