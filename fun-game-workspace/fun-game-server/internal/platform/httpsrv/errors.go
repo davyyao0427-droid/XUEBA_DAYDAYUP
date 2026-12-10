@@ -19,6 +19,7 @@ const (
 	CodeBadRequest            ErrorCode = "BAD_REQUEST"
 	CodeSessionInvalid        ErrorCode = "SESSION_INVALID"
 	CodeBanned                ErrorCode = "BANNED"
+	CodePlazaUnavailable      ErrorCode = "PLAZA_UNAVAILABLE"
 	CodeDependencyUnavailable ErrorCode = "DEPENDENCY_UNAVAILABLE"
 	CodeAccountNotConfigured  ErrorCode = "ACCOUNT_NOT_CONFIGURED"
 	CodeFeatureNotAvailable   ErrorCode = "FEATURE_NOT_AVAILABLE"
@@ -49,6 +50,7 @@ var errorResponses = map[ErrorCode]struct {
 	CodeBadRequest:            {http.StatusBadRequest, "请求参数无效"},
 	CodeSessionInvalid:        {http.StatusUnauthorized, "会话缺失或无效"},
 	CodeBanned:                {http.StatusForbidden, "账号已被禁用"},
+	CodePlazaUnavailable:      {http.StatusServiceUnavailable, "广场暂时进不去"},
 	CodeDependencyUnavailable: {http.StatusServiceUnavailable, "服务依赖暂不可用"},
 	CodeAccountNotConfigured:  {http.StatusServiceUnavailable, "未配置账号校验地址"},
 	CodeFeatureNotAvailable:   {http.StatusForbidden, "当前用户分组无权使用此功能"},

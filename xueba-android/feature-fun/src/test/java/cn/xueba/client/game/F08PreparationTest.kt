@@ -42,6 +42,30 @@ class F08PreparationTest {
         }
     }
 
+    @Test fun Plaza08_blockedPressReportsTheAdmissionThatNeverReachesTheGame() = runBlocking {
+        val previous = Analytics.reporter
+        val events = mutableListOf<Pair<String, Map<String, String>>>()
+        Analytics.reporter = EventReporter { name, fields -> events += name to fields }
+        try {
+            var allowed = true
+            val api = object : ProfileApi by backend {
+                override suspend fun permission() = FunPermission(allowed, if (allowed) null else "STUDY_FIRST")
+            }
+            val model = PreparationModel(api)
+            model.load(api.profile().profile)
+            assertNotNull(model.start())
+            assertTrue(events.isEmpty())
+            allowed = false
+            assertNull(model.start())
+            assertEquals(listOf(
+                "plaza_join_request" to emptyMap(),
+                "plaza_join_result" to mapOf("result" to "denied", "reason" to "STUDY_FIRST", "count" to "0")
+            ), events.filter { it.first.startsWith("plaza_") })
+        } finally {
+            Analytics.reporter = previous
+        }
+    }
+
     @Test fun F08_transient_failure_needs_an_acknowledged_offline_state_before_start() = runBlocking {
         var failure: Exception? = null
         val api = object : ProfileApi by backend {

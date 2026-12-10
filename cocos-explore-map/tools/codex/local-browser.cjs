@@ -53,4 +53,13 @@ async function offlineContext(browser, viewport, external, { hasTouch = false, i
   return context;
 }
 
-module.exports = { local, launchBrowser, offlineContext };
+// Creator's build template installs its import map asynchronously. Wait for the game
+// bundle before importing cc so the probe observes the same engine as the scene.
+async function openBuiltScene(page, url) {
+  await page.goto(url.href);
+  await page.waitForFunction(() => performance.getEntriesByType('resource').some(entry =>
+    new URL(entry.name).pathname.endsWith('/assets/main/index.js')), null, { polling: 100, timeout: 30000 });
+  await page.evaluate(async () => { window.engine = await System.import('cc'); });
+}
+
+module.exports = { local, launchBrowser, offlineContext, openBuiltScene };

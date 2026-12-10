@@ -26,8 +26,10 @@ import (
 )
 
 type journey21 struct {
+	uid    int64
 	t      *testing.T
-	server *httptest.Server
+	url    string
+	client *http.Client
 	timeMS atomic.Int64
 }
 
@@ -63,8 +65,8 @@ func newJourney21(t *testing.T) *journey21 {
 	t.Setenv("ACCOUNT_VERIFY_URL", "")
 	t.Setenv("FUN_MAIN_BASE_URL", "")
 	t.Setenv("FUN_MAIN_INTERNAL_TOKEN", "")
-	t.Setenv("FUN_PRACTICE_CONFIG", "../../"+defaultPracticeConfig)
-	j := &journey21{t: t}
+	t.Setenv("FUN_PRACTICE_CONFIG", "../../"+content.DefaultPracticeConfig)
+	j := &journey21{t: t, uid: 21}
 	// Monday 16:00 in Shanghai. Advance the real server's injected clock between HTTP calls.
 	j.timeMS.Store(time.Date(2026, 6, 8, 8, 0, 0, 0, time.UTC).UnixMilli())
 	api := testAPI(t)
@@ -73,8 +75,9 @@ func newJourney21(t *testing.T) *journey21 {
 	if err := api.setup(srv, db, nil); err != nil {
 		t.Fatal(err)
 	}
-	j.server = httptest.NewServer(srv.Mux)
-	t.Cleanup(j.server.Close)
+	server := httptest.NewServer(srv.Mux)
+	j.url, j.client = server.URL, server.Client()
+	t.Cleanup(server.Close)
 	t.Log("已新建独立空库，迁移并导入示例教材版本 1；启动回环 HTTP 服务")
 	return j
 }
@@ -87,16 +90,16 @@ func (j *journey21) call(method, path string, body, result any, status int) {
 			j.t.Fatal(err)
 		}
 	}
-	req, err := http.NewRequest(method, j.server.URL+path, &buf)
+	req, err := http.NewRequest(method, j.url+path, &buf)
 	if err != nil {
 		j.t.Fatal(err)
 	}
-	req.Header.Set("X-User-Id", "21")
+	req.Header.Set("X-User-Id", strconv.FormatInt(j.uid, 10))
 	req.Header.Set("Content-Type", "application/json")
 	if path == "/api/sprites/exchange" {
 		req.Header.Set("Idempotency-Key", "task21-user21-exchange1")
 	}
-	res, err := j.server.Client().Do(req)
+	res, err := j.client.Do(req)
 	if err != nil {
 		j.t.Fatalf("%s %s: %v", method, path, err)
 	}
@@ -144,7 +147,7 @@ func (j *journey21) profile(path string, body object21, step int, newUser bool) 
 			continue // The grant is nested inside activeSprite.
 		}
 		if !reflect.DeepEqual(out.Profile[k], v) {
-			j.t.Fatalf("step %d: %s=%v, want %v", step, k, out.Profile[k], v)
+			j.t.Fatalf("onboarding step %d returned a different %s", step, k)
 		}
 	}
 	return out.Profile

@@ -89,6 +89,8 @@ POST /api/onboarding/1
 
 ### GET /api/config
 
+启用广场时，`plaza` 返回房间容量、空闲请离秒数、昵称显示开关和退到后台后的离场秒数。
+
 App 根据版本更新显示值。奖励中的 dailyLimit 按天计。捕获基础概率和倍率按稀有度与球种取值。家长时长选项以分钟计，0 表示不限。
 
 ```http
@@ -112,7 +114,8 @@ GET /api/config
  "starterCards":[129,130,132],"onboardingAdvancedBalls":2,
  "parentOptions":{"learningModes":["free","weekdayStudy","custom"],"funDailyMinutes":[0,15,30,45,60],
  "separateWeekend":[false,true],"studyBeforePlay":[false,true],"appDailyMinutes":[0,30,60,90,120],
- "extensionMinutes":[15,30]},"promotion":{"visible":false},"heartbeatSeconds":60}
+ "extensionMinutes":[15,30]},"promotion":{"visible":false},"heartbeatSeconds":60,
+ "plaza":{"capacity":20,"idleKickSeconds":600,"showNicknames":true,"backgroundLeaveSeconds":30}}
 ```
 
 ### GET /api/textbooks
@@ -348,6 +351,58 @@ GET /api/balls
 ```json
 {"advanced":2,"master":0}
 ```
+
+## 多人广场
+
+### POST /api/plaza/join
+
+使用本页开头的学霸会话头。首次进入可留空请求体或发送 `{}`。重连时可传上次的 `roomId` 作为 `preferRoomId`；节点仍持有原房间且有空位时，会优先分配原房间。训练家、装扮、昵称和出战精灵由服务端读取。
+
+```http
+POST /api/plaza/join
+
+{"preferRoomId":"00000000000000000000000000000001"}
+```
+
+**200 OK**
+
+```json
+{"sessionId":"00000000000000000000000000000002","roomId":"00000000000000000000000000000001",
+ "wsUrl":"ws://127.0.0.1:8090/plaza/ws","token":"00000000000000000000000000000003","expiresAt":"2026-12-06T10:00:30Z",
+ "capacity":20,"tickHz":10,"mapHalfSizeCm":2000,"maxSpeedCmPerSec":1000,"idleKickSeconds":600}
+```
+
+直接连接返回的 `wsUrl`，在 `expiresAt` 前用一次性 `token` 入场。示例中的编号、入场口令和地址仅用于说明。响应同时给出房间容量、每秒同步次数、场地半边长（厘米）、速度上限（厘米/秒）和空闲请离秒数。重复进入会请离旧会话。
+
+| HTTP | error | 触发条件 |
+|---|---|---|
+| 400 | BAD_REQUEST | 请求不合法，或账号没有有效出战精灵 |
+| 401 | SESSION_INVALID | 会话缺失、无效或过期 |
+| 403 | BANNED | 账号已禁用 |
+| 403 | FEATURE_NOT_AVAILABLE | 对照组账号 |
+| 403 | STRICT_DAY | 家长设置为工作日严肃学，当天为工作日 |
+| 403 | OUT_OF_WINDOW | 当前不在允许时段 |
+| 403 | FUN_TIME_USED_UP | 当天趣味练时长用完，含未结算的森林和广场时长 |
+| 403 | STUDY_FIRST | 家长要求先学习，当天学习尚未完成 |
+| 503 | ACCOUNT_NOT_CONFIGURED | 未配置账号校验服务 |
+| 503 | DEPENDENCY_UNAVAILABLE | 账号校验或业务数据库暂不可用 |
+| 503 | PLAZA_UNAVAILABLE | 广场未启用、Redis 不可用，或未能获得有效席位。客户端可提供“直接开始游戏”入口 |
+
+**广场节点对接样例**
+
+节点在管理端口接受 `POST /internal/plaza/reserve`，用 `X-Internal-Token` 请求头鉴权。请求和成功响应示例如下。申请顺序按节点人数从多到少，最多尝试三个节点，每次调用超时两秒。
+
+```json
+{"sessionId":"00000000000000000000000000000002","userId":21001,"nickname":"小禾","trainerId":"blue",
+ "skinId":"classic","speciesNo":129,"level":2,"maxStayMs":180000,"stayReason":"OUT_OF_WINDOW",
+ "preferRoomId":"00000000000000000000000000000001"}
+```
+
+```json
+{"roomId":"00000000000000000000000000000001","slot":3,"token":"00000000000000000000000000000003","expiresAt":"2026-12-06T10:00:30Z"}
+```
+
+`preferRoomId` 可省略。节点按 `maxStayMs` 安排到时请离，`stayReason` 可为 `FUN_TIME_USED_UP` 或 `OUT_OF_WINDOW`。不限时时传 0 和空字符串。房间已满且无法新建，或节点正在排空时，节点返回 409。
 
 ## 趣味练
 

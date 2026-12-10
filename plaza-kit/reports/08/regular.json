@@ -1,0 +1,22 @@
+{
+  "apk_sha256": "dffedf65d8fa1830c02d239acf1aad481107d44986fe9e7243d24eddc755813f",
+  "regular_host": true,
+  "same_game_process_on_reentry": true,
+  "http_calls": [
+    "join",
+    "run:403:STUDY_FIRST",
+    "join"
+  ],
+  "events": [
+    "plaza_join_request",
+    "plaza_join_result result=success reason=NONE count=9",
+    "plaza_match elapsedMs=49909 count=9",
+    "plaza_leave elapsedMs=51417 method=match",
+    "fun_start_request",
+    "fun_start_denied reason=STUDY_FIRST",
+    "plaza_join_result result=success reason=NONE count=9",
+    "plaza_leave elapsedMs=2638 method=return"
+  ],
+  "denied_text": "请先完成今日学习计划",
+  "returned_home": true
+}

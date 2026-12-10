@@ -1,0 +1,120 @@
+{
+  "capacity": {
+    "server": {
+      "players": 4000,
+      "rooms": 200,
+      "samples": 61,
+      "seconds": 60.008600375,
+      "tickCount": 120018,
+      "tickSecondsSum": 5.873360260000071,
+      "cumulativeTickBucketsSec": {
+        "0.0001": 117829,
+        "0.00025": 119063,
+        "0.0005": 119446,
+        "0.001": 119647,
+        "0.002": 119754,
+        "0.005": 119876,
+        "0.01": 119940,
+        "0.05": 120018,
+        "0.1": 120018,
+        "+Inf": 120018
+      },
+      "messagesReceived": 2178425,
+      "messagesSent": 2400356,
+      "rssStartKiB": 207120,
+      "rssMinKiB": 207120,
+      "rssPeakKiB": 253216,
+      "rssEndKiB": 253216,
+      "cpuSeconds": 82.52000000000001,
+      "cpuPercentOneCore": 137.51362218802626
+    },
+    "client": {
+      "event": "summary",
+      "bots": 4000,
+      "rooms": 200,
+      "fullRooms": 200,
+      "moves": 2359542,
+      "minMovesPerBot": 589,
+      "observerPlayers": 20,
+      "observerBytes": 240372,
+      "observerWireBytes": 242942,
+      "observerMovingPeers": 19,
+      "observerSelfMoved": true,
+      "sampleSeconds": 65.0000395
+    },
+    "ready": {
+      "event": "ready",
+      "bots": 4000,
+      "rooms": 200,
+      "fullRooms": 200
+    },
+    "test": "TestPlaza05FullNode",
+    "idleRssKiB": 14384
+  },
+  "last-seat": {
+    "server": {
+      "players": 20,
+      "rooms": 1,
+      "samples": 60,
+      "seconds": 60.027193291,
+      "tickCount": 600,
+      "tickSecondsSum": 0.052534254000000224,
+      "cumulativeTickBucketsSec": {
+        "0.0001": 492,
+        "0.00025": 587,
+        "0.0005": 597,
+        "0.001": 599,
+        "0.002": 599,
+        "0.005": 600,
+        "0.01": 600,
+        "0.05": 600,
+        "0.1": 600,
+        "+Inf": 600
+      },
+      "messagesReceived": 10797,
+      "messagesSent": 12000,
+      "rssStartKiB": 267456,
+      "rssMinKiB": 267376,
+      "rssPeakKiB": 267456,
+      "rssEndKiB": 267392,
+      "cpuSeconds": 2.039999999999992,
+      "cpuPercentOneCore": 3.3984597449200633
+    },
+    "client": {
+      "event": "summary",
+      "bots": 1,
+      "rooms": 1,
+      "fullRooms": 1,
+      "moves": 582,
+      "minMovesPerBot": 582,
+      "observerPlayers": 20,
+      "observerBytes": 236667,
+      "observerWireBytes": 239267,
+      "observerMovingPeers": 19,
+      "observerSelfMoved": true,
+      "sampleSeconds": 65.001054834
+    },
+    "ready": {
+      "event": "ready",
+      "bots": 19,
+      "rooms": 1,
+      "fullRooms": 0
+    },
+    "fill": {
+      "event": "summary",
+      "bots": 19,
+      "rooms": 1,
+      "fullRooms": 0,
+      "moves": 14520,
+      "minMovesPerBot": 764,
+      "observerPlayers": 19,
+      "observerBytes": 306158,
+      "observerWireBytes": 309562,
+      "observerMovingPeers": 19,
+      "observerSelfMoved": true,
+      "sampleSeconds": 85.000245542
+    },
+    "test": "TestPlaza05LastSeat",
+    "idleRssKiB": 267456
+  }
+}

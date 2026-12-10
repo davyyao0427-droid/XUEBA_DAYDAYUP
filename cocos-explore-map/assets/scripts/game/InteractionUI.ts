@@ -1,6 +1,7 @@
 import { androidForest, forestLaunch } from '../net/AndroidForest';
 import { _decorator, Camera, Canvas, Component, Layers, native, Node, screen, SpriteFrame, Texture2D, UITransform, view } from 'cc';
 import { readSettings, type ExploreSettings } from '../core/ExploreSettings';
+import type { ForestNavigation } from './FunForest';
 import type { AudioBus } from './AudioBus';
 import { element } from './ForestUI';
 import { forestViewport } from './ForestViewport';
@@ -13,6 +14,7 @@ const { ccclass } = _decorator;
 const storageKey = 'explore.forest.settings.v1';
 export type InterfaceSetup = {
   freshSettings?: boolean;
+  plazaPreview?: ForestNavigation;
   quit?: () => void;
   words: Record<string, string>; trainerName: string; companionName: string;
   portrait: Texture2D; attribute: Texture2D; camera: Camera; audio: AudioBus;

@@ -226,3 +226,21 @@ test('F10 a locally completed offline run reports its elapsed time once without 
     {name: 'fun_end', fields: {outcome: 'loss', elapsedMs: 20_000, offline: true}},
   ]);
 });
+
+test('Plaza08 each accepted settlement button reports its single enum and repeated or unavailable choices report nothing', async () => {
+  for (const choice of ['replay', 'plaza', 'study'] as const) {
+    const reports: { name: string; fields: Record<string, unknown> }[] = [];
+    const { flow } = setup(undefined, undefined, (name, fields) => reports.push({ name, fields }));
+    flow.chooseSettlement(choice);
+    await flow.open();
+    flow.setPage();
+    const won = choice !== 'study';
+    await flow.finish(won, 10);
+    if (won) flow.chooseSettlement('study');
+    flow.chooseSettlement(choice);
+    flow.chooseSettlement(choice);
+    assert.deepEqual(reports.filter(event => event.name === 'plaza_settlement_choice'), [
+      { name: 'plaza_settlement_choice', fields: { choice } },
+    ]);
+  }
+});

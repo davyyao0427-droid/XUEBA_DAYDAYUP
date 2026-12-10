@@ -55,6 +55,7 @@ class LaunchStore(private val privateDir: File) {
         require(p.getValue("trainerId").jsonPrimitive.content in setOf("blue", "orange", "green", "purple"))
         require(p.getValue("skinId").jsonPrimitive.content in setOf("classic", "knight"))
         require(p.getValue("deviceTier").jsonPrimitive.content in setOf("low", "medium", "high"))
+        p["entry"]?.let { require(it is JsonPrimitive && it.isString && it.content in setOf("forest", "plaza")) }
         val sprite = p.getValue("activeSprite").jsonObject
         require(sprite.number("cardNo") > 0 && sprite.number("level") > 0)
         val insets = p.getValue("safeArea").jsonObject

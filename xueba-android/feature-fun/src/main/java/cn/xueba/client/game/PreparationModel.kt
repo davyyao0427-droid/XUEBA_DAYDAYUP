@@ -53,6 +53,7 @@ internal class PreparationModel(private val api: ProfileApi) : ViewModel() {
         val acknowledged = offline
         var launch = false
         val ok = operate { launch = allowed() }
+        restriction?.let(Analytics::plazaPreflightDenied)
         return current.takeIf { (ok && launch) || (!ok && acknowledged && offline && restriction == null && error == null) }
     }
 

@@ -19,7 +19,7 @@ export class FunHttpError extends Error {
   }
 }
 
-export type FunRequest = { url: string; headers: Record<string, string>; method: 'GET' | 'POST'; body?: string };
+export type FunRequest = { url: string; headers: Record<string, string>; method: 'GET' | 'POST'; body?: string; timeoutMs?: number };
 export type FunTransport = (request: FunRequest) => Promise<{ status: number; text: string }>;
 const timeoutMs = 8_000;
 
@@ -27,7 +27,7 @@ const timeoutMs = 8_000;
 const send: FunTransport = request => new Promise((resolve, reject) => {
   const xhr = new XMLHttpRequest();
   xhr.open(request.method, request.url, true);
-  xhr.timeout = timeoutMs;
+  xhr.timeout = request.timeoutMs ?? timeoutMs;
   for (const [name, value] of Object.entries(request.headers)) xhr.setRequestHeader(name, value);
   xhr.onload = () => resolve({ status: xhr.status, text: xhr.responseText });
   xhr.onerror = () => reject(new FunHttpError(0, 'NETWORK'));
@@ -64,14 +64,14 @@ export class FunApi {
     this.transport = transport;
   }
 
-  private async request<T>(path: string, body?: object): Promise<T> {
+  protected async request<T>(path: string, body?: object, requestTimeoutMs = timeoutMs): Promise<T> {
     const message = body === undefined ? undefined : JSON.stringify(body);
     for (let attempt = 0; ; attempt++) {
       const session = this.session;
       const headers: Record<string, string> = this.local ? { 'X-User-Id': this.userId } : { Authorization: 'Bearer ' + session };
       if (message !== undefined) headers['Content-Type'] = 'application/json';
       const response = await this.transport({
-        url: this.base + path, method: message === undefined ? 'GET' : 'POST', headers, body: message,
+        url: this.base + path, method: message === undefined ? 'GET' : 'POST', headers, body: message, timeoutMs: requestTimeoutMs,
       });
       if (response.status === 401 && attempt === 0) {
         try {

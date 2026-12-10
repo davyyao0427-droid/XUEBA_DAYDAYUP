@@ -6,7 +6,7 @@ import { type Inventory } from '../core/Inventory';
 import { Pc } from '../core/Pc';
 import type { PlayerMotor } from '../core/PlayerMotor';
 import type { QuizProvider } from '../core/QuizProvider';
-import type { FunForest } from './FunForest';
+import type { FunForest, ForestNavigation } from './FunForest';
 import { FunPanels, type FunArt } from './FunPanels';
 import { InputState } from './InputState';
 import { AudioBus } from './AudioBus';
@@ -41,6 +41,7 @@ export class Interactables extends Component {
   run!: InteractionRun;
   fun?: FunForest;
   private funPanels?: FunPanels;
+  private plazaPreview?: ForestNavigation;
   private funWords?: Record<string, string>;
   private readonly soundedSlots = new Set<number>();
   private hostBack = () => {
@@ -106,6 +107,7 @@ export class Interactables extends Component {
     embedded?: { flow: FunForest; art: FunArt; elapsed: () => number },
   ) {
     this.controls = controls;
+    this.plazaPreview = setup.plazaPreview;
     this.motor = motor;
     this.view = view;
     this.ui = ui;
@@ -150,7 +152,7 @@ export class Interactables extends Component {
       },
     }, setup);
     if (embedded) {
-      this.funPanels = new FunPanels(ui.modals, embedded.flow, embedded.art, () => director.loadScene('Explore'));
+      this.funPanels = new FunPanels(ui.modals, embedded.flow, embedded.art);
       this.nativeWindow.xuebaForestBack = this.hostBack;
       this.redraw();
     }
@@ -280,7 +282,8 @@ export class Interactables extends Component {
       if (page.receipt.hit) this.sounds.companionVoice.play(page.target.cardNo);
     }
     if (this.fun?.page && (!this.controls.paused || !!this.result)) this.funPanels!.draw();
-    else if (this.result) panels.settlement(this.result, this.run.bag, () => director.loadScene('Explore'));
+    else if (this.result) panels.settlement(this.result, this.run.bag,
+      this.plazaPreview?.replay ?? (() => director.loadScene('Explore')), this.plazaPreview?.plaza);
     else if (this.controls.paused && this.settingsOpen) panels.settings(this.ui.settings);
     else if (this.controls.paused) panels.pause(this.ui.companionName, this.run.bag);
     else if (this.upgrade) panels.levelUp(this.upgrade.skill, this.upgrade.level, this.upgrade.offers);

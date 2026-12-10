@@ -1,7 +1,7 @@
 import { Color, Graphics, Label, Node, Sprite, SpriteFrame, tween, Vec3 } from 'cc';
 import type { BallKind, Encounter } from '../net/FunSession';
 import { click, element, label, plate } from './ForestUI';
-import type { FunForest, FunPage } from './FunForest';
+import { settlementChoices, type FunForest, type FunPage } from './FunForest';
 import type { Modals } from './Modals';
 
 const ballKinds: BallKind[] = ['normal', 'advanced', 'master'];
@@ -15,7 +15,7 @@ export type FunArt = {
 
 export class FunPanels {
   private previous?: FunPage;
-  constructor(private modals: Modals, private flow: FunForest, private art: FunArt, private replay: () => void) {}
+  constructor(private modals: Modals, private flow: FunForest, private art: FunArt) {}
   private text(key: string) { return this.art.words[key]; }
   private title(n: Node, text: string, x: number, y: number, w: number) {
     const title = label(n, text, x, y, w, 31, this.art.colors.text);
@@ -131,10 +131,17 @@ export class FunPanels {
       const rarity = this.flow.session.encounters.find(e => e.cardNo === sprite.cardNo)?.rarity ?? '';
       label(entry, this.name(sprite.cardNo) + ' ' + rarity, 0, -25, Math.min(140, step-8), 14, c.text).overflow = Label.Overflow.SHRINK;
     });
-    if (won !== null) this.action(card, won ? 'Replay' : 'Study', this.text(won ? 'replay' : 'study'), -66, -114, 232,
-      won ? this.replay : () => this.flow.leave('study'));
-    this.action(card, 'Return', this.text('return'), won === null ? 0 : 142, -114, 120,
-      () => this.flow.leave(won === null ? 'exit' : 'normal'), true);
+    if (won === null) {
+      this.action(card, 'Return', this.text('return'), 0, -114, 148, () => this.flow.leave('exit'));
+      return;
+    }
+    const choices = settlementChoices(won);
+    const buttons = { study: ['Study', 'study'], replay: ['Replay', 'replay'], plaza: ['Plaza', 'returnPlaza'] };
+    choices.forEach((choice, i) => {
+      const [id, key] = buttons[choice];
+      const x = (i - (choices.length - 1) / 2) * 172;
+      this.action(card, id, this.text(key), x, -114, 160, () => this.flow.chooseSettlement(choice), i > 0);
+    });
   }
   draw() {
     const p = this.flow.page;

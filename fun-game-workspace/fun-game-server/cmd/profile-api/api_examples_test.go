@@ -34,6 +34,7 @@ func TestTask21ClientAPIExamples(t *testing.T) {
 		{"GET /api/sprites/dex", "cards owned total capture"},
 		{"POST /api/sprites/exchange", "spriteId cardNo"},
 		{"GET /api/balls", "advanced master"},
+		{"POST /api/plaza/join", "sessionId roomId wsUrl token expiresAt capacity tickHz mapHalfSizeCm maxSpeedCmPerSec idleKickSeconds"},
 		{"GET /api/fun/permission", "allowed"},
 		{"POST /api/fun/runs", "runId encounters rulesVersion levelMultiplier"},
 		{"POST /api/fun/runs/{id}/captures", "slot ballKind hit pity spriteId"},
@@ -61,6 +62,7 @@ func TestTask21ClientAPIExamples(t *testing.T) {
 	}
 
 	t.Setenv("FUN_PRACTICE_CONFIG", "")
+	t.Setenv("PLAZA_INTERNAL_TOKEN", "test-plaza-01")
 	mux := dailyMux(t, "local", "", nil)
 	for _, example := range examples {
 		route := example.route

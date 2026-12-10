@@ -52,6 +52,18 @@
       }
     }
   },
+  "plaza": {
+    "capacity": 20,
+    "tickHz": 10,
+    "mapHalfSizeCm": 2000,
+    "maxSpeedCmPerSec": 1000,
+    "idleKickSeconds": 600,
+    "reserveSeconds": 30,
+    "usageReportSeconds": 60,
+    "maxRoomsPerNode": 200,
+    "showNicknames": true,
+    "backgroundLeaveSeconds": 30
+  },
   "promotion": {"visible": false},
   "cards": [
     {"no": 129, "rarity": "R", "name": "金角甲", "attribute": "钢", "skillName": "金属利刃", "introduction": "尖锐刃面在近处迅速闪动，交错金属锋光伴着短促清鸣掠出。"},

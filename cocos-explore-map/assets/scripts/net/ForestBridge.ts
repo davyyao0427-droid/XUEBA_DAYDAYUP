@@ -2,7 +2,16 @@
 // launch file once. Keep the session in memory and never echo raw bridge data.
 import { TRAINERS, type Skin, type Trainer } from '../core/Loadout';
 
+export type GameEntry = 'forest' | 'plaza';
+
+export function gameEntry(value: unknown): GameEntry {
+  if (value === undefined || value === null || value === 'forest') return 'forest';
+  if (value === 'plaza') return value;
+  throw new Error('游戏入口无效');
+}
+
 export type ForestLaunch = {
+  entry?: GameEntry;
   userId: string; session: string; apiBase: string; trainerId: Trainer; skinId: Skin;
   activeSprite: { cardNo: number; level: number };
   deviceTier: 'low' | 'medium' | 'high';
@@ -34,6 +43,7 @@ export function decodeLaunch(text: string): ForestLaunch {
       n => typeof n === 'number' && Number.isSafeInteger(n) && n > 0) || !object(v.safeArea)) {
     throw new Error('森林启动参数无效');
   }
+  if (v.entry !== undefined && v.entry !== 'forest' && v.entry !== 'plaza') throw new Error('游戏入口无效');
   if (v.displayDensity !== undefined &&
       (typeof v.displayDensity !== 'number' || !Number.isFinite(v.displayDensity) || v.displayDensity <= 0)) {
     throw new Error('森林显示密度无效');

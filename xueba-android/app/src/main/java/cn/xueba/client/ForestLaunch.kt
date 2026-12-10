@@ -61,6 +61,7 @@ internal fun forestPayload(team: Preparation, identity: Identity, apiBase: Strin
     put("session", simulatedSession ?: local?.userId ?: requireNotNull(bearer).session)
     put("authMode", if (simulatedSession == null && local != null) "local" else "bearer")
     put("apiBase", apiBase)
+    put("entry", "plaza")
     put("trainerId", team.profile.trainerId ?: "blue")
     put("skinId", team.profile.skinId ?: "classic")
     putJsonObject("activeSprite") { put("cardNo", sprite.cardNo); put("level", sprite.level) }

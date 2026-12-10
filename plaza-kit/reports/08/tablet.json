@@ -1,0 +1,84 @@
+{
+  "screen": [
+    1600,
+    1200
+  ],
+  "density": 240,
+  "role": "tablet",
+  "cycles": 5,
+  "players": 9,
+  "initial_bots": 8,
+  "same_game_process": true,
+  "host_bound_during_game": true,
+  "host_unbound_after_exit": true,
+  "control_home_hides_preparation_and_plaza": true,
+  "settlement_buttons": [
+    "再来一局",
+    "回广场",
+    "带它去学习"
+  ],
+  "samples": [
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 279038,
+        "textures": 80359804
+      },
+      "total_pss_kib": 178465,
+      "native_heap_pss_kib": 41323,
+      "native_heap_alloc_kib": 49024
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 98307452
+      },
+      "total_pss_kib": 245021,
+      "native_heap_pss_kib": 95327,
+      "native_heap_alloc_kib": 85127
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 98307452
+      },
+      "total_pss_kib": 250197,
+      "native_heap_pss_kib": 98423,
+      "native_heap_alloc_kib": 88362
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 98307452
+      },
+      "total_pss_kib": 256445,
+      "native_heap_pss_kib": 104559,
+      "native_heap_alloc_kib": 88164
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 98307452
+      },
+      "total_pss_kib": 257513,
+      "native_heap_pss_kib": 105387,
+      "native_heap_alloc_kib": 88451
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 98307452
+      },
+      "total_pss_kib": 247857,
+      "native_heap_pss_kib": 94455,
+      "native_heap_alloc_kib": 88534
+    }
+  ],
+  "replay_started_new_forest": true,
+  "study_highlight_visible": true
+}

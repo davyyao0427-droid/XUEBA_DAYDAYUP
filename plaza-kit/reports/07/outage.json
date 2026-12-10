@@ -1,0 +1,21 @@
+{
+  "same_game_pid_after_disconnect": true,
+  "reconnect_observed": true,
+  "join_attempts_ms": [
+    1796642983777,
+    1796642986378,
+    1796642988460,
+    1796642992517
+  ],
+  "disconnected_dialog": [
+    "广场连接断开了",
+    "重试",
+    "直接开始游戏"
+  ],
+  "unavailable_dialog": [
+    "广场暂时进不去",
+    "重试",
+    "直接开始游戏"
+  ],
+  "direct_forest_loaded": true
+}

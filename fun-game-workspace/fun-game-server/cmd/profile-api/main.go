@@ -3,8 +3,6 @@ package main
 import (
 	"fmt"
 	"os"
-	"os/signal"
-	"syscall"
 
 	"github.com/jackc/pgx/v5/pgxpool"
 	"github.com/redis/go-redis/v9"
@@ -20,6 +18,7 @@ import (
 	"xueba.local/server/internal/platform/config"
 	"xueba.local/server/internal/platform/httpsrv"
 	"xueba.local/server/internal/platform/log"
+	"xueba.local/server/internal/plaza"
 	"xueba.local/server/internal/practice"
 	"xueba.local/server/internal/profile"
 )
@@ -35,7 +34,17 @@ func (api profileAPI) setup(s *httpsrv.Server, db *pgxpool.Pool, rdb *redis.Clie
 		return err
 	}
 	practiceSessions := httpsrv.NewPracticeSession(cfg.Env, os.Getenv("ACCOUNT_VERIFY_URL"), rdb)
-	content.RegisterConfig(s.Mux, api.rules, practiceSessions)
+	tokenErr := plaza.CheckInternalToken()
+	if tokenErr != nil {
+		log.Error("广场功能未启用", "config_error", tokenErr.Error())
+	}
+	var seats plaza.SeatAllocator
+	if tokenErr == nil {
+		seats = plaza.NewNodeAllocator(rdb, os.Getenv("PLAZA_INTERNAL_TOKEN"))
+	}
+	plaza.RegisterJoin(s.Mux, db, api.rules, api.clock, practiceSessions, cfg.Env == "local", seats)
+	plaza.RegisterUsage(s.Mux, db, api.clock, os.Getenv("PLAZA_INTERNAL_TOKEN"))
+	content.RegisterConfig(s.Mux, api.rules, practiceSessions, tokenErr == nil)
 	parent.Register(s.Mux, db, api.rules, api.clock, practiceSessions)
 	profile.RegisterDaily(s.Mux, profile.NewDailyPGRepo(db), practiceSessions, cfg.Env == "local", api.rules)
 	profile.RegisterOnboarding(s.Mux, db, api.rules, api.clock, practiceSessions, cfg.Env == "local")
@@ -53,40 +62,14 @@ func (api profileAPI) setup(s *httpsrv.Server, db *pgxpool.Pool, rdb *redis.Clie
 	return nil
 }
 
-const defaultPracticeConfig = "config/gameplay/practice.v1.json"
-
-func openRules(defaultPath string) (*content.Store, error) {
-	path := os.Getenv("FUN_PRACTICE_CONFIG")
-	if path == "" {
-		path = defaultPath
-	}
-	return content.OpenConfig(path)
-}
-
 func run() error {
-	rules, err := openRules(defaultPracticeConfig)
+	rules, err := content.OpenPracticeConfig(content.DefaultPracticeConfig)
 	if err != nil {
 		return fmt.Errorf("practice config: %w", err)
 	}
 
-	hup := make(chan os.Signal, 1)
-	signal.Notify(hup, syscall.SIGHUP)
-	stopped := make(chan struct{})
-	go func() {
-		defer close(stopped)
-		for range hup {
-			if err := rules.Reload(); err != nil {
-				log.Error("学霸配置重载失败", "rules_version", fmt.Sprint(rules.Snapshot().Version), "config_error", err.Error())
-			} else {
-				log.Info("学霸配置已重载", "rules_version", fmt.Sprint(rules.Snapshot().Version))
-			}
-		}
-	}()
-	defer func() {
-		signal.Stop(hup)
-		close(hup)
-		<-stopped
-	}()
+	stopReload := rules.WatchSIGHUP()
+	defer stopReload()
 
 	return app.Run("profile-api", profileAPI{rules: rules}.setup)
 }

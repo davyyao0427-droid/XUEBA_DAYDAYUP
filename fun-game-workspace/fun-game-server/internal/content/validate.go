@@ -13,6 +13,9 @@ func (c *Config) validate() error {
 	if c.Version <= 0 || c.ContentVersion <= 0 {
 		return fmt.Errorf("version and contentVersion must be positive")
 	}
+	if err := c.Plaza.validate(); err != nil {
+		return err
+	}
 	free, ok := c.Tiers["free"]
 	if !ok || len(c.Tiers) != 1 {
 		return fmt.Errorf("tiers must contain exactly the free tier in the first release")
@@ -41,6 +44,28 @@ func (c *Config) validate() error {
 	}
 	if err := free.validate(rarities); err != nil {
 		return fmt.Errorf("tiers.free: %w", err)
+	}
+	return nil
+}
+
+func (p PlazaConfig) validate() error {
+	for _, field := range []struct {
+		name  string
+		value int
+	}{
+		{"capacity", p.Capacity},
+		{"tickHz", p.TickHz},
+		{"mapHalfSizeCm", p.MapHalfSizeCm},
+		{"maxSpeedCmPerSec", p.MaxSpeedCmPerSec},
+		{"idleKickSeconds", p.IdleKickSeconds},
+		{"reserveSeconds", p.ReserveSeconds},
+		{"usageReportSeconds", p.UsageReportSeconds},
+		{"maxRoomsPerNode", p.MaxRoomsPerNode},
+		{"backgroundLeaveSeconds", p.BackgroundLeaveSeconds},
+	} {
+		if field.value <= 0 {
+			return fmt.Errorf("plaza.%s must be positive", field.name)
+		}
 	}
 	return nil
 }

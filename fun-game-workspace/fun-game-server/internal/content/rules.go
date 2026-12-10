@@ -6,8 +6,23 @@ type Config struct {
 	ContentVersion int             `json:"contentVersion"`
 	Tiers          map[string]Tier `json:"tiers"`
 	Cards          []Card          `json:"cards"` // K25 TODO(数值)
+	Plaza          PlazaConfig     `json:"plaza"`
 	Promotion      Promotion       `json:"promotion"`
 	Notes          string          `json:"notes,omitempty"` // Editorial annotation in the source file.
+}
+
+// PlazaConfig is shared by profile-api and plaza-server.
+type PlazaConfig struct {
+	Capacity               int  `json:"capacity"`
+	TickHz                 int  `json:"tickHz"`
+	MapHalfSizeCm          int  `json:"mapHalfSizeCm"`
+	MaxSpeedCmPerSec       int  `json:"maxSpeedCmPerSec"`
+	IdleKickSeconds        int  `json:"idleKickSeconds"`
+	ReserveSeconds         int  `json:"reserveSeconds"`
+	UsageReportSeconds     int  `json:"usageReportSeconds"`
+	MaxRoomsPerNode        int  `json:"maxRoomsPerNode"`
+	ShowNicknames          bool `json:"showNicknames"`
+	BackgroundLeaveSeconds int  `json:"backgroundLeaveSeconds"`
 }
 
 type Card struct {

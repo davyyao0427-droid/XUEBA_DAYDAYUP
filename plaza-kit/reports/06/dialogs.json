@@ -1,0 +1,234 @@
+{
+  "phone": {
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "insets": {
+      "left": 28,
+      "top": 6,
+      "right": 14,
+      "bottom": 10
+    },
+    "hud": {
+      "initiallyHidden": true,
+      "status": [
+        "正在重新连接"
+      ],
+      "hiddenAgain": true,
+      "count": [
+        "9 / 20"
+      ],
+      "back": {
+        "left": 42.000000000000014,
+        "right": 122,
+        "top": 20,
+        "bottom": 64
+      },
+      "match": {
+        "left": 688,
+        "right": 816,
+        "top": 312,
+        "bottom": 366
+      },
+      "stick": {
+        "left": 41.999999999999915,
+        "right": 157.99999999999994,
+        "top": 249.99999999999997,
+        "bottom": 366
+      }
+    },
+    "actions": [
+      "return",
+      "match",
+      "retry",
+      "startForest",
+      "retry",
+      "startForest",
+      "return",
+      "reenter",
+      "return",
+      "return",
+      "return",
+      "dismiss",
+      "dismiss",
+      "dismiss",
+      "dismiss"
+    ],
+    "dialogs": [
+      {
+        "kind": "unavailable",
+        "reason": null,
+        "message": "广场暂时进不去",
+        "buttons": [
+          [
+            "重试",
+            "retry"
+          ],
+          [
+            "直接开始游戏",
+            "startForest"
+          ]
+        ]
+      },
+      {
+        "kind": "disconnected",
+        "reason": null,
+        "message": "广场连接断开了",
+        "buttons": [
+          [
+            "重试",
+            "retry"
+          ],
+          [
+            "直接开始游戏",
+            "startForest"
+          ]
+        ]
+      },
+      {
+        "kind": "replaced",
+        "reason": null,
+        "message": "你的账号在别处进入了广场",
+        "buttons": [
+          [
+            "知道了",
+            "return"
+          ]
+        ]
+      },
+      {
+        "kind": "idle",
+        "reason": null,
+        "message": "你休息太久了",
+        "buttons": [
+          [
+            "回到广场",
+            "reenter"
+          ],
+          [
+            "返回",
+            "return"
+          ]
+        ]
+      },
+      {
+        "kind": "timeUp",
+        "reason": null,
+        "message": "今天的游戏时间用完啦",
+        "buttons": [
+          [
+            "知道了",
+            "return"
+          ]
+        ]
+      },
+      {
+        "kind": "outOfWindow",
+        "reason": null,
+        "message": "现在不在允许的时段",
+        "buttons": [
+          [
+            "知道了",
+            "return"
+          ]
+        ]
+      },
+      {
+        "kind": "draining",
+        "reason": null,
+        "message": "正在换一个广场",
+        "buttons": []
+      },
+      {
+        "kind": "matchDenied",
+        "reason": "STRICT_DAY",
+        "message": "今天是严肃学日",
+        "buttons": [
+          [
+            "知道了",
+            "dismiss"
+          ]
+        ]
+      },
+      {
+        "kind": "matchDenied",
+        "reason": "OUT_OF_WINDOW",
+        "message": "现在不在允许的时段",
+        "buttons": [
+          [
+            "知道了",
+            "dismiss"
+          ]
+        ]
+      },
+      {
+        "kind": "matchDenied",
+        "reason": "FUN_TIME_USED_UP",
+        "message": "今日趣味练时长已用完",
+        "buttons": [
+          [
+            "知道了",
+            "dismiss"
+          ]
+        ]
+      },
+      {
+        "kind": "matchDenied",
+        "reason": "STUDY_FIRST",
+        "message": "请先完成今日学习计划",
+        "buttons": [
+          [
+            "知道了",
+            "dismiss"
+          ]
+        ]
+      }
+    ]
+  },
+  "tablet": {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "insets": {
+      "left": 28,
+      "top": 6,
+      "right": 14,
+      "bottom": 10
+    },
+    "hud": {
+      "initiallyHidden": true,
+      "status": [
+        "正在重新连接"
+      ],
+      "hiddenAgain": true,
+      "count": [
+        "9 / 20"
+      ],
+      "back": {
+        "left": 52,
+        "right": 144.79999999999995,
+        "top": 30,
+        "bottom": 81.03999999999996
+      },
+      "match": {
+        "left": 837.52,
+        "right": 986,
+        "top": 671.36,
+        "bottom": 734
+      },
+      "stick": {
+        "left": 52,
+        "right": 196,
+        "top": 590,
+        "bottom": 734
+      }
+    },
+    "actions": [
+      "return",
+      "match"
+    ],
+    "dialogs": []
+  }
+}

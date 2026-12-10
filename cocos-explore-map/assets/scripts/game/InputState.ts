@@ -151,6 +151,7 @@ class ForestTouchControls {
 
 @ccclass('InputState')
 export class InputState extends Component {
+  moveOnly = false;
   paused = false;
   modal = false;
   cinematic = false;
@@ -176,11 +177,11 @@ export class InputState extends Component {
   }
   private touch?: ForestTouchControls | NativeTouchControls;
 
-  attachNativeTouch(parent: Node, camera: Camera, words: Record<string, string>) {
+  attachNativeTouch(parent: Node, camera: Camera, words: Record<string, string>, moveOnly = false) {
     this.touch?.destroy();
     this.touch = new NativeTouchControls(parent, camera, words, this.touchAction, (dx, dy, zoom) => {
       this.dragX += dx; this.dragY += dy; this.scroll += zoom;
-    });
+    }, moveOnly);
     this.touch.setBlocked(this.blocked);
   }
   layoutNativeTouch(width: number, height: number, compact: boolean) {
@@ -200,7 +201,7 @@ export class InputState extends Component {
   private scroll = 0;
 
   protected onEnable() {
-    const root = androidForest ? null : document.getElementById('forest-touch');
+    const root = androidForest || this.moveOnly ? null : document.getElementById('forest-touch');
     if (root) {
       this.touch = new ForestTouchControls(root, this.touchAction, (dx, dy) => { this.dragX += dx; this.dragY += dy; }, steps => { this.scroll += steps; });
       this.touch.setBlocked(this.blocked);
@@ -240,7 +241,7 @@ export class InputState extends Component {
   private background = () => {
     this.clear();
     // Returning from another app requires explicit resume, including mid-question.
-    if (androidForest) this.setPaused(true, true);
+    if (androidForest && !this.moveOnly) this.setPaused(true, true);
   };
   private visibility = () => { if (document.hidden) this.clear(); };
   private clear = () => {
@@ -254,6 +255,7 @@ export class InputState extends Component {
     const code = event.keyCode;
     if (this.keys.has(code)) return;
     this.keys.add(code);
+    if (this.moveOnly) return;
     if (this.modal && !this.paused) { this.node.emit('interface-key',code); return; }
     if (code === KeyCode.ESCAPE) {
       if (this.paused) this.node.emit('pause-back');

@@ -12,13 +12,14 @@ import (
 	"time"
 
 	"github.com/jackc/pgx/v5/pgxpool"
+	"xueba.local/server/internal/content"
 	"xueba.local/server/internal/platform/httpsrv"
 	"xueba.local/server/internal/testdb"
 )
 
 func testAPI(t *testing.T) profileAPI {
 	t.Helper()
-	rules, err := openRules("../../" + defaultPracticeConfig)
+	rules, err := content.OpenPracticeConfig("../../" + content.DefaultPracticeConfig)
 	if err != nil {
 		t.Fatal(err)
 	}

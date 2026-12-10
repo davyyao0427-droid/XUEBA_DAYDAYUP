@@ -1,0 +1,79 @@
+{
+  "delivered_apk": {
+    "path": "xueba-android/app/build/outputs/apk/debug/app-debug.apk",
+    "size_bytes": 145129023,
+    "size_mib": 138.41,
+    "sha256": "dffedf65d8fa1830c02d239acf1aad481107d44986fe9e7243d24eddc755813f"
+  },
+  "full_room_20": {
+    "entry_first_frame_ms": 6910,
+    "entry_welcome_ms": 6980,
+    "entry_overlay_dismissed_ms": 7453,
+    "bots_count": 19,
+    "hud_count": "20 / 20",
+    "sample_seconds": 60.006,
+    "surface_presented_frames": 1508,
+    "surface_average_fps": 25.202,
+    "websocket_bytes": {
+      "up": 2644,
+      "down": 211880,
+      "total": 214524
+    },
+    "traffic_kB_per_min": 214.5,
+    "down_kB_per_sec": 3.531,
+    "screenshot": "full-room-20.png"
+  },
+  "parent_limit_1min": {
+    "uid": 90924,
+    "configured_fun_daily_minutes": 15,
+    "seeded_prior_fun_ms": 840000,
+    "remaining_quota_at_entry_ms": 60000,
+    "observed_kick_elapsed_seconds": 66.87,
+    "kicked_dialog_text": "今天的游戏时间用完啦",
+    "reentry_http_403_code": "FUN_TIME_USED_UP",
+    "plaza_session_credited_ms": 60073,
+    "parent_report_fun_ms_before": 840000,
+    "parent_report_fun_ms_after": 900073,
+    "screenshots": [
+      "parent-limit-warning.png",
+      "parent-limit-kicked.png",
+      "parent-limit-denied.png",
+      "parent-report-fun-time.png"
+    ]
+  },
+  "exceptions": {
+    "disconnect_and_recover": {
+      "reconnecting_banner_observed": true,
+      "recovered_online": true,
+      "reconnect_event": "plaza_reconnect success=1",
+      "same_game_pid": true,
+      "screenshots": [
+        "exception-01-reconnecting.png",
+        "exception-01-recovered.png"
+      ]
+    },
+    "restart_plaza_server": {
+      "old_node_pid": 8371,
+      "new_node_pid": 8529,
+      "migrated_to_new_session": true,
+      "same_game_pid": true,
+      "screenshot": "exception-02-server-restarted.png"
+    },
+    "disconnect_during_match": {
+      "offline_forest_prompt": "本局不能捕获",
+      "forest_explorable_offline": true,
+      "same_game_pid": true,
+      "screenshots": [
+        "exception-03-match-offline.png",
+        "exception-03-forest-explorable.png"
+      ]
+    },
+    "background_1min_and_resume": {
+      "background_seconds": 62,
+      "previous_session_ended": true,
+      "rejoined_fresh_session": true,
+      "same_game_pid": true,
+      "screenshot": "exception-04-foreground-rejoined.png"
+    }
+  }
+}

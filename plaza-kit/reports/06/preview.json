@@ -1,0 +1,190 @@
+{
+  "default": {
+    "roots": [
+      "ForestRoot"
+    ],
+    "frameRate": 30,
+    "loadout": {
+      "trainer": "blue",
+      "skin": "classic",
+      "companion": 174
+    }
+  },
+  "forest": {
+    "roots": [
+      "ForestRoot"
+    ],
+    "frameRate": 30,
+    "loadout": {
+      "trainer": "blue",
+      "skin": "classic",
+      "companion": 174
+    }
+  },
+  "phone": {
+    "viewport": {
+      "width": 844,
+      "height": 390
+    },
+    "deviceScaleFactor": 2,
+    "opened": {
+      "roots": [
+        "PlazaRoot"
+      ],
+      "count": "9 / 20",
+      "frameRate": 30,
+      "position": {
+        "x": 1000,
+        "z": 0,
+        "d": 0,
+        "m": 0
+      },
+      "yaw": 1.5707963267948966,
+      "distance": 15,
+      "others": 8,
+      "nameplates": [
+        "训练家 Lv.3",
+        "小禾 Lv.3",
+        "小满 Lv.4",
+        "春雨 Lv.5",
+        "团团 Lv.6",
+        "七七 Lv.7",
+        "阿蓝 Lv.3",
+        "豆苗 Lv.4",
+        "星星 Lv.5"
+      ],
+      "css": [
+        844,
+        390
+      ]
+    },
+    "afterStick": {
+      "x": 655,
+      "z": 0,
+      "d": 6,
+      "m": 1
+    },
+    "afterOrbit": 1.4290042857792715,
+    "afterPinch": 16.808573041643413,
+    "edges": {
+      "KeyD": {
+        "x": 2000,
+        "z": 0,
+        "d": 2,
+        "m": 0
+      },
+      "KeyA": {
+        "x": -2000,
+        "z": 0,
+        "d": 6,
+        "m": 0
+      },
+      "KeyS": {
+        "x": 0,
+        "z": 2000,
+        "d": 0,
+        "m": 0
+      },
+      "KeyW": {
+        "x": 0,
+        "z": -2000,
+        "d": 4,
+        "m": 0
+      }
+    },
+    "directions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "imageFile": "phone.png"
+  },
+  "tablet": {
+    "viewport": {
+      "width": 1024,
+      "height": 768
+    },
+    "deviceScaleFactor": 1.5,
+    "opened": {
+      "roots": [
+        "PlazaRoot"
+      ],
+      "count": "9 / 20",
+      "frameRate": 30,
+      "position": {
+        "x": 1000,
+        "z": 0,
+        "d": 0,
+        "m": 0
+      },
+      "yaw": 1.5707963267948966,
+      "distance": 15,
+      "others": 8,
+      "nameplates": [
+        "训练家 Lv.3",
+        "小禾 Lv.3",
+        "小满 Lv.4",
+        "春雨 Lv.5",
+        "团团 Lv.6",
+        "七七 Lv.7",
+        "阿蓝 Lv.3",
+        "豆苗 Lv.4",
+        "星星 Lv.5"
+      ],
+      "css": [
+        1024,
+        768
+      ]
+    },
+    "afterStick": {
+      "x": 647,
+      "z": 0,
+      "d": 6,
+      "m": 1
+    },
+    "afterOrbit": 1.3987643443730216,
+    "afterPinch": 17.1942868913923,
+    "edges": {
+      "KeyD": {
+        "x": 2000,
+        "z": 0,
+        "d": 2,
+        "m": 0
+      },
+      "KeyA": {
+        "x": -2000,
+        "z": 0,
+        "d": 6,
+        "m": 0
+      },
+      "KeyS": {
+        "x": 0,
+        "z": 2000,
+        "d": 0,
+        "m": 0
+      },
+      "KeyW": {
+        "x": 0,
+        "z": -2000,
+        "d": 4,
+        "m": 0
+      }
+    },
+    "directions": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "imageFile": "tablet.png"
+  }
+}

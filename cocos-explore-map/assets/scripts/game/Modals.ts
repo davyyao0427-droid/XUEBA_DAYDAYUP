@@ -114,7 +114,7 @@ export class Modals {
       click(card, () => this.actions.option(i));
     });
   }
-  settlement(result: { won: boolean; seconds: number; kills: number }, bag: Inventory, restart: () => void) {
+  settlement(result: { won: boolean; seconds: number; kills: number }, bag: Inventory, restart: () => void, plaza?: () => void) {
     if (this.overlay?.name === 'Settlement') return;
     const w = this.words;
     const n = this.panel('Settlement', '探索' + (result.won ? w.victory : w.defeat),
@@ -127,7 +127,9 @@ export class Modals {
       label(kpi, caption, 0, 13, 118, 13, muted);
       label(kpi, value, 0, -12, 118, 22, ink).isBold = true;
     });
-    button(n, 'Restart', w.restart, 0, -86, 146, this.nativeLayout ? 52 : 40, restart);
+    const h = this.nativeLayout ? 52 : 40;
+    button(n, 'Restart', plaza ? w.replay : w.restart, plaza ? -84 : 0, -86, 146, h, restart);
+    if (plaza) button(n, 'Plaza', w.returnPlaza, 84, -86, 146, h, plaza);
   }
   pause(name: string, bag: Inventory) {
     const w = this.words;

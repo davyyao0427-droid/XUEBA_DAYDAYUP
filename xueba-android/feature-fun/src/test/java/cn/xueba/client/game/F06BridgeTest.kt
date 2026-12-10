@@ -23,6 +23,18 @@ class F06BridgeTest {
         assertThrows(IllegalStateException::class.java) { store.consume() }
     }
 
+    @Test fun Plaza08_acceptsLegacyForestAndBothExplicitEntriesAndRejectsMalformedEntries() {
+        val store = LaunchStore(tmp.root)
+        for (value in listOf(null, "forest", "plaza")) {
+            val payload = if (value == null) launch else JsonObject(launch + ("entry" to JsonPrimitive(value)))
+            store.write(payload)
+            assertEquals(payload, store.consume())
+        }
+        for (invalid in listOf(JsonNull, JsonPrimitive(false), JsonPrimitive(1), JsonPrimitive("other"))) {
+            assertThrows(IllegalArgumentException::class.java) { store.write(JsonObject(launch + ("entry" to invalid))) }
+        }
+    }
+
     @Test fun F06_concurrentConsumersClaimExactlyOnePayload() {
         LaunchStore(tmp.root).write(launch)
         val start = CountDownLatch(1)

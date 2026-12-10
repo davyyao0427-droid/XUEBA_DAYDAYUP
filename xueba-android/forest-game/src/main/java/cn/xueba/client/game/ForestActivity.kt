@@ -3,7 +3,10 @@ package cn.xueba.client.game
 import android.graphics.Color
 import android.graphics.PorterDuff
 import android.app.Activity
+import android.content.ComponentName
 import android.content.Intent
+import android.content.ServiceConnection
+import android.os.IBinder
 import android.os.Bundle
 import android.os.Process
 import android.os.VibrationEffect
@@ -26,12 +29,17 @@ class ForestActivity : CocosActivity(), ForestActions {
     private val launchStore by lazy { LaunchStore(filesDir) }
     private val host by lazy { HostClient(intent.extras?.getBinder(HOST_KEY)) { if (!isFinishing && !isDestroyed) quit("normal", null) } }
     private var loading: View? = null
+    private val hostConnection = object : ServiceConnection {
+        override fun onServiceConnected(name: ComponentName, service: IBinder) = Unit
+        override fun onServiceDisconnected(name: ComponentName) = Unit
+    }
     private var ready = false
     internal val protocol = BridgeProtocol(this)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         ForestBridge.activity = this
         super.onCreate(savedInstanceState)
+        bindService(Intent(this, GameHostService::class.java), hostConnection, BIND_AUTO_CREATE)
         if (android.os.Build.VERSION.SDK_INT >= 33) {
             onBackInvokedDispatcher.registerOnBackInvokedCallback(
                 android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, ::backToForestMenu)
@@ -129,6 +137,7 @@ class ForestActivity : CocosActivity(), ForestActions {
         ForestBridge.activity = null
         loading?.animate()?.cancel()
         loading = null
+        unbindService(hostConnection)
         super.onDestroy()
         // finish() has already delivered the result to ActivityTaskManager.
         if (isFinishing) Process.killProcess(Process.myPid())

@@ -1,0 +1,36 @@
+{
+  "check": "Plaza06 actor rendering",
+  "viewport": "960×540",
+  "playerLabels": 9,
+  "nameplateProjectionErrorPx": 0,
+  "visibleNameplatePixels": 800,
+  "ownColor": "ffdf79",
+  "otherColor": "fffdf7",
+  "nicknameSwitchVerified": true,
+  "atlasCount": 16,
+  "reusedTrainerAndCompanion": true,
+  "quadsAddedToExistingTrainerBatch": 1,
+  "otherPlayerStillRenderedAfterFirstLeft": true,
+  "alphaAt0_150_300msThenLeave150_300ms": [
+    0,
+    0.5,
+    1,
+    0.5,
+    0
+  ],
+  "removedAfterFade": true,
+  "companionStartMetres": [
+    -7.902391059071935,
+    -1.7722607760606688
+  ],
+  "companionEndMetres": [
+    -5.528212905361274,
+    -1.7722607760606688
+  ],
+  "trainerEndMetres": [
+    -2,
+    0
+  ],
+  "external": [],
+  "engineErrors": []
+}

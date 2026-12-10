@@ -50,6 +50,10 @@ import java.io.IOException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+internal fun HomeDestination?.visibleFor(profile: Profile) = takeUnless {
+    !profile.companionsEnabled && (it == HomeDestination.FUN || it == HomeDestination.ALBUM)
+}
+
 @Composable
 internal fun StudyHome(services: ClientServices, initialProfile: Profile, onAccountSecurity: (Activity) -> Boolean,
                        onSignOut: () -> Unit) = key(services.accountScope) {
@@ -113,9 +117,7 @@ internal fun StudyHome(services: ClientServices, initialProfile: Profile, onAcco
 
     val changeSprite = { home(); openPicker = true }
     val openAlbum = { home(); destination = HomeDestination.ALBUM }
-    val selected = destination.takeUnless {
-        !profile.companionsEnabled && (it == HomeDestination.FUN || it == HomeDestination.ALBUM)
-    }
+    val selected = destination.visibleFor(profile)
     val hub: () -> Unit = {
         destination = HomeDestination.STUDY
         unitId = null

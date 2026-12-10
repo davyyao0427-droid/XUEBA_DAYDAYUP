@@ -1,0 +1,69 @@
+CCEffect %{
+  techniques:
+  - passes:
+    - vert: plaza-actor-vs:vert
+      frag: plaza-actor-fs:frag
+      rasterizerState: { cullMode: none }
+      depthStencilState: { depthTest: true, depthWrite: true }
+      blendState:
+        targets:
+        - { blend: true, blendSrc: src_alpha, blendDst: one_minus_src_alpha, blendSrcAlpha: one, blendDstAlpha: one_minus_src_alpha }
+      properties:
+        atlasMap: { value: white }
+        spriteParams: { value: [0.35, 0.25, 0.5, 0] }
+}%
+
+CCProgram plaza-actor-vs %{
+  precision highp float;
+  #include <builtin/uniforms/cc-global>
+  in vec3 a_position;
+  // Per-vertex billboard corner (metres) and current opacity.
+  in vec3 a_normal;
+  in vec2 a_texCoord;
+  out vec2 v_uv;
+  out float v_opacity;
+  uniform Sprite { vec4 spriteParams; };
+  vec4 vert () {
+    v_uv = a_texCoord;
+    v_opacity = a_normal.z;
+    #if PLAZA_SHADOW
+      vec3 p = a_position + vec3(a_normal.x, 0.0, a_normal.y);
+      vec4 view = cc_matView * vec4(p, 1.0);
+    #else
+      vec3 up = normalize(mix(vec3(0.,1.,0.), cc_matViewInv[1].xyz, spriteParams.x));
+      vec3 p = a_position + cc_matViewInv[0].xyz * a_normal.x + up * a_normal.y;
+      vec4 view = cc_matView * vec4(p, 1.0);
+      view.z += spriteParams.y;
+    #endif
+    return cc_matProj * view;
+  }
+}%
+
+CCProgram plaza-actor-fs %{
+  precision highp float;
+  #include <legacy/output-standard>
+  in vec2 v_uv;
+  in float v_opacity;
+  uniform sampler2D atlasMap;
+  uniform Sprite { vec4 spriteParams; };
+  vec4 frag () {
+    #if PLAZA_SHADOW
+      vec2 p = v_uv * 2.0 - 1.0;
+      float alpha = 0.32 * (1.0 - smoothstep(0.2, 1.0, dot(p,p)));
+      vec3 color = vec3(0.10,0.15,0.20);
+    #elif PLAZA_SILHOUETTE
+      vec2 p = v_uv * 2.0 - 1.0;
+      float head = length((p - vec2(0., -0.45)) / vec2(0.35, 0.42));
+      float body = length((p - vec2(0., 0.43)) / vec2(0.58, 0.64));
+      float alpha = 1.0 - smoothstep(0.95,1.0,min(head,body));
+      vec3 color = vec3(0.26,0.38,0.45);
+    #else
+      vec4 texel = texture(atlasMap, v_uv);
+      if (texel.a < spriteParams.z) discard;
+      vec3 color = texel.rgb;
+      float alpha = texel.a;
+    #endif
+    if (alpha * v_opacity < 0.003) discard;
+    return CCFragOutput(vec4(SRGBToLinear(color), alpha * v_opacity));
+  }
+}%

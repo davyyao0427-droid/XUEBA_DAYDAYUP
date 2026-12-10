@@ -101,6 +101,7 @@ func TestTask03InvalidConfigRefusesStartup(t *testing.T) {
 }
 
 func TestTask03ConfigClientContract(t *testing.T) {
+	t.Setenv("PLAZA_INTERNAL_TOKEN", "test-plaza-01")
 	cfg := task03Fixture(t)
 	path := filepath.Join(t.TempDir(), "config.json")
 	task03Write(t, path, cfg)
@@ -119,7 +120,10 @@ func TestTask03ConfigClientContract(t *testing.T) {
 	if rec.Code != http.StatusOK || json.Unmarshal(rec.Body.Bytes(), &got) != nil {
 		t.Fatalf("unexpected config response: %d %s", rec.Code, rec.Body)
 	}
-	want := map[string]any{}
+	want := map[string]any{"plaza": map[string]any{
+		"capacity": float64(20), "idleKickSeconds": float64(600),
+		"showNicknames": true, "backgroundLeaveSeconds": float64(30),
+	}}
 	for _, key := range []string{"version", "contentVersion", "promotion"} {
 		want[key] = cfg[key]
 	}
@@ -141,7 +145,7 @@ func Test20ConfigReturnsCurrentStarterCards(t *testing.T) {
 		t.Fatal(err)
 	}
 	mux := http.NewServeMux()
-	content.RegisterConfig(mux, store, httpsrv.NewPracticeSession("local", "", nil))
+	content.RegisterConfig(mux, store, httpsrv.NewPracticeSession("local", "", nil), false)
 	check := func(want []int) {
 		t.Helper()
 		req := httptest.NewRequest(http.MethodGet, "/api/config", nil)

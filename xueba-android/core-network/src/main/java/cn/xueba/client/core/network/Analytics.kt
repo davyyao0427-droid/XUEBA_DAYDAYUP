@@ -37,6 +37,14 @@ object Analytics {
     private val reasons = setOf("STRICT_DAY", "OUT_OF_WINDOW", "FUN_TIME_USED_UP", "STUDY_FIRST",
         "NO_ACTIVE_SPRITE", "SESSION_INVALID", "BAD_REQUEST", "FORBIDDEN", "BANNED", "FEATURE_NOT_AVAILABLE")
 
+    private val plazaJoinReasons = setOf("NONE", "STRICT_DAY", "STUDY_FIRST", "FUN_TIME_USED_UP", "OUT_OF_WINDOW",
+        "BANNED", "FEATURE_NOT_AVAILABLE", "SESSION_INVALID", "OTHER", "PLAZA_UNAVAILABLE")
+
+    fun plazaPreflightDenied(reason: String) {
+        emit("plaza_join_request")
+        emit("plaza_join_result", "result" to "denied", "reason" to (reason.takeIf { it in plazaJoinReasons } ?: "OTHER"), "count" to 0)
+    }
+
     fun onboardingArrived(step: Int) { if (step in 1..6) emit("onboarding_arrived", "step" to step) }
     fun onboardingCompleted(step: Int) { if (step in 1..6) emit("onboarding_completed", "step" to step) }
 
@@ -79,7 +87,23 @@ object Analytics {
         fun number(key: String) = (payload[key] as? JsonPrimitive)?.takeUnless { it.isString }?.longOrNull
         fun flag(key: String) = (payload[key] as? JsonPrimitive)?.takeUnless { it.isString }?.booleanOrNull
         fun choice(key: String) = (payload[key] as? JsonPrimitive)?.takeIf { it.isString }?.content
+        fun nonnegative(key: String) = number(key)?.takeIf { it >= 0L }
         when (name) {
+            "plaza_join_request" -> emit(name)
+            "plaza_join_result" -> {
+                val result = choice("result")?.takeIf { it in setOf("success", "denied", "unavailable") } ?: return
+                val reason = choice("reason")?.takeIf { it in plazaJoinReasons } ?: return
+                emit(name, "result" to result, "reason" to reason, "count" to (nonnegative("count") ?: return))
+            }
+            "plaza_leave" -> {
+                val method = choice("method")?.takeIf { it in setOf("return", "match", "idle", "time_up", "disconnect", "replaced") } ?: return
+                emit(name, "elapsedMs" to (nonnegative("elapsedMs") ?: return), "method" to method)
+            }
+            "plaza_match" -> emit(name, "elapsedMs" to (nonnegative("elapsedMs") ?: return),
+                "count" to (nonnegative("count") ?: return))
+            "plaza_reconnect" -> emit(name, "success" to (number("success")?.takeIf { it in 0L..1L } ?: return))
+            "plaza_skip" -> emit(name, "reason" to (choice("reason")?.takeIf { it in setOf("unavailable", "disconnected") } ?: return))
+            "plaza_settlement_choice" -> emit(name, "choice" to (choice("choice")?.takeIf { it in setOf("replay", "plaza", "study") } ?: return))
             "fun_start_request" -> emit(name)
             "fun_start_denied" -> funDenied(choice("reason"))
             "capture_request", "capture_result" -> {

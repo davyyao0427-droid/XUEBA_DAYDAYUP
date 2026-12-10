@@ -39,7 +39,8 @@ export class TouchGestures {
   stick = this.rest;
   layout: TouchLayout;
 
-  constructor(layout: TouchLayout) { this.layout = layout; }
+  private readonly moveOnly: boolean;
+  constructor(layout: TouchLayout, moveOnly = false) { this.layout = layout; this.moveOnly = moveOnly; }
 
   held(control: Control) {
     for (const finger of this.fingers.values()) if (finger.control === control) return true;
@@ -48,9 +49,9 @@ export class TouchGestures {
 
   begin(id: number, point: Point) {
     if (this.fingers.has(id)) return;
-    const control = (Object.keys(this.layout) as Control[]).find(key => contains(this.layout[key], point)) ?? 'look';
+    const control = (Object.keys(this.layout) as Control[]).find(key => (!this.moveOnly || key === 'move') && contains(this.layout[key], point)) ?? 'look';
     if (control !== 'look' && this.held(control)) return;
-    if (control === 'look' && [...this.fingers.values()].filter(f => f.control === 'look').length >= 2) return;
+    if (control === 'look' && Array.from(this.fingers.values()).filter(f => f.control === 'look').length >= 2) return;
     this.fingers.set(id, { control, point });
     if (control === 'move') this.stick = joystick(this.layout.move, point);
   }
@@ -62,7 +63,7 @@ export class TouchGestures {
     finger.point = point;
     if (finger.control === 'move') this.stick = joystick(this.layout.move, point);
     if (finger.control !== 'look') return;
-    const partner = [...this.fingers.values()].find(f => f !== finger && f.control === 'look');
+    const partner = Array.from(this.fingers.values()).find(f => f !== finger && f.control === 'look');
     if (partner) {
       const delta = distance(previous, partner.point) - distance(point, partner.point);
       return { dx: 0, dy: 0, zoom: delta / 28 };

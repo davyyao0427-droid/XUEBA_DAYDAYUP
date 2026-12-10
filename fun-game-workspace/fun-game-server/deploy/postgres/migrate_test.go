@@ -93,8 +93,8 @@ func rejected(t *testing.T, conn *pgx.Conn, sql, code string) {
 	}
 }
 
-const latestVersion = 17
-const migrationCount = 15 // Forest baselines 001–002 and daily-practice versions 005–017.
+const latestVersion = 18
+const migrationCount = 16 // Forest baselines 001–002 and daily-practice/plaza versions 005–018.
 
 // Undo later migrations so down exercises the version under test.
 func rollbackTo(t *testing.T, db *pgx.Conn, version int) {

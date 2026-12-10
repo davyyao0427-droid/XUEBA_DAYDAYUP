@@ -3,6 +3,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <application>
         <meta-data android:name="android.app.lib_name" android:value="cocos" />
+        <service android:name="cn.xueba.client.game.GameHostService" android:exported="false" />
         <activity android:name="cn.xueba.client.game.ForestActivity"
             android:enableOnBackInvokedCallback="true" android:process=":game"
             android:exported="false" android:screenOrientation="sensorLandscape"

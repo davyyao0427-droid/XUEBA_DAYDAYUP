@@ -1,0 +1,52 @@
+卡 04 · Go 全仓本地验证（2026-12-07）
+
+tools/local-service.sh test -count=1 -json
+退出码 0；启动冒烟 1 项通过。
+799 项通过，314 个顶层测试，485 个子测试。0 失败，0 跳过。
+plaza_live_usage_test.go:257: ended session credited 5089 ms, fun_ms increment 5089 ms, fun_run_count increment 0
+plaza_live_usage_test.go:257: ended session credited 198 ms, fun_ms increment 198 ms, fun_run_count increment 0
+
+tools/local-service.sh test -race -count=1 -json
+退出码 0；启动冒烟 1 项通过。
+799 项通过，314 个顶层测试，485 个子测试。0 失败，0 跳过。
+plaza_live_usage_test.go:257: ended session credited 5084 ms, fun_ms increment 5084 ms, fun_run_count increment 0
+plaza_live_usage_test.go:257: ended session credited 197 ms, fun_ms increment 197 ms, fun_run_count increment 0
+
+卡 04 在两轮中均通过的测试记录（含子测试）
+
+PASS plaza-server/TestPlaza04ProcessDrain
+PASS plaza-server/TestPlaza04ProcessDrain/SIGTERM
+PASS plaza-server/TestPlaza04ProcessDrain/admin
+PASS profile-api/TestPlaza04LiveMovementStayLimitAndUsage
+PASS plaza/TestPlaza04DrainRateAndDeadline
+PASS plaza/TestPlaza04IdleRequiresEffectiveMovement
+PASS plaza/TestPlaza04IdleRequiresEffectiveMovement/heartbeat
+PASS plaza/TestPlaza04IdleRequiresEffectiveMovement/in_place
+PASS plaza/TestPlaza04IdleRequiresEffectiveMovement/late_move
+PASS plaza/TestPlaza04IdleRequiresEffectiveMovement/moved
+PASS plaza/TestPlaza04NodeMetricsAndLogPrivacy
+PASS plaza/TestPlaza04PositionCorrection
+PASS plaza/TestPlaza04PositionCorrection/boundary
+PASS plaza/TestPlaza04PositionCorrection/legal
+PASS plaza/TestPlaza04PositionCorrection/teleport
+PASS plaza/TestPlaza04PositionCorrection/two_reports_at_once
+PASS plaza/TestPlaza04QueuePreservesMembership
+PASS plaza/TestPlaza04RoomSnapshot
+PASS plaza/TestPlaza04ShrinkingArena
+PASS plaza/TestPlaza04SilenceDeadline
+PASS plaza/TestPlaza04SlidingMessageWindow
+PASS plaza/TestPlaza04SlowSocketIsolated
+PASS plaza/TestPlaza04StayReasons
+PASS plaza/TestPlaza04StayReasons/FUN_TIME_USED_UP
+PASS plaza/TestPlaza04StayReasons/OUT_OF_WINDOW
+PASS plaza/TestPlaza04UplinkGuards
+PASS plaza/TestPlaza04UplinkGuards/invalidDirection
+PASS plaza/TestPlaza04UplinkGuards/missingCoordinate
+PASS plaza/TestPlaza04UplinkGuards/oversize
+PASS plaza/TestPlaza04UplinkGuards/parseFailures
+PASS plaza/TestPlaza04UplinkGuards/rate
+PASS plaza/TestPlaza04UplinkGuards/sizeBoundary
+PASS plaza/TestPlaza04UsageCumulativeAndFinalRetries
+PASS plaza/TestPlaza04UsageCumulativeAndFinalRetries/exhausted
+PASS plaza/TestPlaza04UsageCumulativeAndFinalRetries/recovers
+PASS plaza/TestPlaza04UsageTimeoutAndDrainDeadline

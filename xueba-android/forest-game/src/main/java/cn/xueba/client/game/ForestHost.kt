@@ -59,7 +59,7 @@ object ForestHost {
                         if (name == "fun_end") {
                             val receiver = ResultReceiver.CREATOR.createFromParcel(data)
                             main.post { resultScreen { receiver.send(0, null) } }
-                        } else if (name == "fun_start_request") {
+                        } else if (name == "fun_start_request" || name == "plaza_settlement_choice") {
                             main.post { resultScreen(null) }
                         }
                         report(name, json as JsonObject)

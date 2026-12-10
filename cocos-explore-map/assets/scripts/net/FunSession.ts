@@ -119,6 +119,10 @@ export class FunSession {
     return receipt;
   }
 
+  settlementChoice(choice: 'replay' | 'plaza' | 'study') {
+    this.report('plaza_settlement_choice', { choice });
+  }
+
   async finish(won: boolean | null, offlineElapsedMs?: number): Promise<FinishReceipt> {
     if (this.settlement) return this.settlement;
     if (!this.runId) {

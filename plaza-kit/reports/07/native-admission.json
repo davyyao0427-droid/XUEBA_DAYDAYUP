@@ -1,0 +1,18 @@
+{
+  "test": "Plaza07NativeAdmission",
+  "avd": "Xueba_Phone",
+  "android_api": "35",
+  "integration": "ForestActivity with Creator native JSB WebSocket",
+  "verified_process": "com.example.xuebattl:game",
+  "main_pid": 3435,
+  "game_pid": 3489,
+  "profile_http": 200,
+  "node_host": "127.0.0.1",
+  "sequence": [
+    "READY",
+    "HELLO v=1",
+    "WELCOME cap=20 hz=10 slot=0 others=0",
+    "PONG c=7",
+    "CLOSED"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "test": "Plaza06",
+  "date": "2026-12-07T11:00:39.388Z",
+  "chromium": "149.0.7827.55",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "method": "本机 Chromium，Cocos 每次 EVENT_AFTER_DRAW 计帧。预热至所有图集显示。在场中央以 26 米镜距、俯角 1.05 弧度和 90° 视野逐帧投影每个角色的脚部和头顶。每档单独启动，至少采样 6 秒。",
+  "quality": {
+    "low": {
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+      "viewport": [
+        1280,
+        720
+      ],
+      "frameRate": 30,
+      "shadingScale": 0.7,
+      "shadow": "off",
+      "drawsContactShadows": false,
+      "minVisibleTrainers": 20,
+      "minVisibleCompanions": 20,
+      "frames": 181,
+      "elapsedMs": 6033.1,
+      "meanFps": 30,
+      "p95FrameMs": 43.4
+    },
+    "medium": {
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+      "viewport": [
+        1280,
+        720
+      ],
+      "frameRate": 30,
+      "shadingScale": 0.85,
+      "shadow": "flat",
+      "drawsContactShadows": true,
+      "minVisibleTrainers": 20,
+      "minVisibleCompanions": 20,
+      "frames": 181,
+      "elapsedMs": 6042.9,
+      "meanFps": 29.95,
+      "p95FrameMs": 45.4
+    },
+    "high": {
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+      "viewport": [
+        1280,
+        720
+      ],
+      "frameRate": 30,
+      "shadingScale": 1,
+      "shadow": "terrain",
+      "drawsContactShadows": true,
+      "minVisibleTrainers": 20,
+      "minVisibleCompanions": 20,
+      "frames": 180,
+      "elapsedMs": 6008.2,
+      "meanFps": 29.96,
+      "p95FrameMs": 44.8
+    }
+  },
+  "teardown": {
+    "baselineNodes": 4,
+    "baselineNames": [
+      "Explore",
+      "Main Light",
+      "Main Camera",
+      "Bootstrap"
+    ],
+    "cycles": [
+      {
+        "cycle": 1,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 2,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 3,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 4,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 5,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 6,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 7,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 8,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 9,
+        "activeNodes": 59,
+        "idleNodes": 4
+      },
+      {
+        "cycle": 10,
+        "activeNodes": 59,
+        "idleNodes": 4
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "role": "tablet",
+  "avd": "Xueba_Tablet",
+  "serial": "emulator-5586",
+  "screen": [
+    1600,
+    1200
+  ],
+  "build": "probe-debug-apk (same signature as app-debug.apk, with observe.js for 3D forest navigation)",
+  "account": {
+    "uid": 90917,
+    "nickname": "小石",
+    "starter": 129,
+    "bookId": "example-walk-and-lunch"
+  },
+  "entry_first_frame_ms": 7299,
+  "entry_welcome_ms": 8146,
+  "initial_room_id": "c11e63dcf9e016f072014805f54f1b25",
+  "initial_room_count": "2 / 20",
+  "walk_pose_before": {
+    "x": 951,
+    "z": 309,
+    "d": 0,
+    "m": 0
+  },
+  "walk_pose_after": {
+    "x": 883,
+    "z": -850,
+    "d": 4,
+    "m": 1
+  },
+  "walk_distance_cm": 1161.0,
+  "captured_sprite": {
+    "spriteId": "eb5ac0de65791a03da0fbcd76331eff1",
+    "speciesNo": 144,
+    "sourceType": "capture"
+  },
+  "settlement_panel": "FunDefeat",
+  "settlement_buttons": [
+    "再来一局",
+    "回广场",
+    "带它去学习"
+  ],
+  "rejoined_room_id": "c11e63dcf9e016f072014805f54f1b25",
+  "rejoined_room_count": "2 / 20",
+  "same_game_pid_across_roundtrip": true,
+  "host_bound_during_game": true,
+  "host_unbound_after_exit": true,
+  "accounting": {
+    "ended_plaza_sessions": 2,
+    "plaza_counted_ms": 8391,
+    "daily_total_fun_ms": 45560,
+    "daily_fun_runs": 1,
+    "parent_report_today_fun_ms": 45560
+  },
+  "events": [
+    "plaza_join_request",
+    "plaza_join_result result=success reason=NONE count=2",
+    "plaza_match elapsedMs=4066 count=2",
+    "plaza_leave elapsedMs=5585 method=match",
+    "fun_start_request",
+    "fun_end outcome=loss elapsedMs=37169 offline=false",
+    "plaza_settlement_choice choice=plaza",
+    "plaza_join_result result=success reason=NONE count=2",
+    "plaza_leave elapsedMs=2690 method=return"
+  ]
+}

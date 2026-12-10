@@ -21,6 +21,7 @@ func Test01ErrorEnvelope(t *testing.T) {
 		{CodeAccountNotConfigured, "ACCOUNT_NOT_CONFIGURED", 503},
 		{CodeFeatureNotAvailable, "FEATURE_NOT_AVAILABLE", 403},
 		{CodePlanNotDone, "PLAN_NOT_DONE", 409},
+		{CodePlazaUnavailable, "PLAZA_UNAVAILABLE", 503},
 		{CodeDependencyUnavailable, "DEPENDENCY_UNAVAILABLE", 503},
 		{CodeInternal, "INTERNAL", 500},
 		{"unmapped private detail", "INTERNAL", 500},

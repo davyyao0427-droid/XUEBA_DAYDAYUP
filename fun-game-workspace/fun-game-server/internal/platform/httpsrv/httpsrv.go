@@ -136,6 +136,11 @@ type statusRecorder struct {
 	committed bool
 }
 
+// Preserve the route-specific body read deadline through the metrics wrapper.
+func (r *statusRecorder) SetReadDeadline(deadline time.Time) error {
+	return http.NewResponseController(r.ResponseWriter).SetReadDeadline(deadline)
+}
+
 func (r *statusRecorder) WriteHeader(c int) {
 	if !r.committed && (c >= 200 || c == http.StatusSwitchingProtocols) {
 		r.code = c

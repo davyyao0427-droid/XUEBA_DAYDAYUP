@@ -1,0 +1,29 @@
+{
+  "hud": "20 / 20",
+  "sample_seconds": 60.14,
+  "min_rendered_players_at_checks": 20,
+  "viewport_trainers_min_max": [
+    16,
+    20
+  ],
+  "screenshot_adjacent_viewport_counts": [
+    19,
+    19
+  ],
+  "viewport_pets_min_max": [
+    16,
+    20
+  ],
+  "camera_distance": 26,
+  "camera_pitch": 1.246590661263837,
+  "checks": 29,
+  "frames_presented": 1750,
+  "surface_fps": 29.311,
+  "game_draws": 1750,
+  "game_fps": 29.09,
+  "websocket_stream_bytes": {
+    "up": 293,
+    "down": 212376
+  },
+  "down_kB_s": 3.531
+}

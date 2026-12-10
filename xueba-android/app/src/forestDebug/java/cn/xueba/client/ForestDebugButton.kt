@@ -53,6 +53,7 @@ private fun debugLaunch(activity: Activity) = buildJsonObject {
     put("userId", LOCAL_USER_ID)
     put("session", LOCAL_USER_ID)
     put("apiBase", BuildConfig.API_BASE_URL)
+    put("entry", "forest")
     put("trainerId", "blue")
     put("skinId", "classic")
     putJsonObject("activeSprite") { put("cardNo", 129); put("level", 1) }

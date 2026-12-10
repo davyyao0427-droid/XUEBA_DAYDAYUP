@@ -1,0 +1,26 @@
+{
+  "avd": "Xueba_Tablet",
+  "tablet_screen": [
+    1600,
+    1200
+  ],
+  "device_start": {
+    "x": 1000,
+    "z": 0,
+    "d": 0,
+    "m": 0
+  },
+  "device_end": {
+    "x": 1000,
+    "z": -1026,
+    "d": 4,
+    "m": 1
+  },
+  "peer_observed_device_distance_cm": 1232,
+  "peer_move_messages": 20,
+  "device_peer_render_motion_frames": 57,
+  "device_peer_interpolated_frames": 52,
+  "room_count": "2 / 20",
+  "after_leave": "1 / 20",
+  "remaining_rendered": 1
+}

@@ -2,6 +2,17 @@ import { FunHttpError, type BallKind, type Encounter, type FunSession } from '..
 import type { Site } from '../core/Interactables';
 import type { QuitReason } from '../net/ForestBridge';
 
+import type { PlazaLimit } from './PlazaDialog';
+
+export type SettlementChoice = 'study' | 'replay' | 'plaza';
+export function settlementChoices(won: boolean): SettlementChoice[] {
+  return won ? ['replay', 'plaza'] : ['study', 'replay', 'plaza'];
+}
+export type ForestNavigation = {
+  replay(): void;
+  plaza(reason?: PlazaLimit): void;
+};
+
 type Receipt = Awaited<ReturnType<FunSession['capture']>>;
 type Settlement = Awaited<ReturnType<FunSession['finish']>>;
 export type FunPage =
@@ -36,17 +47,25 @@ export class FunForest {
   readonly session: FunSession;
   private readonly quit: (reason: QuitReason, runId: string | null) => void;
 
-  constructor(session: FunSession, quit: (reason: QuitReason, runId: string | null) => void) {
+  private readonly navigation?: ForestNavigation;
+
+  constructor(session: FunSession, quit: (reason: QuitReason, runId: string | null) => void, navigation?: ForestNavigation) {
     this.session = session;
     this.quit = quit;
+    this.navigation = navigation;
   }
 
-  async open() {
+  async open(matched = false) {
     try {
       await this.session.start();
       if (this.session.tutorial) this.page = { kind: 'tutorial' };
     } catch (e) {
       if (e instanceof FunHttpError && (e.status === 403 || e.status === 401)) {
+        if (matched && e.status === 403 && this.navigation &&
+          (e.code === 'STRICT_DAY' || e.code === 'OUT_OF_WINDOW' || e.code === 'FUN_TIME_USED_UP' || e.code === 'STUDY_FIRST')) {
+          this.navigation.plaza(e.code);
+          return;
+        }
         this.page = { kind: 'denied', code: terminalReason(e)! };
       } else {
         this.offline = true;
@@ -137,6 +156,16 @@ export class FunForest {
       clearTimeout(timer!);
       if (!this.disposed) this.leave(won === null ? 'exit' : 'normal');
     }
+  }
+  chooseSettlement(choice: SettlementChoice) {
+    const page = this.page;
+    if (this.disposed || this.departing || page?.kind !== 'settlement' || page.result.won === null ||
+      !settlementChoices(page.result.won).includes(choice)) return;
+    this.departing = true;
+    this.session.settlementChoice(choice);
+    if (choice === 'study') this.leave('study');
+    else if (choice === 'replay') this.navigation?.replay();
+    else this.navigation?.plaza();
   }
   leave(reason: QuitReason) { this.quit(reason, this.session.runId); }
 }

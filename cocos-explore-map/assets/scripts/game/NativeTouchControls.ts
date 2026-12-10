@@ -1,4 +1,4 @@
-import { Camera, Color, EventTouch, Graphics, Label, Node, UIOpacity, UITransform, Vec3 } from 'cc';
+import { Camera, Color, EventTouch, Graphics, isValid, Label, Node, UIOpacity, UITransform, Vec3 } from 'cc';
 import { element, label } from './ForestUI';
 import { TouchGestures, touchLayout, type Control, type TouchAction } from './TouchGestures';
 
@@ -79,23 +79,25 @@ function draw(g: Graphics, key: Control, radius: number) {
 type ButtonView = { node: Node; paint: Graphics; text?: Label; opacity: UIOpacity };
 
 export class NativeTouchControls {
-  private readonly gestures = new TouchGestures(touchLayout(800, 400, true));
+  private readonly gestures: TouchGestures;
   private readonly layer: Node;
   private readonly visibility: UIOpacity;
   private readonly buttons = new Map<Control, ButtonView>();
   private readonly nub: Node;
-  private readonly ring: Graphics;
+  private readonly ring?: Graphics;
   private readonly world = new Vec3();
   private lastCharge = 0;
   private available = false;
 
   constructor(private readonly parent: Node, private readonly camera: Camera, words: Record<string, string>,
     private readonly action: (key: TouchAction) => void,
-    private readonly orbit: (dx: number, dy: number, zoom: number) => void) {
+    private readonly orbit: (dx: number, dy: number, zoom: number) => void, private readonly moveOnly = false) {
+    this.gestures = new TouchGestures(touchLayout(800, 400, true), moveOnly);
     this.layer = element(parent, 'NativeTouch', 0, 0, 800, 400);
     this.layer.setSiblingIndex(0);
     this.visibility = this.layer.addComponent(UIOpacity);
     for (const key of Object.keys(this.gestures.layout) as Control[]) {
+      if (moveOnly && key !== 'move') continue;
       const n = element(this.layer, 'Touch-' + key, 0, 0, 1, 1);
       const paint = n.addComponent(Graphics);
       const opacity = n.addComponent(UIOpacity);
@@ -106,7 +108,7 @@ export class NativeTouchControls {
     }
     this.nub = element(this.buttons.get('move')!.node, 'Thumb', 0, 0, 40, 40);
     this.nub.addComponent(Graphics);
-    this.ring = element(this.buttons.get('ultimate')!.node, 'ChargeRing', 0, 0, 1, 1).addComponent(Graphics);
+    if (!moveOnly) this.ring = element(this.buttons.get('ultimate')!.node, 'ChargeRing', 0, 0, 1, 1).addComponent(Graphics);
     this.parent.on('touch-ultimate-charge', this.setCharge, this);
     this.layer.on(Node.EventType.TOUCH_START, this.down, this);
     this.layer.on(Node.EventType.TOUCH_MOVE, this.move, this);
@@ -116,7 +118,10 @@ export class NativeTouchControls {
 
   get side() { return this.gestures.stick.side; }
   get forward() { return this.gestures.stick.forward; }
-  get running() { return this.gestures.held('run'); }
+  get running() {
+    if (this.moveOnly) return Math.hypot(this.gestures.stick.x, this.gestures.stick.y) > this.gestures.layout.move.radius * .58;
+    return this.gestures.held('run');
+  }
 
   layout(width: number, height: number, compact: boolean) {
     this.clear();
@@ -147,6 +152,7 @@ export class NativeTouchControls {
     this.drawRing();
   }
   private drawRing() {
+    if (!this.ring) return;
     const r = this.gestures.layout.ultimate.radius - 7, top = Math.PI * .5;
     this.ring.clear();
     arc(this.ring, r, 0, Math.PI * 2, 3.5, '#082c53');
@@ -197,6 +203,6 @@ export class NativeTouchControls {
   clear() { this.gestures.clear(); this.updatePressed(); }
   destroy() {
     this.parent.off('touch-ultimate-charge', this.setCharge, this);
-    this.layer.destroy();
+    if (isValid(this.layer, true)) this.layer.destroy();
   }
 }

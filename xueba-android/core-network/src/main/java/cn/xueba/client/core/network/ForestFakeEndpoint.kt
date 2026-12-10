@@ -77,6 +77,14 @@ class ForestFakeEndpoint(private val api: ProfileApi) : Closeable {
     private suspend fun route(method: String, path: String, body: String): String {
         return when ("$method $path") {
             "GET /api/sprites/dex" -> wireJson.encodeToString(Dex.serializer(), api.dex())
+            "POST /api/plaza/join" -> {
+                val profile = api.profile().profile
+                if (!profile.companionsEnabled) throw ApiFailure(403, "FEATURE_NOT_AVAILABLE", "")
+                if (profile.activeSprite == null) throw ApiFailure(400, "BAD_REQUEST", "")
+                val permission = api.permission()
+                if (!permission.allowed) throw ApiFailure(403, permission.reason ?: "FORBIDDEN", "")
+                """{"offline":true}"""
+            }
             "GET /api/balls" -> wireJson.encodeToString(Balls.serializer(), api.balls())
             "POST /api/fun/runs" -> wireJson.encodeToString(FunRun.serializer(), api.startRun())
             else -> {

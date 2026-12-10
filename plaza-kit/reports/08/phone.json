@@ -1,0 +1,41 @@
+{
+  "screen": [
+    1688,
+    780
+  ],
+  "density": 320,
+  "role": "phone",
+  "cycles": 1,
+  "players": 9,
+  "initial_bots": 8,
+  "same_game_process": true,
+  "host_bound_during_game": true,
+  "host_unbound_after_exit": true,
+  "control_home_hides_preparation_and_plaza": true,
+  "settlement_buttons": [
+    "再来一局",
+    "回广场"
+  ],
+  "samples": [
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 279038,
+        "textures": 77700474
+      },
+      "total_pss_kib": 177761,
+      "native_heap_pss_kib": 41473,
+      "native_heap_alloc_kib": 49032
+    },
+    {
+      "nodes": 47,
+      "graphics_bytes": {
+        "buffers": 1032834,
+        "textures": 95648122
+      },
+      "total_pss_kib": 256415,
+      "native_heap_pss_kib": 108615,
+      "native_heap_alloc_kib": 93095
+    }
+  ]
+}

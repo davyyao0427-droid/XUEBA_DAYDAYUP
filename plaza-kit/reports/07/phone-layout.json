@@ -1,0 +1,9 @@
+{
+  "avd": "Xueba_Tablet",
+  "screen": [
+    1688,
+    780
+  ],
+  "density": 320,
+  "hud": "2 / 20"
+}
